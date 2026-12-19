@@ -5,9 +5,7 @@ from output.models.ms_data.particles.particles_q022_xsd.particles_q022_imp impor
 
 obj = Doc(
     elem=R(
-        xsdtesting_foo=Foo(
-
-        ),
+        xsdtesting_foo='',
         foo=[
             Foo(
 

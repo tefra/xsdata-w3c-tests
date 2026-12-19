@@ -13,6 +13,12 @@ from output.models.ms_data.schema.sch_g2_a_xsd.sch_g2_a import (
 from output.models.ms_data.schema.sch_g2_a_xsd.sch_g2_a import (
     Root,
 )
+from output.models.ms_data.schema.sch_g2_a_xsd.sch_g2_b import (
+    E1 as BE1,
+)
+from output.models.ms_data.schema.sch_g2_a_xsd.sch_g2_b import (
+    CtA as BCtA,
+)
 
 __all__ = [
     "G1CCtA",
@@ -20,4 +26,6 @@ __all__ = [
     "CtA",
     "E1",
     "Root",
+    "BCtA",
+    "BE1",
 ]

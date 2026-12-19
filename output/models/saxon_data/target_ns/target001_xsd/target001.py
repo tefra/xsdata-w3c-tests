@@ -6,7 +6,7 @@ from typing import Any
 
 @dataclass(kw_only=True)
 class B:
-    target001_com_element: None | object = field(
+    target001_com_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

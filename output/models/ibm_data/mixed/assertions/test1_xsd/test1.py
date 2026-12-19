@@ -14,13 +14,13 @@ class Xtype:
             "namespace": "",
         }
     )
-    min: None | int = field(
+    min: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    max: None | int = field(
+    max: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

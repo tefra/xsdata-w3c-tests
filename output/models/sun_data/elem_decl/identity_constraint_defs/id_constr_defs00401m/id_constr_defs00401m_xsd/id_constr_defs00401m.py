@@ -28,7 +28,7 @@ class Root:
                 "type": "Attribute",
             }
         )
-        parent: None | str = field(
+        parent: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

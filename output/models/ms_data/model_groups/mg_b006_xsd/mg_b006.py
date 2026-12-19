@@ -8,7 +8,7 @@ class Bar:
     class Meta:
         name = "bar"
 
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Element",

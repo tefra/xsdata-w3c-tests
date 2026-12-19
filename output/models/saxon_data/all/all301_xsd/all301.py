@@ -30,7 +30,7 @@ class B:
             "min_occurs": 2,
         },
     )
-    d: None | object = field(
+    d: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -43,7 +43,7 @@ class E(B):
     class Meta:
         name = "e"
 
-    e: None | object = field(
+    e: object | None = field(
         default=None,
         metadata={
             "type": "Element",

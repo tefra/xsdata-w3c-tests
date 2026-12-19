@@ -9,7 +9,7 @@ class Uid:
         name = "uid"
         nillable = True
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -23,7 +23,7 @@ class Root:
     class Meta:
         name = "root"
 
-    uid: list[None | Uid] = field(
+    uid: list[Uid | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",

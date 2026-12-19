@@ -8,35 +8,35 @@ class FooType:
     class Meta:
         name = "fooType"
 
-    attr_test: None | object = field(
+    attr_test: object | None = field(
         default=None,
         metadata={
             "name": "attrTest",
             "type": "Attribute",
         },
     )
-    attr_test1: None | object = field(
+    attr_test1: object | None = field(
         default=None,
         metadata={
             "name": "attrTest1",
             "type": "Attribute",
         },
     )
-    attr_test2: None | object = field(
+    attr_test2: object | None = field(
         default=None,
         metadata={
             "name": "attrTest2",
             "type": "Attribute",
         },
     )
-    attr_test3: None | object = field(
+    attr_test3: object | None = field(
         default=None,
         metadata={
             "name": "attrTest3",
             "type": "Attribute",
         },
     )
-    attr_test4: None | object = field(
+    attr_test4: object | None = field(
         default=None,
         metadata={
             "name": "attrTest4",

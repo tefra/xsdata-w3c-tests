@@ -10,7 +10,7 @@ __NAMESPACE__ = "NISTSchema-SV-IV-list-decimal-enumeration-3-NS"
 class NistschemaSvIvListDecimalEnumeration3Type(Enum):
     VALUE_88318_75274_79489370_40_370133690139_74095692869_3913496_82181079315_992178_41451465_53349939_633_8_89588_062664 = (
         Decimal("-88318.75274"),
-        Decimal("-79489370"),
+        Decimal(-79489370),
         Decimal("40.370133690139"),
         Decimal("74095692869.3913496"),
         Decimal("-82181079315.992178"),
@@ -19,7 +19,7 @@ class NistschemaSvIvListDecimalEnumeration3Type(Enum):
         Decimal("89588.062664"),
     )
     VALUE_7_0_71268_6361_1_20229_87_5779346983_0_1920_64013397402_0_231661588810895_116_86 = (
-        Decimal("7"),
+        Decimal(7),
         Decimal("-0.71268"),
         Decimal("-6361.1"),
         Decimal("20229.87"),
@@ -32,7 +32,7 @@ class NistschemaSvIvListDecimalEnumeration3Type(Enum):
         Decimal("0.9"),
         Decimal("-471.64354"),
         Decimal("-38.0"),
-        Decimal("-379"),
+        Decimal(-379),
         Decimal("-9245465891.2926579"),
         Decimal("-353695.749542226"),
         Decimal("14.621597110"),

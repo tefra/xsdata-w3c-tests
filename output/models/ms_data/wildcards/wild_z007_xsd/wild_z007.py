@@ -11,7 +11,7 @@ class Stylesheet:
         name = "stylesheet"
         namespace = "http://www.w3.org/1999/XSL/Transform"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

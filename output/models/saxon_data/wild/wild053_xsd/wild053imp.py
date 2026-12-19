@@ -11,7 +11,7 @@ class Zang:
         name = "zang"
         namespace = "http://wild053.org/"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -26,7 +26,7 @@ class Zeng:
         name = "zeng"
         namespace = "http://wild053.org/"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -46,7 +46,7 @@ class Zing:
             "namespace": "",
         }
     )
-    local_target_namespace_element: None | object = field(
+    local_target_namespace_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -62,7 +62,7 @@ class Zong:
         name = "zong"
         namespace = "http://wild053.org/"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

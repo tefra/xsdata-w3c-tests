@@ -9,13 +9,13 @@ class A:
         name = "a"
 
     value: str = field()
-    att1: None | int = field(
+    att1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | bool = field(
+    att2: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

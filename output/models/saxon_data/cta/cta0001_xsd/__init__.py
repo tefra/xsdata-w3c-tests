@@ -17,7 +17,7 @@ __all__ = [
     "MessageTypeDate",
     "MessageTypeString",
     "MessageTypeTime",
-    "MessageTypeXml",
     "MessageTypeValue",
+    "MessageTypeXml",
     "Messages",
 ]

@@ -37,7 +37,7 @@ obj = Order(
         ),
         ShortItemDefn(
             quantity=2,
-            price=Decimal('20'),
+            price=Decimal(20),
             id='105'
         ),
     ],

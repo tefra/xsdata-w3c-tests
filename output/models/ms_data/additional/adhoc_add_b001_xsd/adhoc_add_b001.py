@@ -20,7 +20,7 @@ class NsAAft:
             "max_occurs": 10,
         },
     )
-    y: None | object = field(
+    y: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -62,7 +62,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    a_or_abc: None | str | Abc = field(
+    a_or_abc: str | Abc | None = field(
         default=None,
         metadata={
             "type": "Elements",

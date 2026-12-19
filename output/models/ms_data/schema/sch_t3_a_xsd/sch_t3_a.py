@@ -10,13 +10,13 @@ class ACt:
     class Meta:
         name = "A-ct"
 
-    att1: None | object = field(
+    att1: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | object = field(
+    att2: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -27,13 +27,13 @@ class ACt:
             "type": "Attribute",
         }
     )
-    att5: None | object = field(
+    att5: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att6: None | object = field(
+    att6: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -49,7 +49,7 @@ class ACt:
             "type": "Attribute",
         }
     )
-    att11: None | int = field(
+    att11: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

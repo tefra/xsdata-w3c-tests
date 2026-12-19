@@ -9,11 +9,11 @@ from output.models.wg_data.sg.snneg_xsd.snneg import (
 )
 
 __all__ = [
-    "T",
+    "N1",
+    "S1",
     "E",
     "N",
-    "N1",
     "S",
-    "S1",
+    "T",
     "Test",
 ]

@@ -8,7 +8,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    foo: None | str = field(
+    foo: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21,38 +21,38 @@ class Test:
     class Meta:
         name = "test"
 
-    att: None | int = field(
+    att: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1: None | str = field(
+    att1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | str = field(
+    att2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att3: None | int = field(
+    att3: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att4: None | int = field(
+    att4: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://importedXSD",
         },
     )
-    att5: None | bool = field(
+    att5: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

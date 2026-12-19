@@ -18,7 +18,7 @@ class Appinfo:
         name = "appinfo"
         namespace = "http://www.w3.org/XML/2004/xml-schema-test-suite/"
 
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -223,13 +223,13 @@ class Documentation:
         name = "documentation"
         namespace = "http://www.w3.org/XML/2004/xml-schema-test-suite/"
 
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -386,7 +386,7 @@ class Ref:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -424,7 +424,7 @@ class StatusEntry:
             "type": "Attribute",
         }
     )
-    bugzilla: None | str = field(
+    bugzilla: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -504,7 +504,7 @@ class TestResult:
             "type": "Attribute",
         }
     )
-    normalized_load: None | Decimal = field(
+    normalized_load: Decimal | None = field(
         default=None,
         metadata={
             "name": "normalizedLoad",
@@ -592,7 +592,7 @@ class SchemaDocumentRef(Ref):
     class Meta:
         name = "schemaDocumentRef"
 
-    role: None | SchemaDocumentRefRole = field(
+    role: SchemaDocumentRefRole | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -672,7 +672,7 @@ class TestSuiteResults:
             "type": "Attribute",
         }
     )
-    publication_permission: None | TestSuiteResultsPublicationPermission = (
+    publication_permission: TestSuiteResultsPublicationPermission | None = (
         field(
             default=None,
             metadata={
@@ -765,7 +765,7 @@ class InstanceTest:
             "type": "Element",
         },
     )
-    current: None | Current = field(
+    current: Current | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -975,7 +975,7 @@ class SchemaTest:
             "type": "Element",
         },
     )
-    current: None | Current = field(
+    current: Current | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1087,7 +1087,7 @@ class TestGroup:
             "type": "Element",
         },
     )
-    schema_test: None | SchemaTest = field(
+    schema_test: SchemaTest | None = field(
         default=None,
         metadata={
             "name": "schemaTest",

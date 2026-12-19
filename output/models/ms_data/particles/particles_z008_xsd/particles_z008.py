@@ -23,7 +23,7 @@ class Member2:
 
 @dataclass(kw_only=True)
 class ContainHead2Type:
-    member2: None | Member2 = field(
+    member2: Member2 | None = field(
         default=None,
         metadata={
             "name": "Member2",

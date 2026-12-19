@@ -11,7 +11,7 @@ class Inline:
         name = "inline"
         namespace = "ElemDecl/typeDef"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -26,4 +26,4 @@ class Root:
         name = "root"
         namespace = "ElemDecl/typeDef"
 
-    value: None | object = field(default=None)
+    value: object | None = field(default=None)

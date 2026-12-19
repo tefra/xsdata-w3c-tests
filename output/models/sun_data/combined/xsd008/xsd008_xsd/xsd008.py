@@ -11,7 +11,7 @@ class Facet:
         name = "facet"
         namespace = "foo"
 
-    annotation: None | object = field(
+    annotation: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -101,13 +101,13 @@ class Root:
         name = "root"
         namespace = "foo"
 
-    generic: None | Generic = field(
+    generic: Generic | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    restricted: None | Root.Restricted = field(
+    restricted: Root.Restricted | None = field(
         default=None,
         metadata={
             "type": "Element",

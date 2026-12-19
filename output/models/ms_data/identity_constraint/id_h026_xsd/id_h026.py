@@ -11,7 +11,7 @@ class Kid:
         name = "kid"
         namespace = "myNS.tempuri.org"
 
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24,7 +24,7 @@ class Uidtype:
     class Meta:
         name = "uidtype"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

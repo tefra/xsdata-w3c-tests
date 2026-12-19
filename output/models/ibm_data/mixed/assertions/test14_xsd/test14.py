@@ -9,7 +9,7 @@ class XType:
         name = "X_Type"
 
     value: int = field()
-    a: None | int = field(
+    a: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

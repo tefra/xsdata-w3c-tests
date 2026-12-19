@@ -26,7 +26,7 @@ class R(B):
             "type": "Ignore",
         },
     )
-    e2: None | object = field(
+    e2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -41,7 +41,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

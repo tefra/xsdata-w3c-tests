@@ -6,7 +6,7 @@ from typing import Any
 
 @dataclass(kw_only=True)
 class Base1:
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -16,7 +16,7 @@ class Base1:
 
 @dataclass(kw_only=True)
 class Base2:
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -33,7 +33,7 @@ class Base2:
 
 @dataclass(kw_only=True)
 class Base3:
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -68,7 +68,7 @@ class Derived2(Base2):
             "type": "Ignore",
         },
     )
-    bar: None | object = field(
+    bar: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -10,7 +10,7 @@ class Global:
     class Meta:
         namespace = "ElemDecl/scope"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -31,7 +31,7 @@ class Root:
             "type": "Element",
         }
     )
-    local: None | object = field(
+    local: object | None = field(
         default=None,
         metadata={
             "name": "Local",

@@ -10,7 +10,7 @@ class Head:
     class Meta:
         namespace = "ElemDecl/disallowedSubst"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -24,7 +24,7 @@ class Member1:
     class Meta:
         namespace = "ElemDecl/disallowedSubst"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

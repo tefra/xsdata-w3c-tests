@@ -8,7 +8,7 @@ class T:
     class Meta:
         name = "t"
 
-    blah: None | str = field(
+    blah: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

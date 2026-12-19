@@ -16,14 +16,14 @@ class ComplexType:
     class Meta:
         name = "complexType"
 
-    root: None | Root = field(
+    root: Root | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://foo.com",
         },
     )
-    att: None | SimpleType = field(
+    att: SimpleType | None = field(
         default=None,
         metadata={
             "type": "Attribute",

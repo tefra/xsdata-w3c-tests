@@ -26,7 +26,7 @@ class Shape1:
             "namespace": "",
         }
     )
-    d: None | int = field(
+    d: int | None = field(
         default=None,
         metadata={
             "type": "Element",

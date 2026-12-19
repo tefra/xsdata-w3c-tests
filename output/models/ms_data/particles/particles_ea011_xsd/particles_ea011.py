@@ -11,13 +11,13 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    a1: None | object = field(
+    a1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    a2: None | object = field(
+    a2: object | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -17,7 +17,7 @@ class Foo:
             "tokens": True,
         },
     )
-    id1_attr: None | str = field(
+    id1_attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -35,7 +35,7 @@ class FooType:
             "type": "Element",
         }
     )
-    id2_attr: None | str = field(
+    id2_attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

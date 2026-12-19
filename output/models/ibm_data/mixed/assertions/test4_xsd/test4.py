@@ -20,7 +20,7 @@ class Phonebill:
             "namespace": "",
         }
     )
-    cust_id: None | str = field(
+    cust_id: str | None = field(
         default=None,
         metadata={
             "name": "custId",

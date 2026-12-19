@@ -8,7 +8,7 @@ class AppendixContent:
     class Meta:
         name = "appendixContent"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -22,7 +22,7 @@ class ChapContent:
     class Meta:
         name = "chapContent"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

@@ -17,7 +17,7 @@ class C1:
             "namespace": "http://xstest-tns/schema11_S3_4_2_4",
         }
     )
-    element1: None | object = field(
+    element1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -32,7 +32,7 @@ class C1:
             "min_occurs": 1,
         },
     )
-    element_added: None | object = field(
+    element_added: object | None = field(
         default=None,
         metadata={
             "type": "Element",

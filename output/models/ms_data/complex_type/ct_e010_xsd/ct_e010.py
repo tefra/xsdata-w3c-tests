@@ -9,14 +9,14 @@ class FooType:
         name = "fooType"
 
     value: str = field()
-    attr_test1: None | object = field(
+    attr_test1: object | None = field(
         default=None,
         metadata={
             "name": "attrTest1",
             "type": "Attribute",
         },
     )
-    attr_test2: None | object = field(
+    attr_test2: object | None = field(
         default=None,
         metadata={
             "name": "attrTest2",

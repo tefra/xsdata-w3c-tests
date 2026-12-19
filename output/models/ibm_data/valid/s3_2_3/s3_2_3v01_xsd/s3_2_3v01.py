@@ -10,14 +10,14 @@ class Type1:
     class Meta:
         name = "type1"
 
-    attr1: None | int = field(
+    attr1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.schemaTest.org/schema11_S3_2_3",
         },
     )
-    attr2: None | int = field(
+    attr2: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

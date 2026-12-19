@@ -7,7 +7,7 @@ from output.models.sun_data.elem_decl.subst_group_affilation.subst_grp_affil0020
 
 __all__ = [
     "Element",
+    "Root",
     "SuperElement",
     "SuperSuperElement",
-    "Root",
 ]

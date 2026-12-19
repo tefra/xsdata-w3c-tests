@@ -10,8 +10,8 @@ class AnySimpleType:
     class Meta:
         name = "anySimpleType"
 
-    value: None | object = field(default=None)
-    type_value: None | str = field(
+    value: object | None = field(default=None)
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",

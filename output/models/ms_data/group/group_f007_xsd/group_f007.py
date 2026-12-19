@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 
 @dataclass(kw_only=True)
 class B:
-    x: None | object = field(
+    x: object | None = field(
         default=None,
         metadata={
             "type": "Element",

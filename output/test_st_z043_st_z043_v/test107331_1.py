@@ -53,13 +53,13 @@ obj = Root(
             value=5.24276
         ),
         DecimalType(
-            value=Decimal('56')
+            value=Decimal(56)
         ),
         DecimalType(
-            value=Decimal('-56')
+            value=Decimal(-56)
         ),
         DecimalType(
-            value=Decimal('-562135')
+            value=Decimal(-562135)
         ),
         Duration(
             value=XmlDuration("P1347Y")

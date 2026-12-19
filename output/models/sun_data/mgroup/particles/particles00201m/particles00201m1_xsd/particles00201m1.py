@@ -13,7 +13,7 @@ class A:
         name = "a"
         namespace = "particles"
 
-    date_or_marked: None | XmlDate | bool = field(
+    date_or_marked: XmlDate | bool | None = field(
         default=None,
         metadata={
             "type": "Elements",

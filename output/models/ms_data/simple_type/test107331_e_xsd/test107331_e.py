@@ -9,7 +9,7 @@ class Ct1:
     class Meta:
         name = "ct1"
 
-    value: None | object = field(default=None)
+    value: object | None = field(default=None)
 
 
 @dataclass(kw_only=True)
@@ -17,7 +17,7 @@ class Ct3:
     class Meta:
         name = "ct3"
 
-    elem: None | object = field(
+    elem: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -36,7 +36,7 @@ class Item:
     class Meta:
         name = "item"
 
-    value: None | object = field(default=None)
+    value: object | None = field(default=None)
 
 
 @dataclass(kw_only=True)

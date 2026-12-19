@@ -15,11 +15,11 @@ from output.models.ibm_data.mixed.assertions.po_sample.po_xsd.product import (
 __all__ = [
     "Address",
     "Buyer",
-    "Order1",
-    "PoBusinessRules",
-    "Order",
     "Item",
     "LongItemDefn",
+    "Order",
+    "Order1",
+    "PoBusinessRules",
     "Poitems",
     "ShortItemDefn",
 ]

@@ -35,7 +35,7 @@ class Out:
         name = "out"
         namespace = "NISTSchema-SV-IV-atomic-ID-enumeration-2-NS"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

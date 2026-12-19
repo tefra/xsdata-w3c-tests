@@ -22,7 +22,7 @@ class MessageType:
     class Meta:
         name = "messageType"
 
-    kind: None | MessageTypeValue = field(
+    kind: MessageTypeValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -162,7 +162,7 @@ class MessageTypeXml(MessageType):
             "type": "Ignore",
         },
     )
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

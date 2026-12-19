@@ -10,7 +10,7 @@ class ACt:
     class Meta:
         name = "A-ct"
 
-    att1: None | object = field(
+    att1: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

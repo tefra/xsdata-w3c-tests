@@ -11,7 +11,7 @@ class Answer:
         name = "answer"
 
     value: bool = field()
-    certainty: None | object = field(
+    certainty: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -25,7 +25,7 @@ class Root:
         name = "root"
         namespace = "ElemDecl/valueConstraint"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

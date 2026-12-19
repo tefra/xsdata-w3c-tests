@@ -34,7 +34,7 @@ class Elem:
 
     @dataclass(kw_only=True)
     class E1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -44,7 +44,7 @@ class Elem:
 
     @dataclass(kw_only=True)
     class E2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -58,7 +58,7 @@ class Doc:
     class Meta:
         name = "doc"
 
-    elem: None | Elem = field(
+    elem: Elem | None = field(
         default=None,
         metadata={
             "type": "Element",

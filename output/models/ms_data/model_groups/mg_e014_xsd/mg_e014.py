@@ -9,7 +9,7 @@ class PersonName:
     class Meta:
         name = "personName"
 
-    title: None | object = field(
+    title: object | None = field(
         default=None,
         metadata={
             "type": "Element",

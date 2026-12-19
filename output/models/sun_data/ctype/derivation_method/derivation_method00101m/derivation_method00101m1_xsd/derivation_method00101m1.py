@@ -15,7 +15,7 @@ class B1(A):
     class Meta:
         name = "B"
 
-    q: None | int = field(
+    q: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -11,14 +11,14 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class B:
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    foo_bar_element: None | object = field(
+    foo_bar_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -29,14 +29,14 @@ class B:
 
 @dataclass(kw_only=True)
 class R:
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    imp_elem1: None | ImpElem1 = field(
+    imp_elem1: ImpElem1 | None = field(
         default=None,
         metadata={
             "name": "impElem1",
@@ -52,7 +52,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

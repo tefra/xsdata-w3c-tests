@@ -42,7 +42,7 @@ class A:
 
     @dataclass(kw_only=True)
     class X1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -52,7 +52,7 @@ class A:
 
     @dataclass(kw_only=True)
     class X2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -62,7 +62,7 @@ class A:
 
     @dataclass(kw_only=True)
     class Y1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -72,7 +72,7 @@ class A:
 
     @dataclass(kw_only=True)
     class Y2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

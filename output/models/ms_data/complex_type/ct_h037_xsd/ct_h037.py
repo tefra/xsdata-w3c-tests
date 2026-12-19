@@ -8,7 +8,7 @@ class MyType:
     class Meta:
         name = "myType"
 
-    my_element1: None | str = field(
+    my_element1: str | None = field(
         default=None,
         metadata={
             "name": "myElement1",
@@ -16,7 +16,7 @@ class MyType:
             "namespace": "",
         },
     )
-    my_element2: None | str = field(
+    my_element2: str | None = field(
         default=None,
         metadata={
             "name": "myElement2",
@@ -24,7 +24,7 @@ class MyType:
             "namespace": "",
         },
     )
-    my_element3: None | str = field(
+    my_element3: str | None = field(
         default=None,
         metadata={
             "name": "myElement3",

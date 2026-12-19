@@ -21,7 +21,7 @@ class DerivedFromType(Type):
     class Meta:
         name = "derivedFromType"
 
-    attr: None | object = field(
+    attr: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -16,25 +16,25 @@ class StructuredDate:
     class Meta:
         name = "structuredDate"
 
-    year: None | object = field(
+    year: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    month: None | object = field(
+    month: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    day: None | object = field(
+    day: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    nota: None | NotaFooBar = field(
+    nota: NotaFooBar | None = field(
         default=None,
         metadata={
             "type": "Attribute",

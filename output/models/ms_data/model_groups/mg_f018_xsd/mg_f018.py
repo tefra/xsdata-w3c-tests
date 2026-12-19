@@ -8,28 +8,28 @@ class Foo:
     class Meta:
         name = "foo"
 
-    s1: None | object = field(
+    s1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    s2: None | object = field(
+    s2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    s3: None | object = field(
+    s3: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    s4: None | object = field(
+    s4: object | None = field(
         default=None,
         metadata={
             "type": "Element",

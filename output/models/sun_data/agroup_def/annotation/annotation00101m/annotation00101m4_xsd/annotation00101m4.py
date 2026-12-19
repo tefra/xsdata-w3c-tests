@@ -9,13 +9,13 @@ __NAMESPACE__ = "AGroupDef/annotation"
 
 @dataclass(kw_only=True)
 class A:
-    c: None | int = field(
+    c: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    date: None | XmlDate = field(
+    date: XmlDate | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -29,7 +29,7 @@ class Root:
         name = "root"
         namespace = "AGroupDef/annotation"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

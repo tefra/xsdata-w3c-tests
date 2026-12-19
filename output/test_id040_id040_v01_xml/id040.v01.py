@@ -9,19 +9,19 @@ obj = Doc(
             section=[
                 Chap.Section(
                     value='',
-                    nr=Decimal('1')
+                    nr=Decimal(1)
                 ),
                 Chap.Section(
                     value='',
-                    nr=Decimal('2')
+                    nr=Decimal(2)
                 ),
                 Chap.Section(
                     value='',
-                    nr=Decimal('3')
+                    nr=Decimal(3)
                 ),
                 Chap.Section(
                     value='',
-                    nr=Decimal('4')
+                    nr=Decimal(4)
                 ),
             ]
         ),
@@ -29,19 +29,19 @@ obj = Doc(
             section=[
                 Chap.Section(
                     value='',
-                    nr=Decimal('1')
+                    nr=Decimal(1)
                 ),
                 Chap.Section(
                     value='',
-                    nr=Decimal('2')
+                    nr=Decimal(2)
                 ),
                 Chap.Section(
                     value='',
-                    nr=Decimal('3')
+                    nr=Decimal(3)
                 ),
                 Chap.Section(
                     value='',
-                    nr=Decimal('4')
+                    nr=Decimal(4)
                 ),
             ]
         ),

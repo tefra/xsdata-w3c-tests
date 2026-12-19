@@ -12,14 +12,14 @@ class ElementWithAttr:
         name = "elementWithAttr"
         namespace = "AttrDecl/type"
 
-    number: None | int = field(
+    number: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "AttrDecl/type",
         },
     )
-    price: None | Decimal = field(
+    price: Decimal | None = field(
         default=None,
         metadata={
             "type": "Attribute",

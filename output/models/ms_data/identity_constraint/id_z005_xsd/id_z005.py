@@ -20,7 +20,7 @@ class BsType:
     class Meta:
         name = "bsType"
 
-    b: None | BType = field(
+    b: BType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -33,7 +33,7 @@ class AType:
     class Meta:
         name = "aType"
 
-    bs: None | BsType = field(
+    bs: BsType | None = field(
         default=None,
         metadata={
             "type": "Element",

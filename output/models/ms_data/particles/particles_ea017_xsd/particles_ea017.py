@@ -11,13 +11,13 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    a1: None | object = field(
+    a1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    a2: None | object = field(
+    a2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -31,7 +31,7 @@ class Foo:
         name = "foo"
         namespace = "http://xsdtesting"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

@@ -20,7 +20,7 @@ class CsType:
     class Meta:
         name = "csType"
 
-    c: None | CType = field(
+    c: CType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -73,7 +73,7 @@ class AType:
             "max_occurs": 11,
         },
     )
-    cs: None | CsType = field(
+    cs: CsType | None = field(
         default=None,
         metadata={
             "type": "Element",

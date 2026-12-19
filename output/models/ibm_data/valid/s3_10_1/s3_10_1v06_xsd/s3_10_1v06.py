@@ -46,7 +46,7 @@ class T:
     class Meta:
         name = "t"
 
-    d_or_b: None | D | B = field(
+    d_or_b: D | B | None = field(
         default=None,
         metadata={
             "type": "Elements",

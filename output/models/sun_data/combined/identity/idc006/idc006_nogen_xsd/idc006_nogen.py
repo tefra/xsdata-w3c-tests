@@ -11,13 +11,13 @@ class B:
         name = "b"
         namespace = "http://www.publishing.org"
 
-    b: None | B = field(
+    b: B | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

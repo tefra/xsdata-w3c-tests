@@ -9,7 +9,7 @@ class Zz:
         name = "zz"
 
     value: str = field()
-    type_value: None | int = field(
+    type_value: int | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -47,7 +47,7 @@ class Zing:
             "namespace": "",
         }
     )
-    local_element: None | object = field(
+    local_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

@@ -37,7 +37,7 @@ class ElementType1:
             "namespace": "",
         },
     )
-    attr1: None | str = field(
+    attr1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -58,7 +58,7 @@ class ElementType2:
             "namespace": "",
         },
     )
-    attr2: None | str = field(
+    attr2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -7,7 +7,7 @@ __NAMESPACE__ = "ElemDecl/typeDef"
 
 @dataclass(kw_only=True)
 class Type:
-    local: None | object = field(
+    local: object | None = field(
         default=None,
         metadata={
             "name": "Local",
@@ -23,7 +23,7 @@ class Root:
         name = "root"
         namespace = "ElemDecl/typeDef"
 
-    local: None | object = field(
+    local: object | None = field(
         default=None,
         metadata={
             "name": "Local",

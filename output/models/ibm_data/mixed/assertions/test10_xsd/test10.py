@@ -15,7 +15,7 @@ class BaseType:
             "namespace": "",
         },
     )
-    must_understand: None | str = field(
+    must_understand: str | None = field(
         default=None,
         metadata={
             "name": "mustUnderstand",

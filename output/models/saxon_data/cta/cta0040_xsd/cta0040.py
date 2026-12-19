@@ -11,7 +11,7 @@ class Appendix:
         name = "appendix"
 
     value: XmlDate | XmlDateTime | XmlTime = field()
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -26,7 +26,7 @@ class Chap:
         name = "chap"
 
     value: XmlDate | XmlDateTime | XmlTime = field()
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",

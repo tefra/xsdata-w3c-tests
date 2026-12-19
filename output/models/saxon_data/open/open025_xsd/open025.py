@@ -7,7 +7,7 @@ from xsdata.models.datatype import XmlDate
 
 @dataclass(kw_only=True)
 class T:
-    local_element: None | object = field(
+    local_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

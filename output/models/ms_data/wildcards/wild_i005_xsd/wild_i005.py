@@ -8,7 +8,7 @@ class Bar:
     class Meta:
         name = "bar"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -43,21 +43,21 @@ class Foo:
             "namespace": "b",
         },
     )
-    target_namespace_element: None | object = field(
+    target_namespace_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
             "namespace": "##targetNamespace",
         },
     )
-    local_element: None | object = field(
+    local_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
             "namespace": "##local",
         },
     )
-    other_element: None | object = field(
+    other_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

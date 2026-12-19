@@ -17,7 +17,7 @@ class ComplexType:
             "namespace": "foo",
         },
     )
-    g_att: None | str = field(
+    g_att: str | None = field(
         default=None,
         metadata={
             "name": "gAtt",

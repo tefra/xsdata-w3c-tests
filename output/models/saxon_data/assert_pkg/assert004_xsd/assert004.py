@@ -20,7 +20,7 @@ class Inner:
             "type": "Attribute",
         }
     )
-    y: None | object = field(
+    y: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -24,7 +24,7 @@ class R(B):
             "type": "Ignore",
         },
     )
-    att: None | int = field(
+    att: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

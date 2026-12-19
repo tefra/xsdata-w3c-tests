@@ -50,14 +50,14 @@ class FooType(MyType):
             "namespace": "",
         }
     )
-    my_attr1: None | object = field(
+    my_attr1: object | None = field(
         default=None,
         metadata={
             "name": "myAttr1",
             "type": "Attribute",
         },
     )
-    my_attr2: None | object = field(
+    my_attr2: object | None = field(
         default=None,
         metadata={
             "name": "myAttr2",

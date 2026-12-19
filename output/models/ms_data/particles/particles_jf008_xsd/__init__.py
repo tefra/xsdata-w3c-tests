@@ -15,11 +15,11 @@ from output.models.ms_data.particles.particles_jf008_xsd.particles_jf008_imp imp
 )
 
 __all__ = [
-    "ParticlesJf008B",
-    "R",
     "Doc",
-    "ImpB",
     "ExtRefType",
+    "ImpB",
     "ImpElem1",
     "ImpElem2",
+    "ParticlesJf008B",
+    "R",
 ]

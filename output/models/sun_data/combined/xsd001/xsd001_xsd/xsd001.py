@@ -29,7 +29,7 @@ class Root:
                 "max_length": 10,
             }
         )
-        attr: None | str = field(
+        attr: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

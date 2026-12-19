@@ -14,7 +14,7 @@ class Foo(Bar):
     class Meta:
         name = "foo"
 
-    e1: None | object = field(
+    e1: object | None = field(
         default=None,
         metadata={
             "type": "Element",

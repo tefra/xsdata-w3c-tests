@@ -13,7 +13,7 @@ class Elt1:
         name = "elt1"
         namespace = "urn:foo"
 
-    elt2: None | object = field(
+    elt2: object | None = field(
         default=None,
         metadata={
             "type": "Element",

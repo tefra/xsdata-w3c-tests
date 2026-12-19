@@ -32,7 +32,7 @@ class Doc:
 
     @dataclass(kw_only=True)
     class X:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -41,7 +41,7 @@ class Doc:
 
     @dataclass(kw_only=True)
     class Y:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

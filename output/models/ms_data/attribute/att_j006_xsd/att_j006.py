@@ -8,27 +8,27 @@ class Test:
     class Meta:
         name = "test"
 
-    complex_att: None | str = field(
+    complex_att: str | None = field(
         default=None,
         metadata={
             "name": "complexAtt",
             "type": "Attribute",
         },
     )
-    global_att: None | int = field(
+    global_att: int | None = field(
         default=None,
         metadata={
             "name": "globalAtt",
             "type": "Attribute",
         },
     )
-    item1: None | str = field(
+    item1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    item2: None | str = field(
+    item2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

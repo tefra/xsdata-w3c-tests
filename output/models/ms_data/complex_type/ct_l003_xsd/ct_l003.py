@@ -13,7 +13,7 @@ class FooTest:
             "white_space": "collapse",
         }
     )
-    my_attr: None | str = field(
+    my_attr: str | None = field(
         default=None,
         metadata={
             "name": "myAttr",

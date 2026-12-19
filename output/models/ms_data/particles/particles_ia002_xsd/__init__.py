@@ -5,7 +5,7 @@ from output.models.ms_data.particles.particles_ia002_xsd.particles_ia002 import 
 )
 
 __all__ = [
+    "T1",
     "Base",
     "Doc",
-    "T1",
 ]

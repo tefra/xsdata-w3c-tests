@@ -10,14 +10,14 @@ class T:
     class Meta:
         name = "t"
 
-    r: None | R = field(
+    r: R | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "importNS",
         },
     )
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

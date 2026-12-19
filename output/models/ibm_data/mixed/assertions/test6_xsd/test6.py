@@ -15,7 +15,7 @@ class BaseType:
             "namespace": "",
         },
     )
-    must_understand: None | str = field(
+    must_understand: str | None = field(
         default=None,
         metadata={
             "name": "mustUnderstand",
@@ -29,7 +29,7 @@ class DerivedType(BaseType):
     class Meta:
         name = "derivedType"
 
-    attr1: None | str = field(
+    attr1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

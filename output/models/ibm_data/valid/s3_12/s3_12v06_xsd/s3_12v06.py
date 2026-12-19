@@ -13,13 +13,13 @@ class ChildTypeBase:
     class Meta:
         name = "childTypeBase"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    dob: None | object = field(
+    dob: object | None = field(
         default=None,
         metadata={
             "name": "DOB",
@@ -33,7 +33,7 @@ class ChildTypeDerived(ChildTypeBase):
     class Meta:
         name = "childTypeDerived"
 
-    dob: None | XmlDate = field(
+    dob: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DOB",
@@ -54,7 +54,7 @@ class CtBase:
             "namespace": "",
         },
     )
-    number_of_children: None | int = field(
+    number_of_children: int | None = field(
         default=None,
         metadata={
             "name": "numberOfChildren",

@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class A:
-    a: None | object = field(
+    a: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -18,7 +18,7 @@ class A:
 
 @dataclass(kw_only=True)
 class B:
-    b: None | object = field(
+    b: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -42,7 +42,7 @@ class Base:
             "namespace": "http://xsdtesting",
         }
     )
-    e2: None | object = field(
+    e2: object | None = field(
         default=None,
         metadata={
             "type": "Element",

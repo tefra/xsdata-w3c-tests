@@ -6,10 +6,10 @@ from output.models.ms_data.schema.sch_g8_a_xsd.sch_g8_c import CtA as CCtA
 from output.models.ms_data.schema.sch_g8_a_xsd.sch_g8_c import Foo
 
 __all__ = [
-    "ACtA",
     "AE1",
-    "Root",
-    "CCtA",
     "CE1",
+    "ACtA",
+    "CCtA",
     "Foo",
+    "Root",
 ]

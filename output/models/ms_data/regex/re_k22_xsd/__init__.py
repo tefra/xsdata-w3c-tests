@@ -4,6 +4,6 @@ from output.models.ms_data.regex.re_k22_xsd.re_k22 import (
 )
 
 __all__ = [
-    "Regex",
     "Doc",
+    "Regex",
 ]

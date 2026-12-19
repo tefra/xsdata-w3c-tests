@@ -9,7 +9,7 @@ class FooTest:
         name = "fooTest"
         nillable = True
 
-    value: None | str = field(
+    value: str | None = field(
         metadata={
             "min_length": 3,
             "nillable": True,
@@ -22,7 +22,7 @@ class Root:
     class Meta:
         name = "root"
 
-    foo_test: None | FooTest = field(
+    foo_test: FooTest | None = field(
         metadata={
             "name": "fooTest",
             "type": "Element",

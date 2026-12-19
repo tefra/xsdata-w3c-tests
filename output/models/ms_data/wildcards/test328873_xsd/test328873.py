@@ -157,42 +157,42 @@ class Base:
     class Meta:
         name = "base"
 
-    sub: None | Derived2 = field(
+    sub: Derived2 | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "a",
         },
     )
-    sub2: None | Derived3 = field(
+    sub2: Derived3 | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "a",
         },
     )
-    sub3: None | Derived4 = field(
+    sub3: Derived4 | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "a",
         },
     )
-    sub4: None | Derived5 = field(
+    sub4: Derived5 | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "a",
         },
     )
-    sub5: None | Intersection1 = field(
+    sub5: Intersection1 | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "a",
         },
     )
-    sub6: None | Intersection2 = field(
+    sub6: Intersection2 | None = field(
         default=None,
         metadata={
             "type": "Element",

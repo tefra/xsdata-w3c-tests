@@ -10,7 +10,7 @@ class TitleType:
     class Meta:
         name = "titleType"
 
-    type_value: None | object = field(
+    type_value: object | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -45,7 +45,7 @@ class Root:
 
     @dataclass(kw_only=True)
     class TypeText(TitleType):
-        type_value: None | str = field(
+        type_value: str | None = field(
             default=None,
             metadata={
                 "name": "type",
@@ -55,7 +55,7 @@ class Root:
 
     @dataclass(kw_only=True)
     class TypeNumber(TitleType):
-        type_value: None | str = field(
+        type_value: str | None = field(
             default=None,
             metadata={
                 "name": "type",

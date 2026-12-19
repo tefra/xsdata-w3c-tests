@@ -12,7 +12,7 @@ class Root:
         nillable = True
         namespace = "ElemDecl/typeDef"
 
-    value: None | int = field(
+    value: int | None = field(
         metadata={
             "nillable": True,
         }

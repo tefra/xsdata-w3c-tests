@@ -16,14 +16,14 @@ from output.models.boeing_data.ipo2.ipo_xsd.ipo import (
 
 __all__ = [
     "AddressType",
-    "Ukaddress",
-    "Usaddress",
-    "Usstate",
-    "ItemsType",
-    "PurchaseOrderType",
     "Comment",
     "CustomerComment",
     "ItemShipBy",
+    "ItemsType",
     "PurchaseOrder",
+    "PurchaseOrderType",
     "ShipComment",
+    "Ukaddress",
+    "Usaddress",
+    "Usstate",
 ]

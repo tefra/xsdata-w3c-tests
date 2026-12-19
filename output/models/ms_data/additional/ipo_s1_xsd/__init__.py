@@ -12,11 +12,11 @@ from output.models.ms_data.additional.ipo_s1_xsd.ipo_s1_address import (
 )
 
 __all__ = [
-    "Items",
-    "PurchaseOrderType",
-    "Comment",
-    "PurchaseOrder",
     "Address",
+    "Comment",
+    "Items",
+    "PurchaseOrder",
+    "PurchaseOrderType",
     "Ukaddress",
     "Usaddress",
     "Usstate",

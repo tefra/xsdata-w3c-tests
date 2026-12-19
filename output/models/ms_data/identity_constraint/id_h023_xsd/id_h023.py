@@ -8,7 +8,7 @@ class Kid:
     class Meta:
         name = "kid"
 
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21,7 +21,7 @@ class Uidtype:
     class Meta:
         name = "uidtype"
 
-    hid: None | str = field(
+    hid: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -37,7 +37,7 @@ class Uidtype:
 
     @dataclass(kw_only=True)
     class Iid:
-        val: None | str = field(
+        val: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

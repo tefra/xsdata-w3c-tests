@@ -11,15 +11,15 @@ from output.models.ms_data.schema.sch_g7_a_xsd.sch_g7_d import CtA as DCtA
 from output.models.ms_data.schema.sch_g7_a_xsd.sch_g7_d import Foo as DFoo
 
 __all__ = [
-    "ACtA",
     "AE1",
-    "Root",
-    "BCtA",
     "BE1",
-    "CCtA",
     "CE1",
+    "DE1",
+    "ACtA",
+    "BCtA",
+    "CCtA",
     "CFoo",
     "DCtA",
-    "DE1",
     "DFoo",
+    "Root",
 ]

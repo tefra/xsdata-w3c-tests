@@ -13,7 +13,7 @@ class InternationalPrice:
         namespace = "http://xsdtesting"
 
     value: Decimal = field()
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -14,7 +14,7 @@ class Kid:
             "namespace": "",
         }
     )
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -33,7 +33,7 @@ class Uid:
             "namespace": "",
         }
     )
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

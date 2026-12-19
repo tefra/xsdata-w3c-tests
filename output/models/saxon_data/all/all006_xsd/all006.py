@@ -56,14 +56,14 @@ class Doc:
             "type": "Element",
         }
     )
-    target_namespace_element: None | object = field(
+    target_namespace_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
             "namespace": "##targetNamespace",
         },
     )
-    other_ns_element: None | object = field(
+    other_ns_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

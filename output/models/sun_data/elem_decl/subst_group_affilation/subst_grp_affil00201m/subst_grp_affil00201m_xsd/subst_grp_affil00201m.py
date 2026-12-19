@@ -10,7 +10,7 @@ class Element:
     class Meta:
         namespace = "ElemDecl/substGroupAffilation"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -24,7 +24,7 @@ class SuperElement:
     class Meta:
         namespace = "ElemDecl/substGroupAffilation"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -38,7 +38,7 @@ class SuperSuperElement:
     class Meta:
         namespace = "ElemDecl/substGroupAffilation"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -71,7 +71,7 @@ class Root:
             ),
         },
     )
-    separator: None | object = field(
+    separator: object | None = field(
         default=None,
         metadata={
             "name": "Separator",

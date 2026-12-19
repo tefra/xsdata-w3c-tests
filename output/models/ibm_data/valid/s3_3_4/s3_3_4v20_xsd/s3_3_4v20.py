@@ -16,19 +16,19 @@ class Root:
             "min_occurs": 1,
         },
     )
-    union_of_ids_attr1: None | int | bool | str = field(
+    union_of_ids_attr1: int | bool | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    union_of_ids_attr2: None | int | bool | str = field(
+    union_of_ids_attr2: int | bool | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    union_of_ids_attr3: None | int | bool | str = field(
+    union_of_ids_attr3: int | bool | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

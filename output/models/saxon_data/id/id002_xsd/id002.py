@@ -9,7 +9,7 @@ class Para:
         name = "para"
 
     value: str = field()
-    id_one: None | str = field(
+    id_one: str | None = field(
         default=None,
         metadata={
             "name": "id-one",

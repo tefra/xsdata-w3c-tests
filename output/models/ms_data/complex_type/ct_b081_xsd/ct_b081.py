@@ -15,7 +15,7 @@ class FooType:
             "namespace": "",
         }
     )
-    attr_test: None | object = field(
+    attr_test: object | None = field(
         default=None,
         metadata={
             "name": "attrTest",

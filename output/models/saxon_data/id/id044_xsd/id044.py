@@ -29,7 +29,7 @@ class Chap:
                 "type": "Attribute",
             }
         )
-        ref: None | Decimal = field(
+        ref: Decimal | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

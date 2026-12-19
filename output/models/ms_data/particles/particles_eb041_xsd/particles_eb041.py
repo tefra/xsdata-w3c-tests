@@ -10,14 +10,14 @@ class Foo:
     class Meta:
         name = "foo"
 
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    bar: None | Foo.Bar = field(
+    bar: Foo.Bar | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -27,7 +27,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Bar:
-        foo: None | object = field(
+        foo: object | None = field(
             default=None,
             metadata={
                 "type": "Element",

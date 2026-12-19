@@ -5,7 +5,7 @@ from output.models.ms_data.datatypes.facets.notation.notation_enumeration004_xsd
 )
 
 __all__ = [
-    "FooType",
     "FooAttrTest",
+    "FooType",
     "Test",
 ]

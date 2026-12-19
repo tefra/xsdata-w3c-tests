@@ -12,7 +12,7 @@ class B:
         nillable = True
         namespace = "a"
 
-    value: None | int = field(
+    value: int | None = field(
         metadata={
             "nillable": True,
         }
@@ -24,7 +24,7 @@ class T:
     class Meta:
         name = "t"
 
-    b: None | B = field(
+    b: B | None = field(
         metadata={
             "type": "Element",
             "namespace": "a",

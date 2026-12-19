@@ -9,7 +9,7 @@ class T1:
     class Meta:
         name = "t1"
 
-    att9: None | Decimal = field(
+    att9: Decimal | None = field(
         default=None,
         metadata={
             "type": "Attribute",

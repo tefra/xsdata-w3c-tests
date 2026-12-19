@@ -14,6 +14,6 @@ class NistschemaSvIvAtomicDecimalMinInclusive4:
 
     value: Decimal = field(
         metadata={
-            "min_inclusive": Decimal("325207740352921658"),
+            "min_inclusive": Decimal(325207740352921658),
         }
     )

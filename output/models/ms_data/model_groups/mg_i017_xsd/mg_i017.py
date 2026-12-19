@@ -10,8 +10,7 @@ class Foo:
         name = "foo"
 
     choice: (
-        None
-        | Foo.C1
+        Foo.C1
         | Foo.C2
         | Foo.C3
         | Foo.C4
@@ -19,6 +18,7 @@ class Foo:
         | Foo.S2
         | Foo.S3
         | Foo.S4
+        | None
     ) = field(
         default=None,
         metadata={
@@ -70,7 +70,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class C1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -80,7 +80,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class C2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -90,7 +90,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class C3:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -100,7 +100,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class C4:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -110,7 +110,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class S1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -120,7 +120,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class S2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -130,7 +130,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class S3:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -140,7 +140,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class S4:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

@@ -6,6 +6,6 @@ from output.models.sun_data.elem_decl.type_def.type_def00501m.type_def00501m1_xs
 
 __all__ = [
     "Global",
-    "Type",
     "Root",
+    "Type",
 ]

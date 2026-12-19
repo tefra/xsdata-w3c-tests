@@ -10,7 +10,7 @@ class Root:
     class Meta:
         name = "root"
 
-    space: None | SpaceValue = field(
+    space: SpaceValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

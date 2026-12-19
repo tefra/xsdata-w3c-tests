@@ -5,7 +5,7 @@ from output.models.ms_data.element.test115044_1_xsd.test115044_1 import (
 )
 
 __all__ = [
-    "E",
     "E1",
+    "E",
     "Root",
 ]

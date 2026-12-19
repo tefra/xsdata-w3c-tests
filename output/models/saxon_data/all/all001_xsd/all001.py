@@ -30,7 +30,7 @@ class Doc:
             "min_occurs": 2,
         },
     )
-    d: None | object = field(
+    d: object | None = field(
         default=None,
         metadata={
             "type": "Element",

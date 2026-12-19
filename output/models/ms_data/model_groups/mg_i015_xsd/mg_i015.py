@@ -10,8 +10,7 @@ class Foo:
         name = "foo"
 
     choice: (
-        None
-        | Foo.One
+        Foo.One
         | Foo.Two
         | Foo.Three
         | Foo.Four
@@ -23,6 +22,7 @@ class Foo:
         | Foo.Seven2
         | Foo.Eight
         | Foo.Eight2
+        | None
     ) = field(
         default=None,
         metadata={
@@ -94,7 +94,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class One:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -104,7 +104,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Two:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -114,7 +114,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Three:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -124,7 +124,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Four:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -134,7 +134,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Five:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -144,7 +144,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Five2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -154,7 +154,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Six:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -164,7 +164,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Six2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -174,7 +174,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Seven:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -184,7 +184,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Seven2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -194,7 +194,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Eight:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -204,7 +204,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class Eight2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

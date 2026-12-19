@@ -10,7 +10,7 @@ class AnyTypeElement:
     class Meta:
         namespace = "ElemDecl/typeDef"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -24,7 +24,7 @@ class DefaultTypeElement:
     class Meta:
         namespace = "ElemDecl/typeDef"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -40,7 +40,7 @@ class Root:
         namespace = "ElemDecl/typeDef"
 
     any_type_element_or_default_type_element: (
-        None | AnyTypeElement | DefaultTypeElement
+        AnyTypeElement | DefaultTypeElement | None
     ) = field(
         default=None,
         metadata={

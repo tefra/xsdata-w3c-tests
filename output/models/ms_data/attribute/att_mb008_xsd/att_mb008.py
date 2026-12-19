@@ -10,13 +10,13 @@ class AttRef:
     class Meta:
         name = "attRef"
 
-    ca1: None | object = field(
+    ca1: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    ca2: None | object = field(
+    ca2: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -31,7 +31,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | AttRef = field(
+    elem: AttRef | None = field(
         default=None,
         metadata={
             "type": "Element",

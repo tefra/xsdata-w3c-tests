@@ -11,7 +11,7 @@ class Base:
     class Meta:
         name = "base"
 
-    e1_or_e2: None | Base.E1 | Base.E2 = field(
+    e1_or_e2: Base.E1 | Base.E2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -44,7 +44,7 @@ class Testing(Base):
     class Meta:
         name = "testing"
 
-    e1_or_e2: None | Testing.E1 | Testing.E2 = field(
+    e1_or_e2: Testing.E1 | Testing.E2 | None = field(
         default=None,
         metadata={
             "type": "Elements",

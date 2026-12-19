@@ -9,7 +9,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    e1_or_e2: None | Foo.E1 | Foo.E2 = field(
+    e1_or_e2: Foo.E1 | Foo.E2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -30,7 +30,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class E1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -40,7 +40,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class E2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

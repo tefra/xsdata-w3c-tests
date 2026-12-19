@@ -11,7 +11,7 @@ class BCt:
     class Meta:
         name = "b-ct"
 
-    b1_or_b2: None | BCt.B1 | BCt.B2 = field(
+    b1_or_b2: BCt.B1 | BCt.B2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -29,7 +29,7 @@ class BCt:
             ),
         },
     )
-    b3_or_b4: None | BCt.B3 | BCt.B4 = field(
+    b3_or_b4: BCt.B3 | BCt.B4 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -50,7 +50,7 @@ class BCt:
 
     @dataclass(kw_only=True)
     class B1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -60,7 +60,7 @@ class BCt:
 
     @dataclass(kw_only=True)
     class B2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -70,7 +70,7 @@ class BCt:
 
     @dataclass(kw_only=True)
     class B3:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -80,7 +80,7 @@ class BCt:
 
     @dataclass(kw_only=True)
     class B4:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

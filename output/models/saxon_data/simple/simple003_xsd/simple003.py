@@ -24,13 +24,13 @@ class Chap:
     @dataclass(kw_only=True)
     class Section:
         value: str = field()
-        nr: None | Decimal = field(
+        nr: Decimal | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
             },
         )
-        ref: None | Decimal = field(
+        ref: Decimal | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -60,7 +60,7 @@ class Doc:
             ),
         },
     )
-    date: None | str = field(
+    date: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -25,13 +25,13 @@ class People:
     @dataclass(kw_only=True)
     class Person:
         value: str = field()
-        parent: None | str = field(
+        parent: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
             },
         )
-        birthday: None | XmlDate = field(
+        birthday: XmlDate | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

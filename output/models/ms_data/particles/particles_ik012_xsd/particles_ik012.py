@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class B:
-    c1_or_c2: None | int | bool | object = field(
+    c1_or_c2: int | bool | object | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -38,7 +38,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

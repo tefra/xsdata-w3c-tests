@@ -5,7 +5,7 @@ from output.models.sun_data.ctype.abstract.abstract00101m.abstract00101m1_xsd.ab
 )
 
 __all__ = [
-    "A",
     "B1",
+    "A",
     "B",
 ]

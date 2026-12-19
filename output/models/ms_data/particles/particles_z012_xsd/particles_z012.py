@@ -24,7 +24,7 @@ class Ct1:
     class Meta:
         name = "CT1"
 
-    att1: None | bool | float | int | MyType10Value = field(
+    att1: bool | float | int | MyType10Value | None = field(
         default=None,
         metadata={
             "type": "Attribute",

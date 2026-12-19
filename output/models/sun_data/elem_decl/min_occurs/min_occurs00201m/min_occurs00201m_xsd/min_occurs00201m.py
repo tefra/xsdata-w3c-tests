@@ -10,7 +10,7 @@ class Local:
     class Meta:
         namespace = "ElemDecl/minOccurs"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

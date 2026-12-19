@@ -10,7 +10,7 @@ class Ct:
     class Meta:
         name = "ct"
 
-    a: None | object = field(
+    a: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -25,7 +25,7 @@ class Elem:
         name = "elem"
         namespace = "urn:bar"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

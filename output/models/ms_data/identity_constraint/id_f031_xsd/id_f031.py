@@ -25,7 +25,7 @@ class Rtype:
         name = "rtype"
 
     value: str = field()
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -38,7 +38,7 @@ class T:
     class Meta:
         name = "t"
 
-    r2_or_r: None | R2 | R = field(
+    r2_or_r: R2 | R | None = field(
         default=None,
         metadata={
             "type": "Elements",

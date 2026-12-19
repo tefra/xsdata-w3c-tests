@@ -11,13 +11,13 @@ class Doc:
         name = "doc"
 
     value: XmlDate = field()
-    evidence: None | object = field(
+    evidence: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    open_com_element: None | object = field(
+    open_com_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

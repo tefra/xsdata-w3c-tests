@@ -9,7 +9,7 @@ class Bar:
     class Meta:
         name = "bar"
 
-    e1_or_e2: None | Bar.E1 | Bar.E2 = field(
+    e1_or_e2: Bar.E1 | Bar.E2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -30,7 +30,7 @@ class Bar:
 
     @dataclass(kw_only=True)
     class E1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -40,7 +40,7 @@ class Bar:
 
     @dataclass(kw_only=True)
     class E2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

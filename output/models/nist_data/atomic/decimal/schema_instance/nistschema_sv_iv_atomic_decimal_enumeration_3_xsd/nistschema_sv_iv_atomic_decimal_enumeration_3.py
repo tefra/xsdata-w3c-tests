@@ -8,9 +8,9 @@ __NAMESPACE__ = "NISTSchema-SV-IV-atomic-decimal-enumeration-3-NS"
 
 
 class NistschemaSvIvAtomicDecimalEnumeration3Type(Enum):
-    VALUE_840 = Decimal("840")
+    VALUE_840 = Decimal(840)
     VALUE_MINUS_584_55228 = Decimal("-584.55228")
-    VALUE_MINUS_97585886185 = Decimal("-97585886185")
+    VALUE_MINUS_97585886185 = Decimal(-97585886185)
     VALUE_0_672 = Decimal("0.672")
     VALUE_MINUS_75_62365 = Decimal("-75.62365")
     VALUE_MINUS_7_335 = Decimal("-7.335")

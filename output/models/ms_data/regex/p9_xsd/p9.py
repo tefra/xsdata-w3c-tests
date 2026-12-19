@@ -12,7 +12,7 @@ class MyEnum(StrEnum):
 
 @dataclass(kw_only=True)
 class Regex:
-    att: None | MyEnum = field(
+    att: MyEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",

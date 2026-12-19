@@ -11,7 +11,7 @@ class E1:
         name = "e1"
         namespace = "bar"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -26,7 +26,7 @@ class E2:
         name = "e2"
         namespace = "bar"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -41,7 +41,7 @@ class ImpElem1:
         name = "impElem1"
         namespace = "bar"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

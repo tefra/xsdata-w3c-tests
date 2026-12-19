@@ -29,7 +29,7 @@ class MyType:
             "namespace": "",
         }
     )
-    my_attr: None | object = field(
+    my_attr: object | None = field(
         default=None,
         metadata={
             "name": "myAttr",
@@ -43,7 +43,7 @@ class FooType(MyType):
     class Meta:
         name = "fooType"
 
-    my_element4: None | str = field(
+    my_element4: str | None = field(
         default=None,
         metadata={
             "name": "myElement4",

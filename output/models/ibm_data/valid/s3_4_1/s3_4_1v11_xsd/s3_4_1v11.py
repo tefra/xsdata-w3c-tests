@@ -12,7 +12,7 @@ class Root:
         name = "root"
         namespace = "a"
 
-    version: None | Decimal = field(
+    version: Decimal | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -25,7 +25,7 @@ class Zing:
     class Meta:
         name = "zing"
 
-    g_or_e: None | G | E = field(
+    g_or_e: G | E | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -47,7 +47,7 @@ class Zing:
             "namespace": "",
         }
     )
-    local_element: None | object = field(
+    local_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

@@ -4,6 +4,6 @@ from output.models.sun_data.elem_decl.annotation.annotation00101m.annotation0010
 )
 
 __all__ = [
-    "Test",
     "Root",
+    "Test",
 ]

@@ -20,7 +20,7 @@ class Foo:
         name = "foo"
         namespace = "http://foobar"
 
-    target_namespace_w3_org_1999_xhtml_element: None | object = field(
+    target_namespace_w3_org_1999_xhtml_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

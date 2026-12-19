@@ -8,13 +8,13 @@ class AttRef:
     class Meta:
         name = "attRef"
 
-    foo: None | str = field(
+    foo: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | object = field(
+    att2: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -27,7 +27,7 @@ class Doc:
     class Meta:
         name = "doc"
 
-    elem: None | AttRef = field(
+    elem: AttRef | None = field(
         default=None,
         metadata={
             "type": "Element",

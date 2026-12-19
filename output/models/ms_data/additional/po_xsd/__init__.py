@@ -7,9 +7,9 @@ from output.models.ms_data.additional.po_xsd.po import (
 )
 
 __all__ = [
+    "Comment",
     "Items",
+    "PurchaseOrder",
     "PurchaseOrderType",
     "Usaddress",
-    "Comment",
-    "PurchaseOrder",
 ]

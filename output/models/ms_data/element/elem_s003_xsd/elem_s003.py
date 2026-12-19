@@ -10,7 +10,7 @@ class CInvalid:
     class Meta:
         name = "c_invalid"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -30,7 +30,7 @@ class Cs:
             "max_length": 2,
         }
     )
-    a: None | object = field(
+    a: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -70,7 +70,7 @@ class Cc(Cs):
     class Meta:
         name = "cc"
 
-    b: None | object = field(
+    b: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -84,7 +84,7 @@ class Root:
         name = "root"
         namespace = "http://xsdtesting"
 
-    fe1_valid_or_fe_valid: None | Fe1Valid | FeValid = field(
+    fe1_valid_or_fe_valid: Fe1Valid | FeValid | None = field(
         default=None,
         metadata={
             "type": "Elements",

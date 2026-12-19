@@ -11,7 +11,7 @@ class Bar:
         name = "bar"
         namespace = "http://foobar"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -26,7 +26,7 @@ class Foo:
         name = "foo"
         namespace = "http://foobar"
 
-    target_namespace_element: None | object = field(
+    target_namespace_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

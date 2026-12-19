@@ -10,14 +10,14 @@ class T1:
     class Meta:
         name = "t1"
 
-    a: None | object = field(
+    a: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://xsdtesting",
         },
     )
-    b: None | object = field(
+    b: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -31,7 +31,7 @@ class Base:
     class Meta:
         name = "base"
 
-    e1: list[None | T1] = field(
+    e1: list[T1 | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",

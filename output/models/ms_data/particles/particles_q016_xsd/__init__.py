@@ -9,7 +9,7 @@ from output.models.ms_data.particles.particles_q016_xsd.particles_q016_imp impor
 
 __all__ = [
     "B",
-    "R",
     "Doc",
     "Foo",
+    "R",
 ]

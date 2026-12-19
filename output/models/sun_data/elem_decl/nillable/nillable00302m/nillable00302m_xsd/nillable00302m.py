@@ -12,7 +12,7 @@ class Root:
         nillable = True
         namespace = "ElemDecl/nillable"
 
-    local: None | object = field(
+    local: object | None = field(
         default=None,
         metadata={
             "name": "Local",

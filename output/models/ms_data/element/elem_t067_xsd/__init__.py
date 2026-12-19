@@ -17,11 +17,11 @@ from output.models.ms_data.element.elem_t067_xsd.elem_t067 import (
 )
 
 __all__ = [
+    "EA",
+    "RA",
     "A",
     "Ca",
-    "EA",
     "ECa",
-    "RA",
     "RCa",
     "Root",
     "Sa1",

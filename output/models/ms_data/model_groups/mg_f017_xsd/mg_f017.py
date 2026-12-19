@@ -8,56 +8,56 @@ class Foo:
     class Meta:
         name = "foo"
 
-    c1: None | object = field(
+    c1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c2: None | object = field(
+    c2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c3: None | object = field(
+    c3: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c4: None | object = field(
+    c4: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    s1: None | object = field(
+    s1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    s2: None | object = field(
+    s2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    s3: None | object = field(
+    s3: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    s4: None | object = field(
+    s4: object | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -9,14 +9,14 @@ class MyType:
     class Meta:
         name = "myType"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",
         },
     )
-    my_attr: None | object = field(
+    my_attr: object | None = field(
         default=None,
         metadata={
             "name": "myAttr",

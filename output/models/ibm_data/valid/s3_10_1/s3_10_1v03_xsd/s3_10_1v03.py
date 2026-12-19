@@ -10,7 +10,7 @@ class T:
     class Meta:
         name = "t"
 
-    q_element: None | object = field(
+    q_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

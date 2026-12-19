@@ -25,7 +25,7 @@ class Doc:
                 "type": "Attribute",
             },
         )
-        foo: None | object = field(
+        foo: object | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

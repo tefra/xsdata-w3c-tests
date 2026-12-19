@@ -6,9 +6,9 @@ from output.models.ms_data.datatypes.decimal_xsd.decimal import SimpleTest
 
 obj = Root(
     complex_test=ComplexTest(
-        comp_foo=Decimal('0')
+        comp_foo=Decimal(0)
     ),
     simple_test=SimpleTest(
-        value=Decimal('0')
+        value=Decimal(0)
     )
 )

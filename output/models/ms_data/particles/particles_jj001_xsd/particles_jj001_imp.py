@@ -10,7 +10,7 @@ class ExtRefType:
     class Meta:
         name = "extRefType"
 
-    imp_e1: None | object = field(
+    imp_e1: object | None = field(
         default=None,
         metadata={
             "name": "impE1",
@@ -18,7 +18,7 @@ class ExtRefType:
             "namespace": "http://importedXSD",
         },
     )
-    imp_e2: None | object = field(
+    imp_e2: object | None = field(
         default=None,
         metadata={
             "name": "impE2",
@@ -26,7 +26,7 @@ class ExtRefType:
             "namespace": "http://importedXSD",
         },
     )
-    imp_a1: None | object = field(
+    imp_a1: object | None = field(
         default=None,
         metadata={
             "name": "impA1",
@@ -40,14 +40,14 @@ class ImpBase:
     class Meta:
         name = "impBase"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",
         },
     )
-    e2: None | object = field(
+    e2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -62,7 +62,7 @@ class ImpElem1:
         name = "impElem1"
         namespace = "http://importedXSD"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

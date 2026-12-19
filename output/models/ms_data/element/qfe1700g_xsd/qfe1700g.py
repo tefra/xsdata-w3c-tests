@@ -9,21 +9,21 @@ class E1:
         name = "e1"
         nillable = True
 
-    e3: None | object = field(
+    e3: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    e4: None | object = field(
+    e4: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    e5: None | object = field(
+    e5: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -37,7 +37,7 @@ class Root:
     class Meta:
         name = "root"
 
-    e1: None | E1 = field(
+    e1: E1 | None = field(
         metadata={
             "type": "Element",
             "nillable": True,

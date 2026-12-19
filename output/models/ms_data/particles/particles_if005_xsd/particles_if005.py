@@ -11,7 +11,7 @@ class Base:
     class Meta:
         name = "base"
 
-    e1_or_e2: None | Base.E1 | Base.E2 = field(
+    e1_or_e2: Base.E1 | Base.E2 | None = field(
         default=None,
         metadata={
             "type": "Elements",

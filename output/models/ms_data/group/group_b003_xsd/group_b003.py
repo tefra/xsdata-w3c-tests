@@ -9,28 +9,28 @@ class ComplexType:
     class Meta:
         name = "complexType"
 
-    r1: None | object = field(
+    r1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    r2: None | object = field(
+    r2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    r3: None | object = field(
+    r3: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    r4: None | object = field(
+    r4: object | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -12,4 +12,4 @@ class Root:
         name = "root"
         namespace = "ElemDecl/valueConstraint"
 
-    value: Decimal = field(default=Decimal("12"))
+    value: Decimal = field(default=Decimal(12))

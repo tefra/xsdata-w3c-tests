@@ -8,7 +8,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21,13 +21,13 @@ class TestElem(Foo):
     class Meta:
         name = "testElem"
 
-    model: None | object = field(
+    model: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

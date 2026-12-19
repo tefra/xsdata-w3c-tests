@@ -11,7 +11,7 @@ class E:
         name = "e"
         namespace = "foo"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -35,7 +35,7 @@ class Root:
         name = "root"
         namespace = "foo"
 
-    e1_or_e: None | E1 | E = field(
+    e1_or_e: E1 | E | None = field(
         default=None,
         metadata={
             "type": "Elements",

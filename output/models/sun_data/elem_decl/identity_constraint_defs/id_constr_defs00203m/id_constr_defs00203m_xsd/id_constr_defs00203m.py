@@ -25,7 +25,7 @@ class Root:
     @dataclass(kw_only=True)
     class Person:
         value: str = field()
-        birthday: None | XmlDate = field(
+        birthday: XmlDate | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

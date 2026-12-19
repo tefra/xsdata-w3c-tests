@@ -13,7 +13,7 @@ class A:
         name = "a"
         namespace = "nsConstraint"
 
-    other_element: None | object = field(
+    other_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

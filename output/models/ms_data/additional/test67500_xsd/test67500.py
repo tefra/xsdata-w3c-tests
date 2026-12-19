@@ -9,7 +9,7 @@ class MyType:
     class Meta:
         name = "myType"
 
-    att: None | QName = field(
+    att: QName | None = field(
         default=None,
         metadata={
             "type": "Attribute",

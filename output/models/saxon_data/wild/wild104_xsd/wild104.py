@@ -49,7 +49,7 @@ class Note:
         name = "note"
         namespace = "http://example.com/sample"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Element",

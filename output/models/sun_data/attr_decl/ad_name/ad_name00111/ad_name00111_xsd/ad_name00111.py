@@ -11,49 +11,49 @@ class Root:
         name = "root"
         namespace = "AttrDecl/name"
 
-    a_a: None | int = field(
+    a_a: int | None = field(
         default=None,
         metadata={
             "name": "a--a",
             "type": "Attribute",
         },
     )
-    b_b: None | int = field(
+    b_b: int | None = field(
         default=None,
         metadata={
             "name": "b..b",
             "type": "Attribute",
         },
     )
-    c_c: None | int = field(
+    c_c: int | None = field(
         default=None,
         metadata={
             "name": "c__c",
             "type": "Attribute",
         },
     )
-    d_d: None | int = field(
+    d_d: int | None = field(
         default=None,
         metadata={
             "name": "d··d",
             "type": "Attribute",
         },
     )
-    e_e: None | int = field(
+    e_e: int | None = field(
         default=None,
         metadata={
             "name": "e··e",
             "type": "Attribute",
         },
     )
-    f_f: None | int = field(
+    f_f: int | None = field(
         default=None,
         metadata={
             "name": "f۝۝f",
             "type": "Attribute",
         },
     )
-    g_g: None | int = field(
+    g_g: int | None = field(
         default=None,
         metadata={
             "name": "g۞۞g",

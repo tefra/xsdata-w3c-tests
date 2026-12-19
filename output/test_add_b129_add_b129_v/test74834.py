@@ -105,7 +105,7 @@ obj = Datafile(
                 value=Decimal('-188.5808')
             ),
             Datafile.Nonstringsection.Money(
-                value=Decimal('0')
+                value=Decimal(0)
             ),
             Datafile.Nonstringsection.Money(
                 value=Decimal('188.5808')

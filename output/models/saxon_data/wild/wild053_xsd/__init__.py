@@ -13,8 +13,8 @@ from output.models.saxon_data.wild.wild053_xsd.wild053imp import (
 
 __all__ = [
     "Root",
-    "Wild053Zang",
     "Wild053ImpZang",
+    "Wild053Zang",
     "Zeng",
     "Zing",
     "Zong",

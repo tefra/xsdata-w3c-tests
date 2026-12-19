@@ -127,7 +127,7 @@ class T:
             "max_occurs": 10,
         },
     )
-    c: None | C = field(
+    c: C | None = field(
         default=None,
         metadata={
             "type": "Element",

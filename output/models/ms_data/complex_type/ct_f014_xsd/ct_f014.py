@@ -9,7 +9,7 @@ class MyType:
     class Meta:
         name = "myType"
 
-    my_element_or_my_element2: None | MyType.MyElement | MyType.MyElement2 = (
+    my_element_or_my_element2: MyType.MyElement | MyType.MyElement2 | None = (
         field(
             default=None,
             metadata={
@@ -29,7 +29,7 @@ class MyType:
             },
         )
     )
-    my_attr: None | object = field(
+    my_attr: object | None = field(
         default=None,
         metadata={
             "name": "myAttr",

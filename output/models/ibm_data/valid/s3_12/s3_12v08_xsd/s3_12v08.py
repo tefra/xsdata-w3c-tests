@@ -11,13 +11,13 @@ class ChildType:
     class Meta:
         name = "childType"
 
-    type1: None | bool = field(
+    type1: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type2: None | bool = field(
+    type2: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

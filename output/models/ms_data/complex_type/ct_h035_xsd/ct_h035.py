@@ -10,7 +10,7 @@ class MyType:
         name = "myType"
 
     my_element1_or_my_element2_or_my_element3: (
-        None | MyType.MyElement1 | MyType.MyElement2 | MyType.MyElement3
+        MyType.MyElement1 | MyType.MyElement2 | MyType.MyElement3 | None
     ) = field(
         default=None,
         metadata={
@@ -60,7 +60,7 @@ class FooType(MyType):
     class Meta:
         name = "fooType"
 
-    my_element4: None | str = field(
+    my_element4: str | None = field(
         default=None,
         metadata={
             "name": "myElement4",

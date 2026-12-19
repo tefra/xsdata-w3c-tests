@@ -28,7 +28,7 @@ class Computer:
             "namespace": "",
         }
     )
-    speaker: None | str = field(
+    speaker: str | None = field(
         default=None,
         metadata={
             "type": "Element",

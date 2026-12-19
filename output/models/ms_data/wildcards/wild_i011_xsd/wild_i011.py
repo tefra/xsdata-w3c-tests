@@ -11,7 +11,7 @@ class Bar:
         name = "bar"
         namespace = "http://xsdtesting"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -26,14 +26,14 @@ class Foo:
         name = "foo"
         namespace = "http://xsdtesting"
 
-    other_element: None | object = field(
+    other_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
             "namespace": "##other",
         },
     )
-    a_element: None | object = field(
+    a_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

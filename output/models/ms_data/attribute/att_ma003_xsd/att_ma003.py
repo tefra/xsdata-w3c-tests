@@ -11,13 +11,13 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | Doc.Elem = field(
+    elem: Doc.Elem | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    ga1: None | int = field(
+    ga1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -27,14 +27,14 @@ class Doc:
 
     @dataclass(kw_only=True)
     class Elem:
-        ga1: None | int = field(
+        ga1: int | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
                 "namespace": "http://xsdtesting",
             },
         )
-        ga2: None | int = field(
+        ga2: int | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

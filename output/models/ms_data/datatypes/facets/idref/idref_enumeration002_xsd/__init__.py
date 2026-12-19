@@ -5,7 +5,7 @@ from output.models.ms_data.datatypes.facets.idref.idref_enumeration002_xsd.idref
 )
 
 __all__ = [
-    "FooType",
     "FooAttrTest",
+    "FooType",
     "Test",
 ]

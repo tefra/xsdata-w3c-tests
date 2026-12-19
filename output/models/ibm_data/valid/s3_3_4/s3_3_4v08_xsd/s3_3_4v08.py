@@ -9,7 +9,7 @@ class Ids:
     class Meta:
         name = "ids"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

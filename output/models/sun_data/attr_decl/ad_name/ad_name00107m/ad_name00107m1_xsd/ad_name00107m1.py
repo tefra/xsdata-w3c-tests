@@ -11,49 +11,49 @@ class Root:
         name = "root"
         namespace = "AttrDecl/name"
 
-    number00: None | int = field(
+    number00: int | None = field(
         default=None,
         metadata={
             "name": "number00一",
             "type": "Attribute",
         },
     )
-    number10: None | int = field(
+    number10: int | None = field(
         default=None,
         metadata={
             "name": "number10盒",
             "type": "Attribute",
         },
     )
-    number20: None | int = field(
+    number20: int | None = field(
         default=None,
         metadata={
             "name": "number20龥",
             "type": "Attribute",
         },
     )
-    number01: None | int = field(
+    number01: int | None = field(
         default=None,
         metadata={
             "name": "number01〇",
             "type": "Attribute",
         },
     )
-    number02: None | int = field(
+    number02: int | None = field(
         default=None,
         metadata={
             "name": "number02〡",
             "type": "Attribute",
         },
     )
-    number12: None | int = field(
+    number12: int | None = field(
         default=None,
         metadata={
             "name": "number12〥",
             "type": "Attribute",
         },
     )
-    number22: None | int = field(
+    number22: int | None = field(
         default=None,
         metadata={
             "name": "number22〩",

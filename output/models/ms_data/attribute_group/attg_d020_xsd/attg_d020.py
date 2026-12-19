@@ -11,14 +11,14 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    att1: None | str = field(
+    att1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://xsdtesting",
         },
     )
-    abc: None | object = field(
+    abc: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

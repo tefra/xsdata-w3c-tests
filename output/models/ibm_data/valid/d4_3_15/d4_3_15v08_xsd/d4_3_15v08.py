@@ -9,7 +9,7 @@ class ComType:
         name = "comType"
 
     value: int = field()
-    attr: None | str = field(
+    attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

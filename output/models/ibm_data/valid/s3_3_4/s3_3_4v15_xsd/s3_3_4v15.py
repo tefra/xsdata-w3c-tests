@@ -14,7 +14,7 @@ class Root:
             "tokens": True,
         },
     )
-    idref_attr: None | str = field(
+    idref_attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

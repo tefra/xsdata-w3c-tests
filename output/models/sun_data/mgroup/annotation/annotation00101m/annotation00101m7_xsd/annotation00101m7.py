@@ -13,7 +13,7 @@ class Root:
         name = "root"
         namespace = "MGroup/annotation"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -27,7 +27,7 @@ class TheType:
     class Meta:
         name = "theType"
 
-    c_or_date: None | int | XmlDate = field(
+    c_or_date: int | XmlDate | None = field(
         default=None,
         metadata={
             "type": "Elements",

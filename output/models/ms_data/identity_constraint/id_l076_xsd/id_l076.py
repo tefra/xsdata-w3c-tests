@@ -17,7 +17,7 @@ class Ttype:
         name = "ttype"
 
     value: str = field()
-    col: None | str = field(
+    col: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

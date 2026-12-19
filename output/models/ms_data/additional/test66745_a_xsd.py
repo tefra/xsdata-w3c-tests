@@ -10,7 +10,7 @@ class Foo:
         name = "foo"
         namespace = "foo"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -25,7 +25,7 @@ class Foo1(Foo):
         name = "foo1"
         namespace = "foo1"
 
-    x: None | int = field(
+    x: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

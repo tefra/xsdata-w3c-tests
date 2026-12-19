@@ -7,7 +7,7 @@ from output.models.ms_data.additional.test93276_xsd.test93276_types import (
 )
 
 __all__ = [
-    "T0020V1Type",
-    "Root",
     "GlobalAddressTypeValues",
+    "Root",
+    "T0020V1Type",
 ]

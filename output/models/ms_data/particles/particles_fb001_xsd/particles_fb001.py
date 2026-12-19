@@ -11,7 +11,7 @@ class Base:
     class Meta:
         name = "base"
 
-    c1_or_c2: None | Base.C1 | Base.C2 = field(
+    c1_or_c2: Base.C1 | Base.C2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -32,7 +32,7 @@ class Base:
 
     @dataclass(kw_only=True)
     class C1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -42,7 +42,7 @@ class Base:
 
     @dataclass(kw_only=True)
     class C2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -57,7 +57,7 @@ class Doc(Base):
         name = "doc"
         namespace = "http://xsdtesting"
 
-    g1_or_g2: None | Doc.G1 | Doc.G2 = field(
+    g1_or_g2: Doc.G1 | Doc.G2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -76,7 +76,7 @@ class Doc(Base):
 
     @dataclass(kw_only=True)
     class G1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -85,7 +85,7 @@ class Doc(Base):
 
     @dataclass(kw_only=True)
     class G2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

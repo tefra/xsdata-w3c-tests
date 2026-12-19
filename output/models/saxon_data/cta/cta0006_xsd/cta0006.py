@@ -12,13 +12,13 @@ class MessageType:
     class Meta:
         name = "messageType"
 
-    kind: None | QName = field(
+    kind: QName | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    value: None | Decimal | int | XmlDate | XmlTime | QName | str = field(
+    value: Decimal | int | XmlDate | XmlTime | QName | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

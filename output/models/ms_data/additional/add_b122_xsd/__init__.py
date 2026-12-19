@@ -18,9 +18,6 @@ from output.models.ms_data.additional.add_b122_xsd.add_b122 import (
 )
 
 __all__ = [
-    "Att1",
-    "Att2",
-    "Ct1",
     "E1",
     "E2",
     "E3",
@@ -33,5 +30,8 @@ __all__ = [
     "M4",
     "M5",
     "M6",
+    "Att1",
+    "Att2",
+    "Ct1",
     "Root",
 ]

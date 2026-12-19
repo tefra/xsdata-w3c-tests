@@ -5,7 +5,7 @@ from output.models.saxon_data.override.over003_xsd.over003 import (
 from output.models.saxon_data.override.over003_xsd.over003a import Doc
 
 __all__ = [
+    "Doc",
     "Para",
     "Para2",
-    "Doc",
 ]

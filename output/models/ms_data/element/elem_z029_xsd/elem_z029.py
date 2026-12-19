@@ -9,7 +9,7 @@ class Doc:
         name = "doc"
         nillable = True
 
-    value: None | str = field(
+    value: str | None = field(
         default="abc",
         metadata={
             "nillable": True,

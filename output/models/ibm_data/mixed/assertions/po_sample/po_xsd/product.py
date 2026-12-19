@@ -9,17 +9,17 @@ class Item:
     class Meta:
         name = "ITEM"
 
-    quantity: None | int = field(
+    quantity: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    price: None | Decimal = field(
+    price: Decimal | None = field(
         default=None,
         metadata={
             "type": "Attribute",
-            "min_inclusive": Decimal("0"),
+            "min_inclusive": Decimal(0),
         },
     )
 
@@ -42,7 +42,7 @@ class ShortItemDefn(Item):
     class Meta:
         name = "SHORT_ITEM_DEFN"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

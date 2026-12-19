@@ -9,7 +9,7 @@ class Uid:
         name = "uid"
         nillable = True
 
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -22,7 +22,7 @@ class Root:
     class Meta:
         name = "root"
 
-    uid: list[None | Uid] = field(
+    uid: list[Uid | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",

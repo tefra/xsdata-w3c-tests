@@ -9,7 +9,7 @@ class MyBase:
         name = "myBase"
 
     value: str = field()
-    a: None | int = field(
+    a: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

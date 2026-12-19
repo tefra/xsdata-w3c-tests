@@ -8,7 +8,7 @@ class Bar:
     class Meta:
         name = "bar"
 
-    e1: None | str = field(
+    e1: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -22,7 +22,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    e1_or_e2: None | str | Bar = field(
+    e1_or_e2: str | Bar | None = field(
         default=None,
         metadata={
             "type": "Elements",

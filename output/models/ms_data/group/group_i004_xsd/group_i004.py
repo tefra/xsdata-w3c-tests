@@ -8,21 +8,21 @@ class Elem:
     class Meta:
         name = "elem"
 
-    a1: None | object = field(
+    a1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    b1: None | object = field(
+    b1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    b2: None | object = field(
+    b2: object | None = field(
         default=None,
         metadata={
             "type": "Element",

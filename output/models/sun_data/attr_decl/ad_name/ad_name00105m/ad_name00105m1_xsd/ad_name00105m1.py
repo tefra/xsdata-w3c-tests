@@ -11,7 +11,7 @@ class Root:
         name = "root"
         namespace = "AttrDecl/name"
 
-    value_00: None | int = field(
+    value_00: int | None = field(
         default=None,
         metadata={
             "name": "_00",

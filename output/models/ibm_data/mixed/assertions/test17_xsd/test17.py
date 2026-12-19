@@ -5,28 +5,28 @@ from dataclasses import dataclass, field
 
 @dataclass(kw_only=True)
 class X:
-    a: None | str = field(
+    a: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    b: None | str = field(
+    b: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c: None | str = field(
+    c: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    d: None | str = field(
+    d: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -37,28 +37,28 @@ class X:
 
 @dataclass(kw_only=True)
 class Y:
-    a: None | str = field(
+    a: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    b: None | str = field(
+    b: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c: None | str = field(
+    c: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    d: None | str = field(
+    d: str | None = field(
         default=None,
         metadata={
             "type": "Element",

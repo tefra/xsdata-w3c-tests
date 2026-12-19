@@ -8,7 +8,7 @@ class ComplexType:
     class Meta:
         name = "complexType"
 
-    r1: None | object = field(
+    r1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -22,7 +22,7 @@ class Elem(ComplexType):
     class Meta:
         name = "elem"
 
-    a: None | object = field(
+    a: object | None = field(
         default=None,
         metadata={
             "type": "Element",

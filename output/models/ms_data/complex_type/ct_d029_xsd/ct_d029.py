@@ -31,7 +31,7 @@ class FooType(MyType):
             "type": "Ignore",
         },
     )
-    my_attr: None | object = field(
+    my_attr: object | None = field(
         default=None,
         metadata={
             "name": "myAttr",

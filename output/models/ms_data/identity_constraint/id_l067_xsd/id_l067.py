@@ -22,7 +22,7 @@ class Ttype:
     @dataclass(kw_only=True)
     class Row:
         value: str = field()
-        col: None | str = field(
+        col: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

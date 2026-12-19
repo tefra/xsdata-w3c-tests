@@ -58,7 +58,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class D:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

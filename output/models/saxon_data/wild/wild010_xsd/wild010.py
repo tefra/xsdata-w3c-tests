@@ -11,7 +11,7 @@ class Eden:
         name = "eden"
         namespace = "http://eden.com/"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

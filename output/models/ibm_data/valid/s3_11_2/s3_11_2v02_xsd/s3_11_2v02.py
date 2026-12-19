@@ -11,13 +11,13 @@ class Numtype:
         name = "numtype"
 
     value: int = field()
-    id_1: None | int = field(
+    id_1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id_2: None | str = field(
+    id_2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

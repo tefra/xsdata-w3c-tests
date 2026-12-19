@@ -31,14 +31,14 @@ class FooType(MyType):
             "type": "Ignore",
         },
     )
-    my_attr: None | object = field(
+    my_attr: object | None = field(
         default=None,
         metadata={
             "name": "myAttr",
             "type": "Attribute",
         },
     )
-    my_attr1: None | object = field(
+    my_attr1: object | None = field(
         default=None,
         metadata={
             "name": "myAttr1",

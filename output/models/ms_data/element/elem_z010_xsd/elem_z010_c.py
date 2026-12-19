@@ -12,7 +12,7 @@ class C(D):
     class Meta:
         name = "c"
 
-    c: None | object = field(
+    c: object | None = field(
         default=None,
         metadata={
             "type": "Element",

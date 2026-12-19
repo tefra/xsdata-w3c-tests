@@ -9,7 +9,7 @@ class Bar:
     class Meta:
         name = "bar"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -46,7 +46,7 @@ class Base:
 
     @dataclass(kw_only=True)
     class Foo:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -56,7 +56,7 @@ class Base:
 
     @dataclass(kw_only=True)
     class Bar:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -70,7 +70,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

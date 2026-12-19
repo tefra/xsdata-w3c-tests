@@ -22,21 +22,21 @@ class Root:
         namespace = "http://xstest-tns/schema11_D3_4_28_v02"
 
     value: str = field()
-    attrd_time_stamp_type: None | XmlDateTime = field(
+    attrd_time_stamp_type: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "attrdTimeStampType",
             "type": "Attribute",
         },
     )
-    attrd_time_stamp_enumeration: None | DTimeStampEnumeration = field(
+    attrd_time_stamp_enumeration: DTimeStampEnumeration | None = field(
         default=None,
         metadata={
             "name": "attrdTimeStampEnumeration",
             "type": "Attribute",
         },
     )
-    attrd_time_stamp_pattern: None | str = field(
+    attrd_time_stamp_pattern: str | None = field(
         default=None,
         metadata={
             "name": "attrdTimeStampPattern",
@@ -44,7 +44,7 @@ class Root:
             "pattern": r"[2][0][0][0-9][-][0-1][1-2][-][0-2][1-8][T][0]*.*",
         },
     )
-    attrd_time_stamp_min_max_inclusive: None | XmlDateTime = field(
+    attrd_time_stamp_min_max_inclusive: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "attrdTimeStampMinMaxInclusive",
@@ -57,7 +57,7 @@ class Root:
             ),
         },
     )
-    attrd_time_stamp_min_max_exclusive: None | XmlDateTime = field(
+    attrd_time_stamp_min_max_exclusive: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "attrdTimeStampMinMaxExclusive",

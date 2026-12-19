@@ -10,13 +10,13 @@ class T1:
     class Meta:
         name = "t1"
 
-    a1: None | int = field(
+    a1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    a2: None | int = field(
+    a2: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

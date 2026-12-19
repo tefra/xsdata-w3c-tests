@@ -12,7 +12,7 @@ class ArrayType:
             "namespace": "",
         },
     )
-    length: None | int = field(
+    length: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

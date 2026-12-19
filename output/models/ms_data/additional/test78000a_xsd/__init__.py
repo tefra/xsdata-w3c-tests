@@ -11,6 +11,7 @@ from output.models.ms_data.additional.test78000a_xsd.test78000a import (
 )
 
 __all__ = [
+    "Doc",
     "LaxContainer",
     "LaxContainerType",
     "RootContainer",
@@ -19,5 +20,4 @@ __all__ = [
     "SkipContainerType",
     "StrictContainer",
     "StrictContainerType",
-    "Doc",
 ]

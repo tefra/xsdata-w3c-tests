@@ -14,12 +14,12 @@ from output.models.ms_data.particles.particles_z040_xsd.particles_z040b import (
 )
 
 __all__ = [
-    "A",
-    "B",
-    "Doc",
-    "E",
     "A1",
     "A2",
     "B1",
     "B2",
+    "A",
+    "B",
+    "Doc",
+    "E",
 ]

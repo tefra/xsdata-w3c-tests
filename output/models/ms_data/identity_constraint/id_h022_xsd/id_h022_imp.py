@@ -11,7 +11,7 @@ class Iid:
         name = "iid"
         namespace = "importNS"
 
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

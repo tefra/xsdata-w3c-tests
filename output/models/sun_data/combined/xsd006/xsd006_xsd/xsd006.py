@@ -11,7 +11,7 @@ class Item0To1:
         name = "item0to1"
         namespace = "foo"
 
-    x: None | object = field(
+    x: object | None = field(
         default=None,
         metadata={
             "type": "Element",

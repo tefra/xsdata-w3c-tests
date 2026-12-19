@@ -28,7 +28,7 @@ class Root:
         @dataclass(kw_only=True)
         class Idelt:
             value: int = field()
-            attr: None | object = field(
+            attr: object | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

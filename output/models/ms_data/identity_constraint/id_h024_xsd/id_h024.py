@@ -8,7 +8,7 @@ class Kid:
     class Meta:
         name = "kid"
 
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21,7 +21,7 @@ class UidType:
     class Meta:
         name = "uidType"
 
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

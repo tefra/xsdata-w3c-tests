@@ -19,7 +19,7 @@ class Ct1:
             "max_occurs": 5,
         },
     )
-    bar: None | object = field(
+    bar: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -33,14 +33,14 @@ class Ct2:
     class Meta:
         name = "ct2"
 
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    bar: None | object = field(
+    bar: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -100,7 +100,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

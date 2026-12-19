@@ -10,13 +10,13 @@ class AttRef:
     class Meta:
         name = "attRef"
 
-    ca1: None | object = field(
+    ca1: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    ca2: None | object = field(
+    ca2: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -29,13 +29,13 @@ class AttRef:
             "namespace": "http://xsdtesting",
         },
     )
-    aga2: None | object = field(
+    aga2: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    ga2: None | int = field(
+    ga2: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -50,13 +50,13 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | AttRef = field(
+    elem: AttRef | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    ga1: None | int = field(
+    ga1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

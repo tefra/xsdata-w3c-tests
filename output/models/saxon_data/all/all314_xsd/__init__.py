@@ -6,6 +6,6 @@ from output.models.saxon_data.all.all314_xsd.all314 import (
 
 __all__ = [
     "ExtendedProductType",
-    "ProductType",
     "Product",
+    "ProductType",
 ]

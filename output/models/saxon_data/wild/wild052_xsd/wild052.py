@@ -8,7 +8,7 @@ class Zang:
     class Meta:
         name = "zang"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -28,7 +28,7 @@ class Zing:
             "namespace": "",
         }
     )
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

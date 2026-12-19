@@ -25,14 +25,14 @@ class Doc:
     class Meta:
         name = "doc"
 
-    elem: None | AttRef = field(
+    elem: AttRef | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    foo: None | str = field(
+    foo: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

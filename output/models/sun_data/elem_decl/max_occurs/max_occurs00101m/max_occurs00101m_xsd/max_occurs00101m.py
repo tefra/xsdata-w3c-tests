@@ -11,7 +11,7 @@ class Root:
         name = "root"
         namespace = "ElemDecl/maxOccurs"
 
-    local: None | object = field(
+    local: object | None = field(
         default=None,
         metadata={
             "name": "Local",

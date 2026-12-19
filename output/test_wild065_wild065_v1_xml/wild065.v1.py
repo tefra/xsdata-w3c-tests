@@ -6,7 +6,7 @@ from output.models.saxon_data.wild.wild065_xsd.wild065 import G
 
 obj = Doc(
     g_or_e=E(
-        value=Decimal('-12')
+        value=Decimal(-12)
     ),
     f=42,
     local_element=G(

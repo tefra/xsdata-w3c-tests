@@ -11,7 +11,7 @@ class BCt:
     class Meta:
         name = "b-ct"
 
-    b1_or_b2: None | BCt.B1 | BCt.B2 = field(
+    b1_or_b2: BCt.B1 | BCt.B2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -32,7 +32,7 @@ class BCt:
 
     @dataclass(kw_only=True)
     class B1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -42,7 +42,7 @@ class BCt:
 
     @dataclass(kw_only=True)
     class B2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

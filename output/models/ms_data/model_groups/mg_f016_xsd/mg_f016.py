@@ -9,7 +9,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    g1_or_g12: None | Foo.G1 | Foo.G12 = field(
+    g1_or_g12: Foo.G1 | Foo.G12 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -27,7 +27,7 @@ class Foo:
             ),
         },
     )
-    g2_or_g22: None | Foo.G2 | Foo.G22 = field(
+    g2_or_g22: Foo.G2 | Foo.G22 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -45,7 +45,7 @@ class Foo:
             ),
         },
     )
-    g3_or_g32: None | Foo.G3 | Foo.G32 = field(
+    g3_or_g32: Foo.G3 | Foo.G32 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -63,7 +63,7 @@ class Foo:
             ),
         },
     )
-    g4_or_g42: None | Foo.G4 | Foo.G42 = field(
+    g4_or_g42: Foo.G4 | Foo.G42 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -81,28 +81,28 @@ class Foo:
             ),
         },
     )
-    c1: None | object = field(
+    c1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c2: None | object = field(
+    c2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c3: None | object = field(
+    c3: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c4: None | object = field(
+    c4: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -112,7 +112,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class G1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -122,7 +122,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class G12:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -132,7 +132,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class G2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -142,7 +142,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class G22:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -152,7 +152,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class G3:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -162,7 +162,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class G32:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -172,7 +172,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class G4:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -182,7 +182,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class G42:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

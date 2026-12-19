@@ -11,7 +11,7 @@ class Ttype:
     class Meta:
         name = "ttype"
 
-    col: None | str = field(
+    col: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -42,7 +42,7 @@ class Ttype:
     @dataclass(kw_only=True)
     class Row:
         value: str = field()
-        x: None | str = field(
+        x: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -53,7 +53,7 @@ class Ttype:
     @dataclass(kw_only=True)
     class Ref:
         value: str = field()
-        y: None | str = field(
+        y: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

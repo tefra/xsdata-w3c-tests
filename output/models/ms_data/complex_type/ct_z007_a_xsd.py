@@ -82,7 +82,7 @@ class CustomerType:
             "namespace": "urn:xmlns:25hoursaday-com:customer",
         }
     )
-    customer_id: None | int = field(
+    customer_id: int | None = field(
         default=None,
         metadata={
             "name": "customerID",

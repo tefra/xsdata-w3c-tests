@@ -8,8 +8,8 @@ class RootType:
     class Meta:
         name = "rootType"
 
-    value: None | object = field(default=None)
-    attr: None | str = field(
+    value: object | None = field(default=None)
+    attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

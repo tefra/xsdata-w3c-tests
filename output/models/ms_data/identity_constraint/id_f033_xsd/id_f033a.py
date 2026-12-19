@@ -11,7 +11,7 @@ class R:
         name = "r"
         namespace = "importNS"
 
-    val2: None | str = field(
+    val2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

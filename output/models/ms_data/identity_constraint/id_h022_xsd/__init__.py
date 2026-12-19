@@ -8,8 +8,8 @@ from output.models.ms_data.identity_constraint.id_h022_xsd.id_h022_imp import (
 )
 
 __all__ = [
+    "Iid",
     "Kid",
     "Root",
     "Uid",
-    "Iid",
 ]

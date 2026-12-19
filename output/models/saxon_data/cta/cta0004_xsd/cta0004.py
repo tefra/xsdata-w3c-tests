@@ -24,7 +24,7 @@ class T:
             "namespace": "http://cta0002/",
         },
     )
-    min: None | TMin = field(
+    min: TMin | None = field(
         default=None,
         metadata={
             "type": "Attribute",

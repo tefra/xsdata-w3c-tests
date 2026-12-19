@@ -20,7 +20,7 @@ class E1:
         name = "e1"
         namespace = "http://www.w3.org/XML/2008/xsdl-exx/ns1"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -31,7 +31,7 @@ class E1:
 
 @dataclass(kw_only=True)
 class T:
-    e: None | E = field(
+    e: E | None = field(
         default=None,
         metadata={
             "type": "Element",

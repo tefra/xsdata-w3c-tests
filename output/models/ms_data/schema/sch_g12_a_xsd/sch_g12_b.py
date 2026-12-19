@@ -11,7 +11,7 @@ class FooB:
         name = "foo_b"
         namespace = "ns-b"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

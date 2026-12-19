@@ -12,7 +12,7 @@ class ElementWithAttr:
         name = "elementWithAttr"
         namespace = "AttrGroup/targetNS"
 
-    good: None | str = field(
+    good: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -23,7 +23,7 @@ class ElementWithAttr:
             "type": "Attribute",
         }
     )
-    height: None | Decimal = field(
+    height: Decimal | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -37,7 +37,7 @@ class Root:
         name = "root"
         namespace = "AttrGroup/targetNS"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

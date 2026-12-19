@@ -11,7 +11,7 @@ class Ttype:
         name = "ttype"
 
     value: bool = field()
-    row: None | str = field(
+    row: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -26,7 +26,7 @@ class Utype:
         name = "utype"
 
     value: int = field()
-    row: None | str = field(
+    row: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -42,7 +42,7 @@ class T(Ttype):
         nillable = True
         namespace = "myNS.tempuri.org"
 
-    value: None | bool = field(
+    value: bool | None = field(
         metadata={
             "nillable": True,
         }
@@ -56,7 +56,7 @@ class U(Utype):
         nillable = True
         namespace = "myNS.tempuri.org"
 
-    value: None | int = field(
+    value: int | None = field(
         metadata={
             "nillable": True,
         }

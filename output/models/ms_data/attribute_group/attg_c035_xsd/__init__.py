@@ -13,7 +13,7 @@ from output.models.ms_data.attribute_group.attg_c035_xsd.attg_c035_red import (
 __all__ = [
     "Doc",
     "Foo",
-    "Test",
     "ImpE",
     "RedE",
+    "Test",
 ]

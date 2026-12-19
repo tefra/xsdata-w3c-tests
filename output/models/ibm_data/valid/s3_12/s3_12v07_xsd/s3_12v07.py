@@ -11,13 +11,13 @@ class DimType:
         name = "dimType"
 
     value: str = field()
-    length: None | object = field(
+    length: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    width: None | object = field(
+    width: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

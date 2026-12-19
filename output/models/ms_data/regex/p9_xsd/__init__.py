@@ -5,7 +5,7 @@ from output.models.ms_data.regex.p9_xsd.p9 import (
 )
 
 __all__ = [
-    "Regex",
     "Doc",
     "MyEnum",
+    "Regex",
 ]

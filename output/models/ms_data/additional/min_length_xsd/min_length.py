@@ -8,7 +8,7 @@ class Doc:
     class Meta:
         name = "doc"
 
-    foo: None | str = field(
+    foo: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -16,7 +16,7 @@ class Doc:
             "min_length": 6,
         },
     )
-    att: None | str = field(
+    att: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

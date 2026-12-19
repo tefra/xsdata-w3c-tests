@@ -22,7 +22,7 @@ class FooType:
             "namespace": "",
         }
     )
-    foo_type: None | str = field(
+    foo_type: str | None = field(
         default=None,
         metadata={
             "name": "fooType",

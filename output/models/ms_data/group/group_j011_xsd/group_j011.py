@@ -9,7 +9,7 @@ class Elem:
     class Meta:
         name = "elem"
 
-    choice: None | Elem.B1 | Elem.B2 | Elem.B3 | Elem.B4 = field(
+    choice: Elem.B1 | Elem.B2 | Elem.B3 | Elem.B4 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -40,7 +40,7 @@ class Elem:
 
     @dataclass(kw_only=True)
     class B1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -50,7 +50,7 @@ class Elem:
 
     @dataclass(kw_only=True)
     class B2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -60,7 +60,7 @@ class Elem:
 
     @dataclass(kw_only=True)
     class B3:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -70,7 +70,7 @@ class Elem:
 
     @dataclass(kw_only=True)
     class B4:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

@@ -25,7 +25,7 @@ class Ca:
             "max_occurs": 2,
         },
     )
-    y: None | object = field(
+    y: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -39,7 +39,7 @@ class SA:
     class Meta:
         name = "s-a"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -53,7 +53,7 @@ class Test2:
     class Meta:
         name = "test2"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -67,7 +67,7 @@ class ECa(Ca):
     class Meta:
         name = "E-CA"
 
-    z: None | object = field(
+    z: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -112,7 +112,7 @@ class Root:
     class Meta:
         name = "root"
 
-    s_a_or_test: None | SA | Test = field(
+    s_a_or_test: SA | Test | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -128,7 +128,7 @@ class Root:
             ),
         },
     )
-    test2: None | Test2 = field(
+    test2: Test2 | None = field(
         default=None,
         metadata={
             "type": "Element",

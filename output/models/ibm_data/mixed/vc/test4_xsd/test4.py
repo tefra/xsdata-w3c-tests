@@ -9,7 +9,7 @@ class TestV2:
         name = "TEST_V2"
 
     value: int = field()
-    v2: None | bool = field(
+    v2: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

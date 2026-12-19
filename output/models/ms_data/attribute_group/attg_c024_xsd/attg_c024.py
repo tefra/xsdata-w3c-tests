@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 
 @dataclass(kw_only=True)
 class B:
-    e: None | object = field(
+    e: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -19,19 +19,19 @@ class Abc(B):
     class Meta:
         name = "abc"
 
-    att: None | int = field(
+    att: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1: None | str = field(
+    att1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | str = field(
+    att2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

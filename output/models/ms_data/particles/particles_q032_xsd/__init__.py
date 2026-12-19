@@ -1,5 +1,5 @@
 from output.models.ms_data.particles.particles_q032_xsd.particles_q032 import (
-    E2 as E2,
+    E2 as ParticlesQ032E2,
 )
 from output.models.ms_data.particles.particles_q032_xsd.particles_q032 import (
     B,
@@ -29,7 +29,7 @@ __all__ = [
     "B",
     "R",
     "Doc",
-    "E2",
+    "ParticlesQ032E2",
     "ImpE1",
     "ImpE2",
     "ImpImpElem1",

@@ -6,6 +6,6 @@ from output.models.saxon_data.open.open027_xsd.open027 import (
 
 __all__ = [
     "B",
-    "R",
     "Doc",
+    "R",
 ]

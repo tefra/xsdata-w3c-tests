@@ -11,298 +11,298 @@ class Root:
         name = "root"
         namespace = "AttrDecl/name"
 
-    aaaa: None | int = field(
+    aaaa: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    bbb_b: None | int = field(
+    bbb_b: int | None = field(
         default=None,
         metadata={
             "name": "bbbB",
             "type": "Attribute",
         },
     )
-    cc_cc: None | int = field(
+    cc_cc: int | None = field(
         default=None,
         metadata={
             "name": "ccCc",
             "type": "Attribute",
         },
     )
-    dd_dd: None | int = field(
+    dd_dd: int | None = field(
         default=None,
         metadata={
             "name": "ddDD",
             "type": "Attribute",
         },
     )
-    e_eee: None | int = field(
+    e_eee: int | None = field(
         default=None,
         metadata={
             "name": "eEee",
             "type": "Attribute",
         },
     )
-    f_ff_f: None | int = field(
+    f_ff_f: int | None = field(
         default=None,
         metadata={
             "name": "fFfF",
             "type": "Attribute",
         },
     )
-    p_ppp: None | int = field(
+    p_ppp: int | None = field(
         default=None,
         metadata={
             "name": "pPPp",
             "type": "Attribute",
         },
     )
-    g_ggg: None | int = field(
+    g_ggg: int | None = field(
         default=None,
         metadata={
             "name": "gGGG",
             "type": "Attribute",
         },
     )
-    hhhh: None | int = field(
+    hhhh: int | None = field(
         default=None,
         metadata={
             "name": "Hhhh",
             "type": "Attribute",
         },
     )
-    iii_i: None | int = field(
+    iii_i: int | None = field(
         default=None,
         metadata={
             "name": "IiiI",
             "type": "Attribute",
         },
     )
-    jj_jj: None | int = field(
+    jj_jj: int | None = field(
         default=None,
         metadata={
             "name": "JjJj",
             "type": "Attribute",
         },
     )
-    kk_kk: None | int = field(
+    kk_kk: int | None = field(
         default=None,
         metadata={
             "name": "KkKK",
             "type": "Attribute",
         },
     )
-    llll: None | int = field(
+    llll: int | None = field(
         default=None,
         metadata={
             "name": "LLll",
             "type": "Attribute",
         },
     )
-    mmm_m: None | int = field(
+    mmm_m: int | None = field(
         default=None,
         metadata={
             "name": "MMmM",
             "type": "Attribute",
         },
     )
-    nnnn: None | int = field(
+    nnnn: int | None = field(
         default=None,
         metadata={
             "name": "NNNn",
             "type": "Attribute",
         },
     )
-    oooo: None | int = field(
+    oooo: int | None = field(
         default=None,
         metadata={
             "name": "OOOO",
             "type": "Attribute",
         },
     )
-    bbb0: None | int = field(
+    bbb0: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    cc0c: None | int = field(
+    cc0c: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    dd00: None | int = field(
+    dd00: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    e0ee: None | int = field(
+    e0ee: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    f0f0: None | int = field(
+    f0f0: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    p00p: None | int = field(
+    p00p: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    g000: None | int = field(
+    g000: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    bbb: None | int = field(
+    bbb: int | None = field(
         default=None,
         metadata={
             "name": "bbb_",
             "type": "Attribute",
         },
     )
-    cc_c: None | int = field(
+    cc_c: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    dd: None | int = field(
+    dd: int | None = field(
         default=None,
         metadata={
             "name": "dd__",
             "type": "Attribute",
         },
     )
-    e_ee: None | int = field(
+    e_ee: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    f_f: None | int = field(
+    f_f: int | None = field(
         default=None,
         metadata={
             "name": "f_f_",
             "type": "Attribute",
         },
     )
-    p_p: None | int = field(
+    p_p: int | None = field(
         default=None,
         metadata={
             "name": "p__p",
             "type": "Attribute",
         },
     )
-    g: None | int = field(
+    g: int | None = field(
         default=None,
         metadata={
             "name": "g___",
             "type": "Attribute",
         },
     )
-    h111: None | int = field(
+    h111: int | None = field(
         default=None,
         metadata={
             "name": "H111",
             "type": "Attribute",
         },
     )
-    i11_i: None | int = field(
+    i11_i: int | None = field(
         default=None,
         metadata={
             "name": "I11I",
             "type": "Attribute",
         },
     )
-    j1_j1: None | int = field(
+    j1_j1: int | None = field(
         default=None,
         metadata={
             "name": "J1J1",
             "type": "Attribute",
         },
     )
-    k1_kk: None | int = field(
+    k1_kk: int | None = field(
         default=None,
         metadata={
             "name": "K1KK",
             "type": "Attribute",
         },
     )
-    ll11: None | int = field(
+    ll11: int | None = field(
         default=None,
         metadata={
             "name": "LL11",
             "type": "Attribute",
         },
     )
-    mm1_m: None | int = field(
+    mm1_m: int | None = field(
         default=None,
         metadata={
             "name": "MM1M",
             "type": "Attribute",
         },
     )
-    nnn1: None | int = field(
+    nnn1: int | None = field(
         default=None,
         metadata={
             "name": "NNN1",
             "type": "Attribute",
         },
     )
-    h: None | int = field(
+    h: int | None = field(
         default=None,
         metadata={
             "name": "H---",
             "type": "Attribute",
         },
     )
-    i_i: None | int = field(
+    i_i: int | None = field(
         default=None,
         metadata={
             "name": "I--I",
             "type": "Attribute",
         },
     )
-    j_j: None | int = field(
+    j_j: int | None = field(
         default=None,
         metadata={
             "name": "J-J-",
             "type": "Attribute",
         },
     )
-    k_kk: None | int = field(
+    k_kk: int | None = field(
         default=None,
         metadata={
             "name": "K-KK",
             "type": "Attribute",
         },
     )
-    ll: None | int = field(
+    ll: int | None = field(
         default=None,
         metadata={
             "name": "LL--",
             "type": "Attribute",
         },
     )
-    mm_m: None | int = field(
+    mm_m: int | None = field(
         default=None,
         metadata={
             "name": "MM-M",
             "type": "Attribute",
         },
     )
-    nnn: None | int = field(
+    nnn: int | None = field(
         default=None,
         metadata={
             "name": "NNN-",

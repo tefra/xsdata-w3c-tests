@@ -8,32 +8,32 @@ class Doc:
     class Meta:
         name = "doc"
 
-    att1: None | str = field(
+    att1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    foo: None | int = field(
+    foo: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | str = field(
+    att2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    bar: None | int = field(
+    bar: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "max_exclusive": 100,
         },
     )
-    att3: None | int = field(
+    att3: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

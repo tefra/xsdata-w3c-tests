@@ -11,7 +11,7 @@ class Any1:
     class Meta:
         name = "any1"
 
-    local_element_or_bbb_or_ccc: None | Any1.Bbb | Any1.Ccc | object = field(
+    local_element_or_bbb_or_ccc: Any1.Bbb | Any1.Ccc | object | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -37,7 +37,7 @@ class Any1:
 
     @dataclass(kw_only=True)
     class Bbb:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -47,7 +47,7 @@ class Any1:
 
     @dataclass(kw_only=True)
     class Ccc:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -62,13 +62,13 @@ class Imp:
         name = "imp"
         namespace = "http://importedXSD"
 
-    att1: None | str = field(
+    att1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | int = field(
+    att2: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

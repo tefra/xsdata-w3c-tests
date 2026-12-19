@@ -18,20 +18,20 @@ from output.models.ms_data.element.elem_z003_xsd.elem_z003 import (
 )
 
 __all__ = [
-    "AType",
-    "BType",
-    "Container1",
-    "CType",
-    "DType",
-    "EType",
-    "FType",
-    "GType",
     "A",
+    "AType",
     "B",
+    "BType",
     "C",
+    "CType",
     "Container",
+    "Container1",
     "D",
+    "DType",
     "E",
+    "EType",
     "F",
+    "FType",
     "G",
+    "GType",
 ]

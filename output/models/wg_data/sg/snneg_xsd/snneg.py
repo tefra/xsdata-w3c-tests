@@ -52,7 +52,7 @@ class S1:
 
 @dataclass(kw_only=True)
 class T:
-    s1_or_s: None | S1 | S = field(
+    s1_or_s: S1 | S | None = field(
         default=None,
         metadata={
             "type": "Elements",

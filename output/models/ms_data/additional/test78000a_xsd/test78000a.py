@@ -7,7 +7,7 @@ __NAMESPACE__ = "a"
 
 @dataclass(kw_only=True)
 class LaxContainerType:
-    other_element: None | object = field(
+    other_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -18,7 +18,7 @@ class LaxContainerType:
 
 @dataclass(kw_only=True)
 class SkipContainerType:
-    other_element: None | object = field(
+    other_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -30,7 +30,7 @@ class SkipContainerType:
 
 @dataclass(kw_only=True)
 class StrictContainerType:
-    other_element: None | object = field(
+    other_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -59,7 +59,7 @@ class StrictContainer(StrictContainerType):
 
 @dataclass(kw_only=True)
 class RootContainerType:
-    strict_container: None | StrictContainer = field(
+    strict_container: StrictContainer | None = field(
         default=None,
         metadata={
             "name": "StrictContainer",
@@ -67,7 +67,7 @@ class RootContainerType:
             "namespace": "a",
         },
     )
-    lax_container: None | LaxContainer = field(
+    lax_container: LaxContainer | None = field(
         default=None,
         metadata={
             "name": "LaxContainer",
@@ -75,7 +75,7 @@ class RootContainerType:
             "namespace": "a",
         },
     )
-    skip_container: None | SkipContainer = field(
+    skip_container: SkipContainer | None = field(
         default=None,
         metadata={
             "name": "SkipContainer",

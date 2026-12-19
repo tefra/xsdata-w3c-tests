@@ -14,14 +14,14 @@ class Root:
         namespace = "http://xstest-tns/schema11_F4_3_16_v02"
 
     value: str = field()
-    attr_dtime_type: None | XmlDateTime = field(
+    attr_dtime_type: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "attrDTimeType",
             "type": "Attribute",
         },
     )
-    attr_dtime_type_et: None | XmlDateTime = field(
+    attr_dtime_type_et: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "attrDTimeTypeET",
@@ -29,7 +29,7 @@ class Root:
             "explicit_timezone": "optional",
         },
     )
-    attr_dtetprohibited: None | XmlDateTime = field(
+    attr_dtetprohibited: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "attrDTETProhibited",
@@ -37,7 +37,7 @@ class Root:
             "explicit_timezone": "prohibited",
         },
     )
-    attr_dtetrequired: None | XmlDateTime = field(
+    attr_dtetrequired: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "attrDTETRequired",
@@ -45,7 +45,7 @@ class Root:
             "explicit_timezone": "required",
         },
     )
-    attr_dtetoptional: None | XmlDateTime = field(
+    attr_dtetoptional: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "attrDTETOptional",

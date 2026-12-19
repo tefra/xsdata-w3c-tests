@@ -12,7 +12,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    foo_or_bar: None | Doc.Foo | Doc.Bar = field(
+    foo_or_bar: Doc.Foo | Doc.Bar | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -31,7 +31,7 @@ class Doc:
 
     @dataclass(kw_only=True)
     class Foo:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -40,7 +40,7 @@ class Doc:
 
     @dataclass(kw_only=True)
     class Bar:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

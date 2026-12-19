@@ -8,8 +8,8 @@ from output.models.saxon_data.all.all002_xsd.all002 import (
 
 __all__ = [
     "C1",
-    "D1",
     "C2",
+    "D1",
     "D2",
     "Doc",
 ]

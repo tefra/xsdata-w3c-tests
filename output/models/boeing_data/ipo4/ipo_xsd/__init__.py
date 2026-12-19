@@ -15,15 +15,15 @@ from output.models.boeing_data.ipo4.ipo_xsd.ipo import (
 from output.models.boeing_data.ipo4.ipo_xsd.itematt import ItemShipBy
 
 __all__ = [
+    "AddressType",
+    "Comment",
+    "CustomerComment",
+    "ItemShipBy",
+    "ItemsType",
+    "PurchaseOrder",
+    "PurchaseOrderType",
+    "ShipComment",
     "Ukaddress",
     "Usaddress",
     "Usstate",
-    "AddressType",
-    "ItemsType",
-    "PurchaseOrderType",
-    "Comment",
-    "CustomerComment",
-    "PurchaseOrder",
-    "ShipComment",
-    "ItemShipBy",
 ]

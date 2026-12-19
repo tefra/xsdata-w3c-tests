@@ -20,7 +20,7 @@ class TypeA(TypeAbstract):
     class Meta:
         name = "typeA"
 
-    elt2: None | object = field(
+    elt2: object | None = field(
         default=None,
         metadata={
             "type": "Element",

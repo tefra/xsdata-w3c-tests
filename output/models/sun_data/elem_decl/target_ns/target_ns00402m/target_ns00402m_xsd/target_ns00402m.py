@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 
 @dataclass(kw_only=True)
 class Global:
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

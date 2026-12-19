@@ -19,7 +19,7 @@ class Address:
             "max_occurs": 3,
         },
     )
-    zip: None | object = field(
+    zip: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -34,7 +34,7 @@ class E3:
         name = "e3"
         namespace = "http://xsdtesting"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -45,7 +45,7 @@ class E3:
 
 @dataclass(kw_only=True)
 class B:
-    e1: None | object = field(
+    e1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -77,7 +77,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

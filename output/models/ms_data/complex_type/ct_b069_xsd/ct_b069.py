@@ -8,7 +8,7 @@ class FooType:
     class Meta:
         name = "fooType"
 
-    my_element: None | str = field(
+    my_element: str | None = field(
         default=None,
         metadata={
             "name": "myElement",
@@ -16,14 +16,14 @@ class FooType:
             "namespace": "",
         },
     )
-    attr_test: None | object = field(
+    attr_test: object | None = field(
         default=None,
         metadata={
             "name": "attrTest",
             "type": "Attribute",
         },
     )
-    attr_test2: None | object = field(
+    attr_test2: object | None = field(
         default=None,
         metadata={
             "name": "attrTest2",

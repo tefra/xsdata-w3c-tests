@@ -112,7 +112,7 @@ class ItemsType:
                 "max_occurs": 2,
             },
         )
-        ship_date: None | XmlDate = field(
+        ship_date: XmlDate | None = field(
             default=None,
             metadata={
                 "name": "shipDate",
@@ -127,14 +127,14 @@ class ItemsType:
                 "pattern": r"\d{3}-[A-Z]{2}",
             }
         )
-        weight_kg: None | Decimal = field(
+        weight_kg: Decimal | None = field(
             default=None,
             metadata={
                 "name": "weightKg",
                 "type": "Attribute",
             },
         )
-        ship_by: None | ItemShipBy = field(
+        ship_by: ItemShipBy | None = field(
             default=None,
             metadata={
                 "name": "shipBy",
@@ -214,7 +214,7 @@ class PurchaseOrderType:
             "max_occurs": 2,
         },
     )
-    customer_comment_or_ship_comment: None | CustomerComment | ShipComment = (
+    customer_comment_or_ship_comment: CustomerComment | ShipComment | None = (
         field(
             default=None,
             metadata={
@@ -240,7 +240,7 @@ class PurchaseOrderType:
             "namespace": "http://www.example.com/IPO",
         }
     )
-    order_date: None | XmlDate = field(
+    order_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "orderDate",

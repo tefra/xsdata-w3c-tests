@@ -24,7 +24,7 @@ class Keyname:
             "namespace": "a",
         }
     )
-    id: None | int = field(
+    id: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

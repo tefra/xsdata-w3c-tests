@@ -12,7 +12,7 @@ class Nillable1:
         nillable = True
         namespace = "foo"
 
-    x: None | object = field(
+    x: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -27,7 +27,7 @@ class Nillable2:
         nillable = True
         namespace = "foo"
 
-    value: None | list[int] = field(
+    value: list[int] | None = field(
         default_factory=list,
         metadata={
             "min_length": 2,
@@ -43,7 +43,7 @@ class NonNillable:
         name = "non-nillable"
         namespace = "foo"
 
-    x: None | object = field(
+    x: object | None = field(
         default=None,
         metadata={
             "type": "Element",

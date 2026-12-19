@@ -16,7 +16,7 @@ class RootType:
             "namespace": "",
         }
     )
-    date: None | XmlDate = field(
+    date: XmlDate | None = field(
         default=None,
         metadata={
             "type": "Attribute",

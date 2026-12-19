@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class B:
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -30,7 +30,7 @@ class R(B):
             "type": "Ignore",
         },
     )
-    imp_elem1: None | ImpElem1 = field(
+    imp_elem1: ImpElem1 | None = field(
         default=None,
         metadata={
             "name": "impElem1",
@@ -46,7 +46,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

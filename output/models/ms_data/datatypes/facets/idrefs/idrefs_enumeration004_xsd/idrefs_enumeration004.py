@@ -15,13 +15,13 @@ class Foo:
     class Meta:
         name = "foo"
 
-    idrefs_attr: None | FooIdrefsAttr = field(
+    idrefs_attr: FooIdrefsAttr | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id_attr: None | str = field(
+    id_attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

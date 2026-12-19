@@ -8,7 +8,7 @@ class ComplexType:
     class Meta:
         name = "complexType"
 
-    x: None | object = field(
+    x: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -22,7 +22,7 @@ class Elem(ComplexType):
     class Meta:
         name = "elem"
 
-    group_elem: None | object = field(
+    group_elem: object | None = field(
         default=None,
         metadata={
             "name": "groupElem",
@@ -30,13 +30,13 @@ class Elem(ComplexType):
             "namespace": "",
         },
     )
-    att2: None | object = field(
+    att2: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att3: None | object = field(
+    att3: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

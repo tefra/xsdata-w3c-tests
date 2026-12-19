@@ -22,7 +22,7 @@ class EmpType:
             "namespace": "",
         }
     )
-    manager: None | int = field(
+    manager: int | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -6,35 +6,35 @@ from typing import Any
 
 @dataclass(kw_only=True)
 class X:
-    a: None | str = field(
+    a: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    b: None | str = field(
+    b: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c: None | str = field(
+    c: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    d: None | str = field(
+    d: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    minimal: None | bool = field(
+    minimal: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

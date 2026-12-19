@@ -22,7 +22,7 @@ class A:
 
 @dataclass(kw_only=True)
 class Picture:
-    type_value: None | PictureType = field(
+    type_value: PictureType | None = field(
         default=None,
         metadata={
             "name": "type",

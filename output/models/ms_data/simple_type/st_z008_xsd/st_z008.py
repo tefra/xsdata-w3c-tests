@@ -8,7 +8,7 @@ class T1:
     class Meta:
         name = "t1"
 
-    value: None | object = field(default=None)
+    value: object | None = field(default=None)
 
 
 @dataclass(kw_only=True)
@@ -16,7 +16,7 @@ class T2(T1):
     class Meta:
         name = "t2"
 
-    att: None | object = field(
+    att: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

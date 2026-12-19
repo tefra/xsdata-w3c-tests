@@ -10,7 +10,7 @@ class AnyType:
     class Meta:
         name = "any"
 
-    target_namespace_imported_xsd_element: None | object = field(
+    target_namespace_imported_xsd_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -25,7 +25,7 @@ class Foo:
         name = "foo"
         namespace = "http://xsdtesting"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

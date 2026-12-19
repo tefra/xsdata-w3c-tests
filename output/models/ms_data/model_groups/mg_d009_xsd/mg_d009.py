@@ -9,7 +9,7 @@ class Test:
     class Meta:
         name = "test"
 
-    a_or_b: None | Test.A | Test.B = field(
+    a_or_b: Test.A | Test.B | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -30,7 +30,7 @@ class Test:
 
     @dataclass(kw_only=True)
     class A:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -40,7 +40,7 @@ class Test:
 
     @dataclass(kw_only=True)
     class B:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

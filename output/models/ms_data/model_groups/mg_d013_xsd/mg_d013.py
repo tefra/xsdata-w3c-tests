@@ -8,21 +8,21 @@ class Elt1:
     class Meta:
         name = "elt1"
 
-    elt2: None | object = field(
+    elt2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    elt3: None | object = field(
+    elt3: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    elt4: None | object = field(
+    elt4: object | None = field(
         default=None,
         metadata={
             "type": "Element",

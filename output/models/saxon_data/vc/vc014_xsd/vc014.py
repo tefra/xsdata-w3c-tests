@@ -13,7 +13,7 @@ class Temp:
             "type": "Attribute",
         }
     )
-    y: None | str = field(
+    y: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

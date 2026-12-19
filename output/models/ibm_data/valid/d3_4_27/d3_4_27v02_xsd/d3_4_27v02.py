@@ -22,21 +22,21 @@ class Root:
         namespace = "http://xstest-tns/schema11_D3_4_27_v02"
 
     value: str = field()
-    ay_mdtype: None | XmlDuration = field(
+    ay_mdtype: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ayMDType",
             "type": "Attribute",
         },
     )
-    ay_mdenumeration: None | YMdenumeration = field(
+    ay_mdenumeration: YMdenumeration | None = field(
         default=None,
         metadata={
             "name": "ayMDEnumeration",
             "type": "Attribute",
         },
     )
-    ay_mdmin_max_inclusive: None | XmlDuration = field(
+    ay_mdmin_max_inclusive: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ayMDMinMaxInclusive",
@@ -45,7 +45,7 @@ class Root:
             "max_inclusive": XmlDuration("P30DT400H"),
         },
     )
-    ay_mdmin_max_exclusive: None | XmlDuration = field(
+    ay_mdmin_max_exclusive: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ayMDMinMaxExclusive",

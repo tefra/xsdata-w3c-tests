@@ -5,7 +5,7 @@ from output.models.ms_data.datatypes.facets.nmtoken.nmtoken_enumeration002_xsd.n
 )
 
 __all__ = [
-    "FooType",
     "FooAttrTest",
+    "FooType",
     "Test",
 ]

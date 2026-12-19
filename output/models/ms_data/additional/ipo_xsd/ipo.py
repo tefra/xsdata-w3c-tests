@@ -52,14 +52,14 @@ class Items:
                 "namespace": "",
             }
         )
-        comment: None | Comment = field(
+        comment: Comment | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "namespace": "http://www.example.com/IPO",
             },
         )
-        ship_date: None | XmlDate = field(
+        ship_date: XmlDate | None = field(
             default=None,
             metadata={
                 "name": "shipDate",
@@ -85,7 +85,7 @@ class PurchaseOrderType:
             "namespace": "",
         }
     )
-    bill_to: None | Address = field(
+    bill_to: Address | None = field(
         default=None,
         metadata={
             "name": "billTo",
@@ -93,21 +93,21 @@ class PurchaseOrderType:
             "namespace": "",
         },
     )
-    comment: None | Comment = field(
+    comment: Comment | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.example.com/IPO",
         },
     )
-    items: None | Items = field(
+    items: Items | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    order_date: None | XmlDate = field(
+    order_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "orderDate",

@@ -11,7 +11,7 @@ class Root:
         name = "root"
         namespace = "ElemDecl/name"
 
-    true: None | object = field(
+    true: object | None = field(
         default=None,
         metadata={
             "type": "Element",

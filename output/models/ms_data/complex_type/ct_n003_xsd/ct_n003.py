@@ -8,7 +8,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    my_ele1: None | str = field(
+    my_ele1: str | None = field(
         default=None,
         metadata={
             "name": "myEle1",
@@ -16,7 +16,7 @@ class Foo:
             "namespace": "",
         },
     )
-    my_ele2: None | int = field(
+    my_ele2: int | None = field(
         default=None,
         metadata={
             "name": "myEle2",
@@ -24,7 +24,7 @@ class Foo:
             "namespace": "",
         },
     )
-    my_ele3: None | int = field(
+    my_ele3: int | None = field(
         default=None,
         metadata={
             "name": "myEle3",

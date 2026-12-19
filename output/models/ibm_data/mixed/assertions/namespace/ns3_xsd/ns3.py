@@ -11,7 +11,7 @@ class X:
         name = "x"
         namespace = "http://www.example.org"
 
-    y: None | object = field(
+    y: object | None = field(
         default=None,
         metadata={
             "type": "Element",

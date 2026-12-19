@@ -9,7 +9,7 @@ class Base:
     class Meta:
         name = "base"
 
-    a: None | object = field(
+    a: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

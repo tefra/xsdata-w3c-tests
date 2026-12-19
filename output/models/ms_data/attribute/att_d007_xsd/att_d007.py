@@ -43,7 +43,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | AttRef = field(
+    elem: AttRef | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -50,7 +50,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

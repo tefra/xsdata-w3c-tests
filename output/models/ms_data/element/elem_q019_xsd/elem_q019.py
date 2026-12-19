@@ -16,7 +16,7 @@ class Root:
     class Meta:
         name = "root"
 
-    foo_test: None | FooTest = field(
+    foo_test: FooTest | None = field(
         default=None,
         metadata={
             "name": "fooTest",

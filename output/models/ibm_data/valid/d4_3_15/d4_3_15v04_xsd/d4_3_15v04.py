@@ -24,7 +24,7 @@ class Root:
             "min_occurs": 1,
         },
     )
-    attr: None | str = field(
+    attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

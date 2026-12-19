@@ -22,7 +22,7 @@ class NistschemaSvIvListDecimalEnumeration1Type(Enum):
         Decimal("-219753.09629"),
         Decimal("-7432.5473"),
         Decimal("-3.3436417"),
-        Decimal("-6"),
+        Decimal(-6),
         Decimal("80210.39"),
     )
     VALUE_0_65_49_911645736975396_9_23939_64_1523_257209965_89463 = (
@@ -37,7 +37,7 @@ class NistschemaSvIvListDecimalEnumeration1Type(Enum):
         Decimal("0.4"),
         Decimal("-672.13674"),
         Decimal("764191985.992"),
-        Decimal("115"),
+        Decimal(115),
         Decimal("1.523411606084"),
         Decimal("-958475378.2982"),
         Decimal("87607.2024"),
@@ -54,14 +54,14 @@ class NistschemaSvIvListDecimalEnumeration1Type(Enum):
         Decimal("43.068990388774430"),
         Decimal("15385.04"),
         Decimal("68458.4313356029"),
-        Decimal("120"),
+        Decimal(120),
         Decimal("9.1093"),
         Decimal("84288648700652.1800"),
         Decimal("64.46026"),
     )
     VALUE_4250288_104_272_327746_8234_72_73376513_0_18040677_9_3 = (
         Decimal("4250288.104"),
-        Decimal("272"),
+        Decimal(272),
         Decimal("327746.8234"),
         Decimal("-72.73376513"),
         Decimal("0.18040677"),

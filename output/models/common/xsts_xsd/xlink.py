@@ -57,7 +57,7 @@ class ArcType:
             "required": True,
         },
     )
-    arcrole: None | str = field(
+    arcrole: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -65,28 +65,28 @@ class ArcType:
             "min_length": 1,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    from_value: None | str = field(
+    from_value: str | None = field(
         default=None,
         metadata={
             "name": "from",
@@ -94,7 +94,7 @@ class ArcType:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    to: None | str = field(
+    to: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -127,7 +127,7 @@ class Extended:
             "required": True,
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -135,7 +135,7 @@ class Extended:
             "min_length": 1,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -174,7 +174,7 @@ class LocatorType:
             "namespace": "http://www.w3.org/1999/xlink",
         }
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -182,14 +182,14 @@ class LocatorType:
             "min_length": 1,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -213,7 +213,7 @@ class ResourceType:
             "required": True,
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -221,14 +221,14 @@ class ResourceType:
             "min_length": 1,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -264,22 +264,14 @@ class Simple:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "namespace": "http://www.w3.org/1999/xlink",
-            "min_length": 1,
-        },
-    )
-    arcrole: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -287,21 +279,29 @@ class Simple:
             "min_length": 1,
         },
     )
-    title: None | str = field(
+    arcrole: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "namespace": "http://www.w3.org/1999/xlink",
+            "min_length": 1,
+        },
+    )
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -341,7 +341,7 @@ class TitleEltType:
             "required": True,
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

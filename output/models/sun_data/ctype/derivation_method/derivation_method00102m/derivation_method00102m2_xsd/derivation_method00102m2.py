@@ -11,7 +11,7 @@ class A1:
         name = "A"
 
     value: int = field()
-    t: None | int = field(
+    t: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -8,13 +8,13 @@ class T:
     class Meta:
         name = "t"
 
-    row: None | str = field(
+    row: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    col: None | str = field(
+    col: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

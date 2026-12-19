@@ -8,14 +8,14 @@ class Elem:
     class Meta:
         name = "elem"
 
-    elem: None | object = field(
+    elem: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    elem1: None | object = field(
+    elem1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -35,7 +35,7 @@ class Doc:
             "namespace": "",
         }
     )
-    elem1: None | object = field(
+    elem1: object | None = field(
         default=None,
         metadata={
             "type": "Element",

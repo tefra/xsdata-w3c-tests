@@ -11,7 +11,7 @@ class Elem1:
         name = "elem1"
         namespace = "http://xsdtesting"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -26,7 +26,7 @@ class Elem2:
         name = "elem2"
         namespace = "http://xsdtesting"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -41,7 +41,7 @@ class Elem3:
         name = "elem3"
         namespace = "http://xsdtesting"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -56,7 +56,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem2: None | Elem2 = field(
+    elem2: Elem2 | None = field(
         default=None,
         metadata={
             "type": "Element",

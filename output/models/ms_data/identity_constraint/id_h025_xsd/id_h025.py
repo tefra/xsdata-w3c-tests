@@ -11,7 +11,7 @@ class Kid:
         name = "kid"
         namespace = "myNS.tempuri.org"
 
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

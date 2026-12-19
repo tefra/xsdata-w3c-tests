@@ -25,7 +25,7 @@ class Ca:
             "max_occurs": 2,
         },
     )
-    y: None | object = field(
+    y: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -44,7 +44,7 @@ class Sa3:
     class Meta:
         name = "sa3"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -59,7 +59,7 @@ class EA:
         name = "E-A"
 
     value: A = field()
-    att: None | int = field(
+    att: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -72,7 +72,7 @@ class ECa(Ca):
     class Meta:
         name = "E-CA"
 
-    z: None | object = field(
+    z: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -188,25 +188,25 @@ class Root:
             "max_occurs": 5,
         },
     )
-    test2: None | Test2 = field(
+    test2: Test2 | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    test3: None | Test3 = field(
+    test3: Test3 | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    test4: None | Test4 = field(
+    test4: Test4 | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    test5: None | Test5 = field(
+    test5: Test5 | None = field(
         default=None,
         metadata={
             "type": "Element",

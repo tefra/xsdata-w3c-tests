@@ -10,14 +10,14 @@ class AttRef:
     class Meta:
         name = "attRef"
 
-    aga1: None | object = field(
+    aga1: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://xsdtesting",
         },
     )
-    aga2: None | object = field(
+    aga2: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -32,7 +32,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | AttRef = field(
+    elem: AttRef | None = field(
         default=None,
         metadata={
             "type": "Element",

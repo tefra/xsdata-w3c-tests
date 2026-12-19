@@ -11,7 +11,7 @@ class Root:
         name = "root"
         namespace = "ElemDecl/valueConstraint"
 
-    attr: None | str = field(
+    attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

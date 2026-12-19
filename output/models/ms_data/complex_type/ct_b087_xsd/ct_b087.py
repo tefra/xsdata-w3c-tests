@@ -8,7 +8,7 @@ class FooType:
     class Meta:
         name = "fooType"
 
-    attr_test: None | object = field(
+    attr_test: object | None = field(
         default=None,
         metadata={
             "name": "attrTest",

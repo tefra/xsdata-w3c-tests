@@ -14,6 +14,6 @@ class NistschemaSvIvAtomicDecimalMaxInclusive3:
 
     value: Decimal = field(
         metadata={
-            "max_inclusive": Decimal("-888403528420030673"),
+            "max_inclusive": Decimal(-888403528420030673),
         }
     )

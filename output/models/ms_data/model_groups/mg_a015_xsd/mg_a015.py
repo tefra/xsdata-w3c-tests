@@ -8,7 +8,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

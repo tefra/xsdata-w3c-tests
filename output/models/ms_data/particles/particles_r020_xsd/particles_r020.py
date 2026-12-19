@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class B:
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -31,14 +31,14 @@ class B:
 
 @dataclass(kw_only=True)
 class R:
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    imp_elem1_or_imp_elem2: None | ImpElem1 | ImpElem2 = field(
+    imp_elem1_or_imp_elem2: ImpElem1 | ImpElem2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -64,7 +64,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

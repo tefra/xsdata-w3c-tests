@@ -21,14 +21,14 @@ class ProductType:
             "namespace": "http://datypic.com/ord",
         }
     )
-    size: None | int = field(
+    size: int | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datypic.com/ord",
         },
     )
-    gift_wrap: None | GiftWrap = field(
+    gift_wrap: GiftWrap | None = field(
         default=None,
         metadata={
             "name": "giftWrap",
@@ -36,7 +36,7 @@ class ProductType:
             "namespace": "http://datypic.com/spc",
         },
     )
-    points: None | int = field(
+    points: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

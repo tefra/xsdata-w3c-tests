@@ -32,7 +32,7 @@ class Doc:
 
     @dataclass(kw_only=True)
     class Id:
-        att: None | str = field(
+        att: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

@@ -11,7 +11,7 @@ class Root:
         name = "root"
         namespace = "http://xstest-tns/schema11_S3_4_2_4"
 
-    e1: None | object = field(
+    e1: object | None = field(
         default=None,
         metadata={
             "type": "Element",

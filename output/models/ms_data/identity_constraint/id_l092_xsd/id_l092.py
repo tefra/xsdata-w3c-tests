@@ -16,7 +16,7 @@ class Ttype:
             "namespace": "myNS.tempuri.org",
         }
     )
-    col: None | str = field(
+    col: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -35,7 +35,7 @@ class Utype:
             "namespace": "myNS.tempuri.org",
         }
     )
-    width: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

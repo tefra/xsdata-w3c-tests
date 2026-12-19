@@ -12,7 +12,7 @@ class A:
         name = "a"
         namespace = "particles"
 
-    id_or_id_str: None | int | str = field(
+    id_or_id_str: int | str | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -30,7 +30,7 @@ class A:
             ),
         },
     )
-    name_or_type: None | A.Name | A.Type = field(
+    name_or_type: A.Name | A.Type | None = field(
         default=None,
         metadata={
             "type": "Elements",

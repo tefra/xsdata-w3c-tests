@@ -9,19 +9,19 @@ class Chap:
         name = "chap"
 
     value: str = field()
-    de: None | object = field(
+    de: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    lang: None | object = field(
+    lang: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    fr: None | object = field(
+    fr: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -41,7 +41,7 @@ class Part:
             "min_occurs": 1,
         },
     )
-    lang: None | object = field(
+    lang: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -61,7 +61,7 @@ class Doc:
             "min_occurs": 1,
         },
     )
-    lang: None | object = field(
+    lang: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

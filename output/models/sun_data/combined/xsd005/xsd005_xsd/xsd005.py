@@ -11,21 +11,21 @@ class Base:
     class Meta:
         name = "base"
 
-    a: None | object = field(
+    a: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "foo",
         },
     )
-    b: None | object = field(
+    b: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "foo",
         },
     )
-    c: None | object = field(
+    c: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -39,14 +39,14 @@ class Ext(Base):
     class Meta:
         name = "ext"
 
-    d: None | object = field(
+    d: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "foo",
         },
     )
-    e: None | object = field(
+    e: object | None = field(
         default=None,
         metadata={
             "type": "Element",

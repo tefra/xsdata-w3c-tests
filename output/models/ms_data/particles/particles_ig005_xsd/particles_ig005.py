@@ -11,7 +11,7 @@ class Base:
     class Meta:
         name = "base"
 
-    e2_or_e3_or_e4: None | Base.E2 | Base.E3 | Base.E4 = field(
+    e2_or_e3_or_e4: Base.E2 | Base.E3 | Base.E4 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -37,7 +37,7 @@ class Base:
 
     @dataclass(kw_only=True)
     class E2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -47,7 +47,7 @@ class Base:
 
     @dataclass(kw_only=True)
     class E3:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -57,7 +57,7 @@ class Base:
 
     @dataclass(kw_only=True)
     class E4:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

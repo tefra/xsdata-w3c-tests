@@ -10,7 +10,7 @@ class Alpha:
     class Meta:
         name = "alpha"
 
-    open_com_element: None | object = field(
+    open_com_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

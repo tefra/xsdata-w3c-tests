@@ -31,7 +31,7 @@ class Doc:
     class Meta:
         name = "doc"
 
-    elem: None | AttRef = field(
+    elem: AttRef | None = field(
         default=None,
         metadata={
             "type": "Element",

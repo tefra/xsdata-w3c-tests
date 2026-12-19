@@ -10,7 +10,7 @@ class C:
     class Meta:
         name = "c"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

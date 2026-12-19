@@ -9,7 +9,7 @@ class Zz:
         name = "zz"
 
     value: str = field()
-    type_value: None | int = field(
+    type_value: int | None = field(
         default=None,
         metadata={
             "name": "type",

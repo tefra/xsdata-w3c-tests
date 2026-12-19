@@ -11,21 +11,21 @@ class Root:
         name = "root"
         namespace = "AttrDecl/name"
 
-    str00_a: None | str = field(
+    str00_a: str | None = field(
         default=None,
         metadata={
             "name": "str00Aー",
             "type": "Attribute",
         },
     )
-    str10: None | str = field(
+    str10: str | None = field(
         default=None,
         metadata={
             "name": "str10-ヽ",
             "type": "Attribute",
         },
     )
-    str20: None | str = field(
+    str20: str | None = field(
         default=None,
         metadata={
             "name": "str20ヾ",

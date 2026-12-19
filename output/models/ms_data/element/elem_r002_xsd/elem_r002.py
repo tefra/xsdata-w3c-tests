@@ -55,7 +55,7 @@ class PurchaseOrderType:
             "namespace": "",
         }
     )
-    comment: None | Comment = field(
+    comment: Comment | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class B:
-    foo_imported_xsd_bar_element: None | object = field(
+    foo_imported_xsd_bar_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -45,7 +45,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

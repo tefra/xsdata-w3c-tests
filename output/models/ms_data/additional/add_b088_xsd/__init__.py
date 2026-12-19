@@ -10,10 +10,10 @@ from output.models.ms_data.additional.add_b088_xsd.add_b088_imp import (
 )
 
 __all__ = [
+    "Any1",
     "AnyType",
     "Doc",
-    "Foo",
-    "Any1",
     "Doc1",
+    "Foo",
     "Imp",
 ]

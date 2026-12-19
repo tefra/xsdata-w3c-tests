@@ -70,7 +70,7 @@ class Item:
     class Meta:
         name = "item"
 
-    value: None | object = field(default=None)
+    value: object | None = field(default=None)
 
 
 @dataclass(kw_only=True)

@@ -7,11 +7,11 @@ from output.models.ms_data.schema.sch_g1_a_xsd.sch_g1_c import E1 as CE1
 from output.models.ms_data.schema.sch_g1_a_xsd.sch_g1_c import CtA as CCtA
 
 __all__ = [
-    "ACtA",
     "AE1",
-    "Root",
-    "BCtA",
     "BE1",
-    "CCtA",
     "CE1",
+    "ACtA",
+    "BCtA",
+    "CCtA",
+    "Root",
 ]

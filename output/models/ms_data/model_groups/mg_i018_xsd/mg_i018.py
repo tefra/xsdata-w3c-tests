@@ -9,7 +9,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    choice: None | Foo.S1 | Foo.S2 | Foo.S3 | Foo.S4 | object = field(
+    choice: Foo.S1 | Foo.S2 | Foo.S3 | Foo.S4 | object | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -46,7 +46,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class S1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -56,7 +56,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class S2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -66,7 +66,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class S3:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -76,7 +76,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class S4:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

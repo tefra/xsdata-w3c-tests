@@ -6,25 +6,25 @@ from typing import Any
 
 @dataclass(kw_only=True)
 class One:
-    elem1: None | object = field(
+    elem1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    elem2: None | object = field(
+    elem2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    att1: None | object = field(
+    att1: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | object = field(
+    att2: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

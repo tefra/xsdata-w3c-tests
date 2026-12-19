@@ -8,14 +8,14 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class B:
-    e: None | object = field(
+    e: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://xsdtesting",
         },
     )
-    f: None | object = field(
+    f: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -29,14 +29,14 @@ class Base:
     class Meta:
         name = "base"
 
-    e: None | object = field(
+    e: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://xsdtesting",
         },
     )
-    f: None | object = field(
+    f: object | None = field(
         default=None,
         metadata={
             "type": "Element",

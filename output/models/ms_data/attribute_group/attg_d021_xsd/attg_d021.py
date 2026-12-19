@@ -13,7 +13,7 @@ class AttgRef:
     class Meta:
         name = "attgRef"
 
-    att1: None | int = field(
+    att1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

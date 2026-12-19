@@ -10,7 +10,7 @@ class MyType:
         name = "myType"
 
     my_element1_or_my_element2_or_my_element3: (
-        None | MyType.MyElement1 | MyType.MyElement2 | MyType.MyElement3
+        MyType.MyElement1 | MyType.MyElement2 | MyType.MyElement3 | None
     ) = field(
         default=None,
         metadata={
@@ -74,7 +74,7 @@ class FooType(MyType):
             "type": "Ignore",
         },
     )
-    my_attr1: None | object = field(
+    my_attr1: object | None = field(
         default=None,
         metadata={
             "name": "myAttr1",

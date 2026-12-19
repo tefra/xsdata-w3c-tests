@@ -10,7 +10,7 @@ class E:
     class Meta:
         namespace = "ElemDecl/valueConstraint"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -25,7 +25,7 @@ class Root:
         name = "root"
         namespace = "ElemDecl/valueConstraint"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

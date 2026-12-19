@@ -10,8 +10,8 @@ from output.models.ms_data.particles.particles_r020_xsd.particles_r020_imp impor
 
 __all__ = [
     "B",
-    "R",
     "Doc",
     "ImpElem1",
     "ImpElem2",
+    "R",
 ]

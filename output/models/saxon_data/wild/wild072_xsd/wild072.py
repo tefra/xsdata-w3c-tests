@@ -8,7 +8,7 @@ class A1:
     class Meta:
         name = "A"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -30,7 +30,7 @@ class Zing:
     class Meta:
         name = "zing"
 
-    a_or_a: None | A1 | A2 = field(
+    a_or_a: A1 | A2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -46,14 +46,14 @@ class Zing:
             ),
         },
     )
-    b: None | str = field(
+    b: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c: None | str = field(
+    c: str | None = field(
         default=None,
         metadata={
             "type": "Element",

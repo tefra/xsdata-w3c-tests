@@ -10,7 +10,7 @@ class Root:
         name = "root"
         nillable = True
 
-    value: None | Decimal = field(
+    value: Decimal | None = field(
         metadata={
             "nillable": True,
         }

@@ -9,7 +9,7 @@ class FooType:
         name = "fooType"
 
     value: str = field()
-    my_attr: None | object = field(
+    my_attr: object | None = field(
         default=None,
         metadata={
             "name": "myAttr",

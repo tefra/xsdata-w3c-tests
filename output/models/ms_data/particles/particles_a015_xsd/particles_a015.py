@@ -24,7 +24,7 @@ class Doc:
     class Meta:
         name = "doc"
 
-    elem: None | Elem = field(
+    elem: Elem | None = field(
         default=None,
         metadata={
             "type": "Element",

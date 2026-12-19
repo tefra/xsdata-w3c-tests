@@ -7,9 +7,9 @@ from output.models.ms_data.particles.particles_s007_xsd.particles_s007 import (
 )
 
 __all__ = [
-    "B",
-    "R",
-    "Address",
-    "Doc",
     "E3",
+    "Address",
+    "B",
+    "Doc",
+    "R",
 ]

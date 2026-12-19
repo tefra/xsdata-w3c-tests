@@ -23,7 +23,7 @@ class Name:
     @dataclass(kw_only=True)
     class NameInner:
         value: str = field()
-        name: None | object = field(
+        name: object | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

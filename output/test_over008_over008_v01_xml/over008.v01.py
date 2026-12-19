@@ -20,5 +20,5 @@ obj = Section(
         ),
     ],
     id='a',
-    nr=Decimal('1')
+    nr=Decimal(1)
 )

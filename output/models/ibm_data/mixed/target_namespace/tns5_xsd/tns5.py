@@ -31,7 +31,7 @@ class X(TestType):
             "type": "Ignore",
         },
     )
-    a: None | int = field(
+    a: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

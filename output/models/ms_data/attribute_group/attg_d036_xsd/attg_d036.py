@@ -17,13 +17,13 @@ class AttRef:
             "type": "Attribute",
         },
     )
-    att1: None | str = field(
+    att1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | str = field(
+    att2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -37,7 +37,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | AttRef = field(
+    elem: AttRef | None = field(
         default=None,
         metadata={
             "type": "Element",

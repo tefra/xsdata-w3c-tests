@@ -23,7 +23,7 @@ class Tabletype:
 
     @dataclass(kw_only=True)
     class C:
-        val: None | str = field(
+        val: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

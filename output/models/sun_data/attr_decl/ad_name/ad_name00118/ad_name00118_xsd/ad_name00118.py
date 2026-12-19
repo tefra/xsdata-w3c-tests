@@ -11,14 +11,14 @@ class Root:
         name = "root"
         namespace = "AttrDecl/name"
 
-    a_a: None | int = field(
+    a_a: int | None = field(
         default=None,
         metadata={
             "name": "Aƻa",
             "type": "Attribute",
         },
     )
-    b_b: None | int = field(
+    b_b: int | None = field(
         default=None,
         metadata={
             "name": "bƻB",

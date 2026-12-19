@@ -11,7 +11,7 @@ class Foo:
         name = "foo"
         namespace = "http://xsdtesting"
 
-    local_element: None | object = field(
+    local_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

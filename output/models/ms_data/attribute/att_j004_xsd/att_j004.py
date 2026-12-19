@@ -8,7 +8,7 @@ class Test:
     class Meta:
         name = "test"
 
-    global_att: None | int = field(
+    global_att: int | None = field(
         default=None,
         metadata={
             "name": "globalAtt",

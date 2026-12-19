@@ -16,7 +16,7 @@ class BaseType:
             "namespace": "",
         },
     )
-    attr: None | str = field(
+    attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

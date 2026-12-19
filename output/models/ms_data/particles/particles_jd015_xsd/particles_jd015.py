@@ -7,14 +7,14 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class B:
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",
         },
     )
-    e2: None | object = field(
+    e2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -25,14 +25,14 @@ class B:
 
 @dataclass(kw_only=True)
 class R:
-    e1: None | object = field(
+    e1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    e2: None | object = field(
+    e2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -47,7 +47,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -16,7 +16,7 @@ class Ct:
         name = "ct"
 
     value: St = field()
-    att: None | St = field(
+    att: St | None = field(
         default=None,
         metadata={
             "type": "Attribute",

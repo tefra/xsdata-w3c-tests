@@ -11,7 +11,7 @@ class Doc:
         name = "doc"
         namespace = "ns"
 
-    elem: None | Doc.Elem = field(
+    elem: Doc.Elem | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -11,7 +11,7 @@ class ImpElem1:
         name = "impElem1"
         namespace = "foo"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -26,7 +26,7 @@ class ImpElem2:
         name = "impElem2"
         namespace = "foo"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

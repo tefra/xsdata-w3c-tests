@@ -29,7 +29,7 @@ class Root:
                 "namespace": "",
             }
         )
-        end_time: None | int = field(
+        end_time: int | None = field(
             default=None,
             metadata={
                 "name": "end-time",

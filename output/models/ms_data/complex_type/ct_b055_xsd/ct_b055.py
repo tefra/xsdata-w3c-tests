@@ -15,14 +15,14 @@ class FooType:
             "namespace": "",
         }
     )
-    attr_test: None | object = field(
+    attr_test: object | None = field(
         default=None,
         metadata={
             "name": "attrTest",
             "type": "Attribute",
         },
     )
-    attr_test2: None | object = field(
+    attr_test2: object | None = field(
         default=None,
         metadata={
             "name": "attrTest2",

@@ -9,7 +9,7 @@ class ShoeType:
         name = "shoeType"
 
     value: int = field()
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

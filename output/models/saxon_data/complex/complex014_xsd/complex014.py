@@ -9,14 +9,14 @@ class Root:
         name = "root"
         nillable = True
 
-    e: None | object = field(
+    e: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    f: None | object = field(
+    f: object | None = field(
         default=None,
         metadata={
             "type": "Element",

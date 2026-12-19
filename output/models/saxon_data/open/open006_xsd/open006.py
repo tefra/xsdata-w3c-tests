@@ -8,28 +8,28 @@ class Doc:
     class Meta:
         name = "doc"
 
-    open_com_element: None | object = field(
+    open_com_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
             "namespace": "http://open.com/",
         },
     )
-    a: None | object = field(
+    a: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    b: None | object = field(
+    b: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c: None | object = field(
+    c: object | None = field(
         default=None,
         metadata={
             "type": "Element",

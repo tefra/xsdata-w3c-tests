@@ -12,7 +12,7 @@ class Foo:
         name = "foo"
         namespace = "http://xsdtesting"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -23,7 +23,7 @@ class Foo:
 
 @dataclass(kw_only=True)
 class B:
-    foo_or_c2: None | Foo | object = field(
+    foo_or_c2: Foo | object | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -41,7 +41,7 @@ class B:
             ),
         },
     )
-    d1_or_d2: None | B.D1 | B.D2 = field(
+    d1_or_d2: B.D1 | B.D2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -62,7 +62,7 @@ class B:
 
     @dataclass(kw_only=True)
     class D1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -72,7 +72,7 @@ class B:
 
     @dataclass(kw_only=True)
     class D2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -103,7 +103,7 @@ class R(B):
             "namespace": "http://xsdtesting",
         }
     )
-    d1: None | object = field(
+    d1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -118,7 +118,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -9,7 +9,7 @@ class Type1:
         name = "_1"
 
     value: str = field()
-    attr_test: None | object = field(
+    attr_test: object | None = field(
         default=None,
         metadata={
             "name": "attrTest",

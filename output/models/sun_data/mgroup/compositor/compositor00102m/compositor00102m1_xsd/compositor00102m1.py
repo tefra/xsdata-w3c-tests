@@ -13,7 +13,7 @@ class A:
         name = "a"
         namespace = "compositor"
 
-    date_or_time: None | XmlDate | XmlTime = field(
+    date_or_time: XmlDate | XmlTime | None = field(
         default=None,
         metadata={
             "type": "Elements",

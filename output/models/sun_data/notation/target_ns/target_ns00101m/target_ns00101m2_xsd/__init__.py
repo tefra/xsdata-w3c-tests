@@ -11,7 +11,7 @@ from output.models.sun_data.notation.target_ns.target_ns00101m.target_ns00101m2_
 
 __all__ = [
     "Ns00101M1A",
+    "Ns00101M2A",
     "Picture",
     "PictureType",
-    "Ns00101M2A",
 ]

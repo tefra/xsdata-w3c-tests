@@ -9,7 +9,7 @@ class Att1:
     class Meta:
         name = "att1"
 
-    att: None | int = field(
+    att: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -22,13 +22,13 @@ class Att2:
     class Meta:
         name = "att2"
 
-    att1: None | int = field(
+    att1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | bool = field(
+    att2: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -136,7 +136,7 @@ class M4:
             "sequence": 1,
         },
     )
-    att: None | int = field(
+    att: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -175,7 +175,7 @@ class M5:
             ),
         },
     )
-    att: None | int = field(
+    att: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -194,13 +194,13 @@ class Ct1:
     class Meta:
         name = "ct1"
 
-    e1: None | E1 = field(
+    e1: E1 | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    e2: None | E2 = field(
+    e2: E2 | None = field(
         default=None,
         metadata={
             "type": "Element",

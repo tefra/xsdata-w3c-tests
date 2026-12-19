@@ -8,13 +8,13 @@ class Test:
     class Meta:
         name = "test"
 
-    foo: None | int = field(
+    foo: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    bar: None | object = field(
+    bar: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -25,14 +25,14 @@ class FooType:
     @dataclass(kw_only=True)
     class Foo:
         value: str = field()
-        attr_test: None | FooAttrTest = field(
+        attr_test: FooAttrTest | None = field(
             default=None,
             metadata={
                 "name": "attrTest",
                 "type": "Attribute",
             },
         )
-        id_attr: None | str = field(
+        id_attr: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

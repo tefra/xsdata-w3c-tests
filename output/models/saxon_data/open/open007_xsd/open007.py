@@ -8,7 +8,7 @@ class Doc:
     class Meta:
         name = "doc"
 
-    open_com_element: None | object = field(
+    open_com_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -24,7 +24,7 @@ class Doc:
             "max_occurs": 10,
         },
     )
-    b: None | object = field(
+    b: object | None = field(
         default=None,
         metadata={
             "type": "Element",

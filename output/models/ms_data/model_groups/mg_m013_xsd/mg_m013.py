@@ -8,7 +8,7 @@ class Doc:
     class Meta:
         name = "doc"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -22,14 +22,14 @@ class Foo:
     class Meta:
         name = "foo"
 
-    e1: None | object = field(
+    e1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    e2: None | object = field(
+    e2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -43,7 +43,7 @@ class Global:
     class Meta:
         name = "global"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

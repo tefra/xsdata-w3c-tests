@@ -11,27 +11,27 @@ class AType:
     class Meta:
         name = "aType"
 
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "abc",
         },
     )
-    f: None | str = field(
+    f: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "abc",
         },
     )
-    switch: None | str = field(
+    switch: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    r: None | str = field(
+    r: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -16,13 +16,13 @@ class Ids:
             "min_occurs": 1,
         },
     )
-    id1: None | str = field(
+    id1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id2: None | str = field(
+    id2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

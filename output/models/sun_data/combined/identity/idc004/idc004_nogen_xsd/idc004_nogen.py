@@ -21,14 +21,14 @@ class Person:
 
     @dataclass(kw_only=True)
     class Car:
-        reg_state: None | str = field(
+        reg_state: str | None = field(
             default=None,
             metadata={
                 "name": "regState",
                 "type": "Attribute",
             },
         )
-        reg_plate: None | int = field(
+        reg_plate: int | None = field(
             default=None,
             metadata={
                 "name": "regPlate",
@@ -43,14 +43,14 @@ class Vehicle:
         name = "vehicle"
         namespace = "http://www.vehicle.org"
 
-    plate_number: None | int = field(
+    plate_number: int | None = field(
         default=None,
         metadata={
             "name": "plateNumber",
             "type": "Attribute",
         },
     )
-    state: None | str = field(
+    state: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

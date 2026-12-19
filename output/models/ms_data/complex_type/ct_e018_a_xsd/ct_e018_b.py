@@ -11,14 +11,14 @@ class FooType:
         name = "fooType"
 
     value: str = field()
-    attr_test1: None | int = field(
+    attr_test1: int | None = field(
         default=None,
         metadata={
             "name": "attrTest1",
             "type": "Attribute",
         },
     )
-    attr_test2: None | str = field(
+    attr_test2: str | None = field(
         default=None,
         metadata={
             "name": "attrTest2",

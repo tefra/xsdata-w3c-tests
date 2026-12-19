@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://www.myexample.com/command"
 
 @dataclass(kw_only=True)
 class ActionType:
-    result: None | str = field(
+    result: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

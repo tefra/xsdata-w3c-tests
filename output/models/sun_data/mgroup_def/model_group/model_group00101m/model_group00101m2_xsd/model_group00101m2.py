@@ -12,7 +12,7 @@ class A1:
     class Meta:
         name = "A"
 
-    c_or_date: None | int | XmlDate = field(
+    c_or_date: int | XmlDate | None = field(
         default=None,
         metadata={
             "type": "Elements",

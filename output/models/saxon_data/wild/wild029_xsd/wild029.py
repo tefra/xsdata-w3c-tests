@@ -18,7 +18,7 @@ class Eden:
             "sequence": 1,
         },
     )
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

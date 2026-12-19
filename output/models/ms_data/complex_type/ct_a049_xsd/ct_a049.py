@@ -9,7 +9,7 @@ class Xmlns:
         name = "xmlns"
 
     value: str = field()
-    attr_test: None | str = field(
+    attr_test: str | None = field(
         default=None,
         metadata={
             "name": "attrTest",

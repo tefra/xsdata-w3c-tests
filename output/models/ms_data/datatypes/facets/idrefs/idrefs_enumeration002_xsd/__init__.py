@@ -7,7 +7,7 @@ from output.models.ms_data.datatypes.facets.idrefs.idrefs_enumeration002_xsd.idr
 
 __all__ = [
     "Foo",
-    "FooType",
     "FooIdrefsAttr",
+    "FooType",
     "Test",
 ]

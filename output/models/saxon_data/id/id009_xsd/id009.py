@@ -36,7 +36,7 @@ class Node:
             global_type = False
             nillable = True
 
-        value: None | str = field(
+        value: str | None = field(
             metadata={
                 "nillable": True,
             }
@@ -48,7 +48,7 @@ class Node:
             global_type = False
             nillable = True
 
-        value: None | str = field(
+        value: str | None = field(
             metadata={
                 "nillable": True,
             }

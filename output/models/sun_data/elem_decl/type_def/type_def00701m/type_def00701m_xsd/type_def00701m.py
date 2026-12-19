@@ -10,7 +10,7 @@ class Boolean:
     class Meta:
         name = "boolean"
 
-    value: None | bool = field(
+    value: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24,7 +24,7 @@ class Root:
         name = "root"
         namespace = "ElemDecl/typeDef"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

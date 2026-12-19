@@ -5,9 +5,9 @@ from output.models.ms_data.schema.sch_f2_a_xsd.sch_f2_b import E1 as BE1
 from output.models.ms_data.schema.sch_f2_a_xsd.sch_f2_b import CtA as BCtA
 
 __all__ = [
-    "ACtA",
     "AE1",
-    "Root",
-    "BCtA",
     "BE1",
+    "ACtA",
+    "BCtA",
+    "Root",
 ]

@@ -11,7 +11,7 @@ class Series:
         name = "series"
         namespace = "urn:uuid:48D2A016-64FF-4e20-B7F0-FE15842C4D1B/"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

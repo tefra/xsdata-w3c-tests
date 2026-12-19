@@ -7,7 +7,7 @@ __NAMESPACE__ = "ElemDecl/substGroupExclusions"
 
 @dataclass(kw_only=True)
 class HeadType:
-    ear: None | object = field(
+    ear: object | None = field(
         default=None,
         metadata={
             "name": "Ear",
@@ -15,7 +15,7 @@ class HeadType:
             "namespace": "ElemDecl/substGroupExclusions",
         },
     )
-    eye: None | object = field(
+    eye: object | None = field(
         default=None,
         metadata={
             "name": "Eye",

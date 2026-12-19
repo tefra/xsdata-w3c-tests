@@ -16,7 +16,7 @@ class BaseType:
             "namespace": "",
         },
     )
-    base_attr: None | str = field(
+    base_attr: str | None = field(
         default=None,
         metadata={
             "name": "baseAttr",
@@ -30,7 +30,7 @@ class DerivedType(BaseType):
     class Meta:
         name = "derivedType"
 
-    derived_attr: None | str = field(
+    derived_attr: str | None = field(
         default=None,
         metadata={
             "name": "derivedAttr",

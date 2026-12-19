@@ -23,7 +23,7 @@ class Event:
             "type": "Element",
         }
     )
-    type_value: None | object = field(
+    type_value: object | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -44,7 +44,7 @@ class Doc:
             "min_occurs": 1,
         },
     )
-    type_value: None | object = field(
+    type_value: object | None = field(
         default=None,
         metadata={
             "name": "type",

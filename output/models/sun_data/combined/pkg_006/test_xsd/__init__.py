@@ -18,6 +18,7 @@ from output.models.sun_data.combined.pkg_006.test_xsd.test import (
 )
 
 __all__ = [
+    "EB",
     "B",
     "De",
     "Dee",
@@ -25,7 +26,6 @@ __all__ = [
     "Dr",
     "Dre",
     "Drr",
-    "EB",
     "EDe",
     "EDee",
     "EDer",

@@ -13,7 +13,7 @@ class Example:
             "min_occurs": 1,
         },
     )
-    kind: None | str = field(
+    kind: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

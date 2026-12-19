@@ -11,21 +11,21 @@ class Elem:
         name = "elem"
         namespace = "http://xsdtesting"
 
-    att1: None | object = field(
+    att1: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://xsdtesting",
         },
     )
-    att2: None | object = field(
+    att2: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://xsdtesting",
         },
     )
-    att3: None | object = field(
+    att3: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

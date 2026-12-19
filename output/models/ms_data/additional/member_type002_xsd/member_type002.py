@@ -9,7 +9,7 @@ class Ct:
         name = "ct"
 
     value: str = field()
-    att: None | bool | int | str = field(
+    att: bool | int | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

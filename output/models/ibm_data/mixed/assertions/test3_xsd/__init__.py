@@ -5,7 +5,7 @@ from output.models.ibm_data.mixed.assertions.test3_xsd.test3 import (
 )
 
 __all__ = [
+    "Data",
     "ParentType",
     "TimerType",
-    "Data",
 ]

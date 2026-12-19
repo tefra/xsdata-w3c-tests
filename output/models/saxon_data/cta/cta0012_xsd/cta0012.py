@@ -8,19 +8,19 @@ class Chap:
     class Meta:
         name = "chap"
 
-    de: None | object = field(
+    de: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    fr: None | object = field(
+    fr: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    en: None | object = field(
+    en: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -40,7 +40,7 @@ class Doc:
             "min_occurs": 1,
         },
     )
-    lang: None | str = field(
+    lang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

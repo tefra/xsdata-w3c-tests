@@ -32,7 +32,7 @@ class Root:
 
     @dataclass(kw_only=True)
     class Key:
-        id: None | Decimal = field(
+        id: Decimal | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

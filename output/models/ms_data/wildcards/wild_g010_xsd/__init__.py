@@ -12,8 +12,8 @@ from output.models.ms_data.wildcards.wild_g010_xsd.wild_g010b_imp import (
 
 __all__ = [
     "G010B",
-    "G010Foo",
     "Bar",
     "G010BImpB",
     "G010BImpFoo",
+    "G010Foo",
 ]

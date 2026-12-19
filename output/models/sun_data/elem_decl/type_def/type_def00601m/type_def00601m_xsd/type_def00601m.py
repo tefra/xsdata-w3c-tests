@@ -11,4 +11,4 @@ class Root:
         name = "root"
         namespace = "ElemDecl/typeDef"
 
-    value: None | object = field(default=None)
+    value: object | None = field(default=None)

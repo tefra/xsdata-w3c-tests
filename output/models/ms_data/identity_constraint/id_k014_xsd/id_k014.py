@@ -17,13 +17,13 @@ class Uid:
             "tokens": True,
         },
     )
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    val2: None | str = field(
+    val2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

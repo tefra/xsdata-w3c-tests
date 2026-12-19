@@ -33,7 +33,7 @@ class ComplexType:
 
     @dataclass(kw_only=True)
     class R1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -43,7 +43,7 @@ class ComplexType:
 
     @dataclass(kw_only=True)
     class R2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

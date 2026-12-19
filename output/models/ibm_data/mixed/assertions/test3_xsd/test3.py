@@ -7,14 +7,14 @@ from xsdata.models.datatype import XmlDate
 
 @dataclass(kw_only=True)
 class ParentType:
-    child: None | ParentType.Child = field(
+    child: ParentType.Child | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    grandchild: None | ParentType.Grandchild = field(
+    grandchild: ParentType.Grandchild | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -24,13 +24,13 @@ class ParentType:
 
     @dataclass(kw_only=True)
     class Child:
-        name: None | str = field(
+        name: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
             },
         )
-        dob: None | XmlDate = field(
+        dob: XmlDate | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -39,13 +39,13 @@ class ParentType:
 
     @dataclass(kw_only=True)
     class Grandchild:
-        name: None | str = field(
+        name: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
             },
         )
-        dob: None | XmlDate = field(
+        dob: XmlDate | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -55,13 +55,13 @@ class ParentType:
 
 @dataclass(kw_only=True)
 class TimerType:
-    time: None | int = field(
+    time: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    iterations: None | int = field(
+    iterations: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

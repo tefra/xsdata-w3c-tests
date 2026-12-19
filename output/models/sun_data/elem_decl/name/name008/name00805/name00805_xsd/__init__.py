@@ -5,7 +5,7 @@ from output.models.sun_data.elem_decl.name.name008.name00805.name00805_xsd.name0
 )
 
 __all__ = [
+    "Root",
     "Type",
     "Type0",
-    "Root",
 ]

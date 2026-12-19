@@ -8,78 +8,78 @@ class Test:
     class Meta:
         name = "test"
 
-    complex_att1: None | int = field(
+    complex_att1: int | None = field(
         default=None,
         metadata={
             "name": "complexAtt1",
             "type": "Attribute",
         },
     )
-    complex_att2: None | int = field(
+    complex_att2: int | None = field(
         default=None,
         metadata={
             "name": "complexAtt2",
             "type": "Attribute",
         },
     )
-    global_att1: None | int = field(
+    global_att1: int | None = field(
         default=None,
         metadata={
             "name": "globalAtt1",
             "type": "Attribute",
         },
     )
-    item1: None | int = field(
+    item1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    item2: None | int = field(
+    item2: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    global_att2: None | int = field(
+    global_att2: int | None = field(
         default=None,
         metadata={
             "name": "globalAtt2",
             "type": "Attribute",
         },
     )
-    foo1: None | int = field(
+    foo1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    foo2: None | int = field(
+    foo2: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    global_att3: None | int = field(
+    global_att3: int | None = field(
         default=None,
         metadata={
             "name": "globalAtt3",
             "type": "Attribute",
         },
     )
-    foo3: None | int = field(
+    foo3: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    item3: None | int = field(
+    item3: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    complex_att3: None | int = field(
+    complex_att3: int | None = field(
         default=None,
         metadata={
             "name": "complexAtt3",

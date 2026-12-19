@@ -5,7 +5,7 @@ from output.models.sun_data.ctype.derivation_method.derivation_method00101m.deri
 )
 
 __all__ = [
-    "A",
     "B1",
+    "A",
     "B",
 ]

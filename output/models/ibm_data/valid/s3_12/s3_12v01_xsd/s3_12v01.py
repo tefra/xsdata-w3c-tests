@@ -11,7 +11,7 @@ class TitleType:
     class Meta:
         name = "titleType"
 
-    type_value: None | object = field(
+    type_value: object | None = field(
         default=None,
         metadata={
             "name": "type",

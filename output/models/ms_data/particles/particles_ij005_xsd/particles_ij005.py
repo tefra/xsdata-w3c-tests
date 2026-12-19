@@ -34,7 +34,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class F1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -44,7 +44,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class F2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -55,7 +55,7 @@ class Foo:
 
 @dataclass(kw_only=True)
 class B:
-    c1_or_c2: None | Foo | object = field(
+    c1_or_c2: Foo | object | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -99,7 +99,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | Elem = field(
+    elem: Elem | None = field(
         default=None,
         metadata={
             "type": "Element",

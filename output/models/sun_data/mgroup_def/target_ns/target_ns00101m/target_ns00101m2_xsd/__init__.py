@@ -12,8 +12,8 @@ from output.models.sun_data.mgroup_def.target_ns.target_ns00101m.target_ns00101m
 )
 
 __all__ = [
-    "Ns00101M1A1",
     "Ns00101M1A",
-    "Ns00101M2A1",
+    "Ns00101M1A1",
     "Ns00101M2A",
+    "Ns00101M2A1",
 ]

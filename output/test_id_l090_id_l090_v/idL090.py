@@ -10,7 +10,7 @@ obj = Root(
             value='1'
         ),
         U(
-            value=Decimal('1')
+            value=Decimal(1)
         ),
         T(
             value='11'

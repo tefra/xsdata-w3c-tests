@@ -11,7 +11,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Element",

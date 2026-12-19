@@ -16,7 +16,7 @@ class T:
             "min_occurs": 1,
         },
     )
-    col: None | str = field(
+    col: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

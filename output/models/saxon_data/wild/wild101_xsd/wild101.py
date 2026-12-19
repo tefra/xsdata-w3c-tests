@@ -11,7 +11,7 @@ class P:
         name = "p"
         namespace = "http://example.com/sample"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -55,7 +55,7 @@ class Note:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

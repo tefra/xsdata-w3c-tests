@@ -30,7 +30,7 @@ class FooType:
 
     @dataclass(kw_only=True)
     class A:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -40,7 +40,7 @@ class FooType:
 
     @dataclass(kw_only=True)
     class B:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

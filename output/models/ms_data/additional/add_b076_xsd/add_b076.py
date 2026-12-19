@@ -10,7 +10,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    a: None | str = field(
+    a: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -33,7 +33,7 @@ class NsAAft:
             "max_occurs": 10,
         },
     )
-    y: None | object = field(
+    y: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -48,7 +48,7 @@ class Root:
         name = "root"
         namespace = "ns-a"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

@@ -14,5 +14,5 @@ obj = Section(
             nr=Decimal('1.2')
         ),
     ],
-    nr=Decimal('1')
+    nr=Decimal(1)
 )

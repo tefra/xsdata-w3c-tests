@@ -14,6 +14,6 @@ class Test:
 
     value: Decimal = field(
         metadata={
-            "max_exclusive": Decimal("11"),
+            "max_exclusive": Decimal(11),
         }
     )

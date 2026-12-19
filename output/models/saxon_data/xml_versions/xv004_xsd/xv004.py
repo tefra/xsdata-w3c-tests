@@ -13,7 +13,7 @@ class DKstra:
     class Meta:
         name = "Dĳkstra"
 
-    a: None | A = field(
+    a: A | None = field(
         default=None,
         metadata={
             "name": "A𰀀",

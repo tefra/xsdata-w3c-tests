@@ -8,13 +8,13 @@ class Root:
     class Meta:
         name = "root"
 
-    union_of_ids: None | int | bool | str = field(
+    union_of_ids: int | bool | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    idref: None | str = field(
+    idref: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

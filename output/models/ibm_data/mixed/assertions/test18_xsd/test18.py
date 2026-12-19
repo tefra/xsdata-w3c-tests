@@ -5,28 +5,28 @@ from dataclasses import dataclass, field
 
 @dataclass(kw_only=True)
 class X:
-    a: None | X.A = field(
+    a: X.A | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    b: None | str = field(
+    b: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c: None | str = field(
+    c: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    d: None | str = field(
+    d: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -44,7 +44,7 @@ class X:
                 "min_occurs": 1,
             },
         )
-        a_count: None | int = field(
+        a_count: int | None = field(
             default=None,
             metadata={
                 "name": "aCount",
@@ -55,28 +55,28 @@ class X:
 
 @dataclass(kw_only=True)
 class Y:
-    a: None | Y.A = field(
+    a: Y.A | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    b: None | str = field(
+    b: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c: None | str = field(
+    c: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    d: None | str = field(
+    d: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -94,7 +94,7 @@ class Y:
                 "min_occurs": 1,
             },
         )
-        a_count: None | int = field(
+        a_count: int | None = field(
             default=None,
             metadata={
                 "name": "aCount",

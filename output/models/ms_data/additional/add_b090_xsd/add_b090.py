@@ -25,7 +25,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -39,7 +39,7 @@ class Doc(Base):
     class Meta:
         name = "doc"
 
-    c1_or_c2: None | Doc.C1 | Doc.C2 = field(
+    c1_or_c2: Doc.C1 | Doc.C2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -58,7 +58,7 @@ class Doc(Base):
 
     @dataclass(kw_only=True)
     class C1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -67,7 +67,7 @@ class Doc(Base):
 
     @dataclass(kw_only=True)
     class C2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

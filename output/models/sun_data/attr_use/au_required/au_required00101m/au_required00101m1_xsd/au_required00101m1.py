@@ -25,7 +25,7 @@ class Root:
         name = "root"
         namespace = "AttrUse/required"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

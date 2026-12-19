@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://importedXSD"
 
 @dataclass(kw_only=True)
 class B:
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

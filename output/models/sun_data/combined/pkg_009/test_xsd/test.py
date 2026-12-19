@@ -13,19 +13,19 @@ class Base:
         name = "base"
         namespace = "urn:foo"
 
-    a: None | str = field(
+    a: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    b: None | str = field(
+    b: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    c: None | str = field(
+    c: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -43,7 +43,7 @@ class Add(Base):
         name = "add"
         namespace = "urn:foo"
 
-    d: None | str = field(
+    d: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

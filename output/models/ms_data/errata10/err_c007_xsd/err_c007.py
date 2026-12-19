@@ -11,7 +11,7 @@ class Root:
         name = "root"
         namespace = "http://www.tempuri.org"
 
-    local_element1: None | object = field(
+    local_element1: object | None = field(
         default=None,
         metadata={
             "name": "localElement1",
@@ -19,7 +19,7 @@ class Root:
             "namespace": "",
         },
     )
-    local_element2: None | object = field(
+    local_element2: object | None = field(
         default=None,
         metadata={
             "name": "localElement2",

@@ -9,7 +9,7 @@ class E1:
         name = "e1"
         nillable = True
 
-    value: None | int = field(
+    value: int | None = field(
         metadata={
             "nillable": True,
         }
@@ -21,7 +21,7 @@ class Root:
     class Meta:
         name = "root"
 
-    e1: None | E1 = field(
+    e1: E1 | None = field(
         metadata={
             "type": "Element",
             "nillable": True,

@@ -26,7 +26,7 @@ class PublicationType:
             "type": "Element",
         }
     )
-    kind: None | str = field(
+    kind: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

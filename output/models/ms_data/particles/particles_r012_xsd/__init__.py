@@ -6,6 +6,6 @@ from output.models.ms_data.particles.particles_r012_xsd.particles_r012 import (
 
 __all__ = [
     "B",
-    "R",
     "Doc",
+    "R",
 ]

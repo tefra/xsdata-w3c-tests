@@ -8,7 +8,7 @@ class A:
     class Meta:
         name = "a"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -22,7 +22,7 @@ class A1:
     class Meta:
         name = "a"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -36,7 +36,7 @@ class B:
     class Meta:
         name = "b"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

@@ -15,13 +15,13 @@ class AttRef:
     class Meta:
         name = "attRef"
 
-    att1: None | AttRefAtt1 = field(
+    att1: AttRefAtt1 | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | int = field(
+    att2: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -34,7 +34,7 @@ class Doc:
     class Meta:
         name = "doc"
 
-    elem: None | AttRef = field(
+    elem: AttRef | None = field(
         default=None,
         metadata={
             "type": "Element",

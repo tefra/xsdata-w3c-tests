@@ -19,14 +19,14 @@ class T:
     class Meta:
         name = "t"
 
-    z: None | Z = field(
+    z: Z | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "a",
         },
     )
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

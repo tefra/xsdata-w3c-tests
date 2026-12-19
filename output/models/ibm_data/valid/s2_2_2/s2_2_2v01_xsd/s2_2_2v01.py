@@ -66,7 +66,7 @@ class RootType:
             "max_occurs": 2,
         },
     )
-    elem1: None | Elem1 = field(
+    elem1: Elem1 | None = field(
         default=None,
         metadata={
             "type": "Element",

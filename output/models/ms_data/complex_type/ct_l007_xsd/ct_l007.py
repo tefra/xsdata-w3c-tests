@@ -8,14 +8,14 @@ class FooType:
     class Meta:
         name = "fooType"
 
-    elem1: None | str = field(
+    elem1: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    elem2: None | str = field(
+    elem2: str | None = field(
         default=None,
         metadata={
             "type": "Element",

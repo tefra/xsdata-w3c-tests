@@ -9,35 +9,35 @@ class Foo:
     class Meta:
         name = "foo"
 
-    e1: None | object = field(
+    e1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    e2: None | object = field(
+    e2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    f1: None | object = field(
+    f1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    f2: None | object = field(
+    f2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c1_or_c2: None | Foo.C1 | Foo.C2 = field(
+    c1_or_c2: Foo.C1 | Foo.C2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -55,7 +55,7 @@ class Foo:
             ),
         },
     )
-    d1_or_d2: None | Foo.D1 | Foo.D2 = field(
+    d1_or_d2: Foo.D1 | Foo.D2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -76,7 +76,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class C1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -86,7 +86,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class C2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -96,7 +96,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class D1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -106,7 +106,7 @@ class Foo:
 
     @dataclass(kw_only=True)
     class D2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

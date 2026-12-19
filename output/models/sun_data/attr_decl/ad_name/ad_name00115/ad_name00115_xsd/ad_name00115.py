@@ -11,14 +11,14 @@ class Root:
         name = "root"
         namespace = "AttrDecl/name"
 
-    low_line_hyphen_minus_full_stop: None | int = field(
+    low_line_hyphen_minus_full_stop: int | None = field(
         default=None,
         metadata={
             "name": "_-.",
             "type": "Attribute",
         },
     )
-    value_0: None | int = field(
+    value_0: int | None = field(
         default=None,
         metadata={
             "name": "_-0.",

@@ -30,7 +30,7 @@ class Elem:
 
     @dataclass(kw_only=True)
     class A1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -40,7 +40,7 @@ class Elem:
 
     @dataclass(kw_only=True)
     class A2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

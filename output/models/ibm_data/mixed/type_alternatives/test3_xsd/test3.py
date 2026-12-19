@@ -26,7 +26,7 @@ class X:
             "namespace": "",
         }
     )
-    a_attribute: None | bool = field(
+    a_attribute: bool | None = field(
         default=None,
         metadata={
             "name": "a",

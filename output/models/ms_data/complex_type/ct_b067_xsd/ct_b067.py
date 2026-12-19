@@ -9,7 +9,7 @@ class FooType:
     class Meta:
         name = "fooType"
 
-    my_element_or_my_ele2: None | FooType.MyElement | FooType.MyEle2 = field(
+    my_element_or_my_ele2: FooType.MyElement | FooType.MyEle2 | None = field(
         default=None,
         metadata={
             "type": "Elements",

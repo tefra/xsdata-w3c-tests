@@ -10,7 +10,7 @@ class C:
     class Meta:
         name = "c"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -30,14 +30,14 @@ class D:
     class Meta:
         name = "d"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",
         },
     )
-    z: None | int = field(
+    z: int | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -51,7 +51,7 @@ class E:
     class Meta:
         name = "e"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -72,7 +72,7 @@ class Root:
         name = "root"
         namespace = "a"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

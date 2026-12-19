@@ -16,13 +16,13 @@ class Idrefs:
             "min_occurs": 1,
         },
     )
-    idref1: None | str = field(
+    idref1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    idref2: None | str = field(
+    idref2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -43,13 +43,13 @@ class Ids:
             "min_occurs": 1,
         },
     )
-    id1: None | str = field(
+    id1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id2: None | str = field(
+    id2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

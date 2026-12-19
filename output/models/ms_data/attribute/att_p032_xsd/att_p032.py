@@ -10,7 +10,7 @@ class AttRef:
     class Meta:
         name = "attRef"
 
-    att: None | object = field(
+    att: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -51,7 +51,7 @@ class Red:
     class Meta:
         name = "red"
 
-    red_ctatt: None | object = field(
+    red_ctatt: object | None = field(
         default=None,
         metadata={
             "name": "redCTAtt",
@@ -59,7 +59,7 @@ class Red:
             "namespace": "http://xsdtesting",
         },
     )
-    xx: None | object = field(
+    xx: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -74,7 +74,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | AttRef = field(
+    elem: AttRef | None = field(
         default=None,
         metadata={
             "type": "Element",

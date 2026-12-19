@@ -9,7 +9,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    b_or_b2: None | Foo.B | Foo.B2 = field(
+    b_or_b2: Foo.B | Foo.B2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -35,7 +35,7 @@ class Foo:
             "process_contents": "skip",
         },
     )
-    c: None | bool = field(
+    c: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -48,7 +48,7 @@ class Foo:
             "namespace": "",
         }
     )
-    d: None | object = field(
+    d: object | None = field(
         default=None,
         metadata={
             "type": "Element",

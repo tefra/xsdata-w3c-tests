@@ -11,168 +11,168 @@ class Root:
         name = "root"
         namespace = "AttrDecl/name"
 
-    value_00: None | int = field(
+    value_00: int | None = field(
         default=None,
         metadata={
             "name": "Ὓ00",
             "type": "Attribute",
         },
     )
-    value_10: None | int = field(
+    value_10: int | None = field(
         default=None,
         metadata={
             "name": "Ὕ10",
             "type": "Attribute",
         },
     )
-    value_20: None | int = field(
+    value_20: int | None = field(
         default=None,
         metadata={
             "name": "Ὗ20",
             "type": "Attribute",
         },
     )
-    value_21: None | int = field(
+    value_21: int | None = field(
         default=None,
         metadata={
             "name": "Ὦ21",
             "type": "Attribute",
         },
     )
-    value_22: None | int = field(
+    value_22: int | None = field(
         default=None,
         metadata={
             "name": "ώ22",
             "type": "Attribute",
         },
     )
-    value_30: None | int = field(
+    value_30: int | None = field(
         default=None,
         metadata={
             "name": "ᾰ30",
             "type": "Attribute",
         },
     )
-    value_31: None | int = field(
+    value_31: int | None = field(
         default=None,
         metadata={
             "name": "ᾰ31",
             "type": "Attribute",
         },
     )
-    value_32: None | int = field(
+    value_32: int | None = field(
         default=None,
         metadata={
             "name": "ᾱ32",
             "type": "Attribute",
         },
     )
-    value_40: None | int = field(
+    value_40: int | None = field(
         default=None,
         metadata={
             "name": "Ᾰ40",
             "type": "Attribute",
         },
     )
-    value_41: None | int = field(
+    value_41: int | None = field(
         default=None,
         metadata={
             "name": "Ᾱ41",
             "type": "Attribute",
         },
     )
-    value_42: None | int = field(
+    value_42: int | None = field(
         default=None,
         metadata={
             "name": "Ά42",
             "type": "Attribute",
         },
     )
-    value_50: None | int = field(
+    value_50: int | None = field(
         default=None,
         metadata={
             "name": "Ὲ50",
             "type": "Attribute",
         },
     )
-    value_51: None | int = field(
+    value_51: int | None = field(
         default=None,
         metadata={
             "name": "Έ51",
             "type": "Attribute",
         },
     )
-    value_52: None | int = field(
+    value_52: int | None = field(
         default=None,
         metadata={
             "name": "Ή52",
             "type": "Attribute",
         },
     )
-    value_60: None | int = field(
+    value_60: int | None = field(
         default=None,
         metadata={
             "name": "ῐ60",
             "type": "Attribute",
         },
     )
-    value_61: None | int = field(
+    value_61: int | None = field(
         default=None,
         metadata={
             "name": "ῐ61",
             "type": "Attribute",
         },
     )
-    value_62: None | int = field(
+    value_62: int | None = field(
         default=None,
         metadata={
             "name": "ῑ62",
             "type": "Attribute",
         },
     )
-    value_70: None | int = field(
+    value_70: int | None = field(
         default=None,
         metadata={
             "name": "Ῐ70",
             "type": "Attribute",
         },
     )
-    value_71: None | int = field(
+    value_71: int | None = field(
         default=None,
         metadata={
             "name": "Ῑ71",
             "type": "Attribute",
         },
     )
-    value_72: None | int = field(
+    value_72: int | None = field(
         default=None,
         metadata={
             "name": "Ί72",
             "type": "Attribute",
         },
     )
-    value_80: None | int = field(
+    value_80: int | None = field(
         default=None,
         metadata={
             "name": "ῠ80",
             "type": "Attribute",
         },
     )
-    value_81: None | int = field(
+    value_81: int | None = field(
         default=None,
         metadata={
             "name": "ῠ81",
             "type": "Attribute",
         },
     )
-    value_82: None | int = field(
+    value_82: int | None = field(
         default=None,
         metadata={
             "name": "ῡ82",
             "type": "Attribute",
         },
     )
-    value_90: None | int = field(
+    value_90: int | None = field(
         default=None,
         metadata={
             "name": "ῥ90",

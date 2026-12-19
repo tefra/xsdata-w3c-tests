@@ -7,9 +7,9 @@ from output.models.sun_data.elem_decl.disallowed_subst.disallowed_subst00502m.di
 )
 
 __all__ = [
+    "DerivedFromType",
     "Head",
     "Member1",
-    "Type",
-    "DerivedFromType",
     "Root",
+    "Type",
 ]

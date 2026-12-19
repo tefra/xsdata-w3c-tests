@@ -10,7 +10,7 @@ class BCt:
     class Meta:
         name = "b-ct"
 
-    att1: None | object = field(
+    att1: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

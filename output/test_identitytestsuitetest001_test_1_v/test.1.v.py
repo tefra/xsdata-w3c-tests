@@ -5,7 +5,7 @@ from output.models.sun_data.combined.identity.identity_test_suite.pkg_001.test_x
 obj = Root(
     key_or_ref=[
         Root.Key(
-            value=Decimal('5')
+            value=Decimal(5)
         ),
         Root.Ref(
             value=Decimal('5.0')

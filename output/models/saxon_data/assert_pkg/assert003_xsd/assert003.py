@@ -18,7 +18,7 @@ class Temp:
             "type": "Attribute",
         }
     )
-    y: None | object = field(
+    y: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -27,7 +27,7 @@ class Temp:
 
     @dataclass(kw_only=True)
     class A:
-        b: None | object = field(
+        b: object | None = field(
             default=None,
             metadata={
                 "type": "Element",

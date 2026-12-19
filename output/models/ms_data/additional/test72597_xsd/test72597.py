@@ -19,13 +19,13 @@ class A:
     @dataclass(kw_only=True)
     class Part:
         value: str = field()
-        number: None | int = field(
+        number: int | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
             },
         )
-        number2: None | int = field(
+        number2: int | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

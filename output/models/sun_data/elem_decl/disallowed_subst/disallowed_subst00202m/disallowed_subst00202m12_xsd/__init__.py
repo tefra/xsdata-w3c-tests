@@ -18,7 +18,6 @@ from output.models.sun_data.elem_decl.disallowed_subst.disallowed_subst00202m.di
 __all__ = [
     "Element0",
     "Element1",
-    "Element10",
     "Element2",
     "Element3",
     "Element4",
@@ -27,6 +26,7 @@ __all__ = [
     "Element7",
     "Element8",
     "Element9",
+    "Element10",
     "Head",
     "HeadType",
     "Root",

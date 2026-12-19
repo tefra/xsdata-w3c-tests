@@ -8,7 +8,7 @@ class B:
     class Meta:
         namespace = ""
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -31,21 +31,21 @@ class ExtRefType:
         name = "extRefType"
         namespace = ""
 
-    imp_e1: None | object = field(
+    imp_e1: object | None = field(
         default=None,
         metadata={
             "name": "impE1",
             "type": "Element",
         },
     )
-    imp_e2: None | object = field(
+    imp_e2: object | None = field(
         default=None,
         metadata={
             "name": "impE2",
             "type": "Element",
         },
     )
-    imp_a1: None | object = field(
+    imp_a1: object | None = field(
         default=None,
         metadata={
             "name": "impA1",
@@ -60,7 +60,7 @@ class ImpElem1:
         name = "impElem1"
         namespace = ""
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

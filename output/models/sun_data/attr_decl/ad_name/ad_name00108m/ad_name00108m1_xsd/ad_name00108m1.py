@@ -11,208 +11,208 @@ class Root:
         name = "root"
         namespace = "AttrDecl/name"
 
-    str00_aa: None | str = field(
+    str00_aa: str | None = field(
         default=None,
         metadata={
             "name": "str00AA",
             "type": "Attribute",
         },
     )
-    str10_m: None | str = field(
+    str10_m: str | None = field(
         default=None,
         metadata={
             "name": "str10-M",
             "type": "Attribute",
         },
     )
-    str20_z: None | str = field(
+    str20_z: str | None = field(
         default=None,
         metadata={
             "name": "str20Z",
             "type": "Attribute",
         },
     )
-    str01_aa: None | str = field(
+    str01_aa: str | None = field(
         default=None,
         metadata={
             "name": "str01Aa",
             "type": "Attribute",
         },
     )
-    str11_d: None | str = field(
+    str11_d: str | None = field(
         default=None,
         metadata={
             "name": "str11-d",
             "type": "Attribute",
         },
     )
-    str21h: None | str = field(
+    str21h: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    str02_aj: None | str = field(
+    str02_aj: str | None = field(
         default=None,
         metadata={
             "name": "str02Aj",
             "type": "Attribute",
         },
     )
-    str12_r: None | str = field(
+    str12_r: str | None = field(
         default=None,
         metadata={
             "name": "str12-r",
             "type": "Attribute",
         },
     )
-    str22z: None | str = field(
+    str22z: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    str03_a: None | str = field(
+    str03_a: str | None = field(
         default=None,
         metadata={
             "name": "str03AÀ",
             "type": "Attribute",
         },
     )
-    str13: None | str = field(
+    str13: str | None = field(
         default=None,
         metadata={
             "name": "str13-Ë",
             "type": "Attribute",
         },
     )
-    str23: None | str = field(
+    str23: str | None = field(
         default=None,
         metadata={
             "name": "str23Ö",
             "type": "Attribute",
         },
     )
-    str04_a: None | str = field(
+    str04_a: str | None = field(
         default=None,
         metadata={
             "name": "str04AØ",
             "type": "Attribute",
         },
     )
-    str14: None | str = field(
+    str14: str | None = field(
         default=None,
         metadata={
             "name": "str14-Û",
             "type": "Attribute",
         },
     )
-    str24: None | str = field(
+    str24: str | None = field(
         default=None,
         metadata={
             "name": "str24Þ",
             "type": "Attribute",
         },
     )
-    str05_a: None | str = field(
+    str05_a: str | None = field(
         default=None,
         metadata={
             "name": "str05Aà",
             "type": "Attribute",
         },
     )
-    str15: None | str = field(
+    str15: str | None = field(
         default=None,
         metadata={
             "name": "str15-ë",
             "type": "Attribute",
         },
     )
-    str25: None | str = field(
+    str25: str | None = field(
         default=None,
         metadata={
             "name": "str25ö",
             "type": "Attribute",
         },
     )
-    str06_a: None | str = field(
+    str06_a: str | None = field(
         default=None,
         metadata={
             "name": "str06Aø",
             "type": "Attribute",
         },
     )
-    str16: None | str = field(
+    str16: str | None = field(
         default=None,
         metadata={
             "name": "str16-û",
             "type": "Attribute",
         },
     )
-    str26: None | str = field(
+    str26: str | None = field(
         default=None,
         metadata={
             "name": "str26ÿ",
             "type": "Attribute",
         },
     )
-    str07_a: None | str = field(
+    str07_a: str | None = field(
         default=None,
         metadata={
             "name": "str07AĀ",
             "type": "Attribute",
         },
     )
-    str17: None | str = field(
+    str17: str | None = field(
         default=None,
         metadata={
             "name": "str17-Ę",
             "type": "Attribute",
         },
     )
-    str27: None | str = field(
+    str27: str | None = field(
         default=None,
         metadata={
             "name": "str27ı",
             "type": "Attribute",
         },
     )
-    str08_a: None | str = field(
+    str08_a: str | None = field(
         default=None,
         metadata={
             "name": "str08AĴ",
             "type": "Attribute",
         },
     )
-    str18: None | str = field(
+    str18: str | None = field(
         default=None,
         metadata={
             "name": "str18-Ĺ",
             "type": "Attribute",
         },
     )
-    str28: None | str = field(
+    str28: str | None = field(
         default=None,
         metadata={
             "name": "str28ľ",
             "type": "Attribute",
         },
     )
-    str09_a: None | str = field(
+    str09_a: str | None = field(
         default=None,
         metadata={
             "name": "str09AŁ",
             "type": "Attribute",
         },
     )
-    str19: None | str = field(
+    str19: str | None = field(
         default=None,
         metadata={
             "name": "str19-ń",
             "type": "Attribute",
         },
     )
-    str29: None | str = field(
+    str29: str | None = field(
         default=None,
         metadata={
             "name": "str29ň",

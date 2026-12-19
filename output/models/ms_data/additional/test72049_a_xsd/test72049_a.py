@@ -11,7 +11,7 @@ class Root:
         name = "root"
         namespace = "foo"
 
-    a: None | object = field(
+    a: object | None = field(
         default=None,
         metadata={
             "type": "Element",

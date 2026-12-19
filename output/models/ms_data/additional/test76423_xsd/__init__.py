@@ -12,8 +12,8 @@ __all__ = [
     "ClassType",
     "EventType",
     "EventsType",
+    "Jsml",
     "JsmlDocumentType",
     "PropertyType",
     "ScopeType",
-    "Jsml",
 ]

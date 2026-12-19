@@ -91,13 +91,13 @@ class Items:
                 "namespace": "",
             }
         )
-        comment: None | Comment = field(
+        comment: Comment | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        ship_date: None | XmlDate = field(
+        ship_date: XmlDate | None = field(
             default=None,
             metadata={
                 "name": "shipDate",
@@ -130,7 +130,7 @@ class PurchaseOrderType:
             "namespace": "",
         }
     )
-    comment: None | Comment = field(
+    comment: Comment | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -142,7 +142,7 @@ class PurchaseOrderType:
             "namespace": "",
         }
     )
-    order_date: None | XmlDate = field(
+    order_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "orderDate",

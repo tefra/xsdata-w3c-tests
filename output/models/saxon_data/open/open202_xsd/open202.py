@@ -17,14 +17,14 @@ class Doc:
     class Meta:
         name = "doc"
 
-    extra_number: None | Decimal = field(
+    extra_number: Decimal | None = field(
         default=None,
         metadata={
             "name": "extra-number",
             "type": "Attribute",
         },
     )
-    extra_date: None | XmlDate = field(
+    extra_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "extra-date",
@@ -37,14 +37,14 @@ class Doc:
             "namespace": "",
         }
     )
-    b: None | object = field(
+    b: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    c: None | object = field(
+    c: object | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -8,7 +8,7 @@ class Ctype:
     class Meta:
         name = "ctype"
 
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -29,7 +29,7 @@ class Ctype2(Ctype):
     class Meta:
         name = "ctype2"
 
-    val2: None | str = field(
+    val2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

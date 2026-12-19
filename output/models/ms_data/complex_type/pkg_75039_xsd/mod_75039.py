@@ -8,7 +8,7 @@ class Complex11:
     class Meta:
         name = "COMPLEX1"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -32,7 +32,7 @@ class SubstHead:
     class Meta:
         name = "substHead"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

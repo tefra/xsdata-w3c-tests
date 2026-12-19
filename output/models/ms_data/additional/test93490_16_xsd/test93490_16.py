@@ -35,7 +35,7 @@ class SchemaType:
             "namespace": "http://schemas.microsoft.com/office/excel/2003/xml",
         }
     )
-    schema_ref: None | str = field(
+    schema_ref: str | None = field(
         default=None,
         metadata={
             "name": "SchemaRef",
@@ -69,7 +69,7 @@ class MapInfoType:
             "namespace": "http://schemas.microsoft.com/office/excel/2003/xml",
         },
     )
-    selection_namespaces: None | str = field(
+    selection_namespaces: str | None = field(
         default=None,
         metadata={
             "name": "SelectionNamespaces",

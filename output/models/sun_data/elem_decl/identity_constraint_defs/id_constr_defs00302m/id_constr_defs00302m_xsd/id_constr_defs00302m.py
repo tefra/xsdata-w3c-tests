@@ -22,14 +22,14 @@ class Root:
 
     @dataclass(kw_only=True)
     class Element:
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "name": "ID",
                 "type": "Attribute",
             },
         )
-        idref: None | str = field(
+        idref: str | None = field(
             default=None,
             metadata={
                 "name": "IDREF",

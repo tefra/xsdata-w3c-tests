@@ -23,7 +23,7 @@ class Mixed:
 
 @dataclass(kw_only=True)
 class B:
-    c1_or_c2: None | Mixed | object = field(
+    c1_or_c2: Mixed | object | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -41,7 +41,7 @@ class B:
             ),
         },
     )
-    d1_or_d2: None | B.D1 | B.D2 = field(
+    d1_or_d2: B.D1 | B.D2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -62,7 +62,7 @@ class B:
 
     @dataclass(kw_only=True)
     class D1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -72,7 +72,7 @@ class B:
 
     @dataclass(kw_only=True)
     class D2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -93,7 +93,7 @@ class NotMixed(Mixed):
             "type": "Ignore",
         },
     )
-    foo: None | object = field(
+    foo: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -124,7 +124,7 @@ class R(B):
             "namespace": "",
         }
     )
-    d1: None | object = field(
+    d1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -139,7 +139,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | R = field(
+    elem: R | None = field(
         default=None,
         metadata={
             "type": "Element",

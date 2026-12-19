@@ -8,12001 +8,12001 @@ class AttgRef:
     class Meta:
         name = "attgRef"
 
-    att1: None | int = field(
+    att1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | int = field(
+    att2: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att3: None | int = field(
+    att3: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att4: None | int = field(
+    att4: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att5: None | int = field(
+    att5: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att6: None | int = field(
+    att6: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att7: None | int = field(
+    att7: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att8: None | int = field(
+    att8: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att9: None | int = field(
+    att9: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att10: None | int = field(
+    att10: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att11: None | int = field(
+    att11: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att12: None | int = field(
+    att12: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att13: None | int = field(
+    att13: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att14: None | int = field(
+    att14: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att15: None | int = field(
+    att15: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att16: None | int = field(
+    att16: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att17: None | int = field(
+    att17: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att18: None | int = field(
+    att18: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att19: None | int = field(
+    att19: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att20: None | int = field(
+    att20: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att21: None | int = field(
+    att21: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att22: None | int = field(
+    att22: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att23: None | int = field(
+    att23: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att24: None | int = field(
+    att24: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att25: None | int = field(
+    att25: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att26: None | int = field(
+    att26: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att27: None | int = field(
+    att27: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att28: None | int = field(
+    att28: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att29: None | int = field(
+    att29: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att30: None | int = field(
+    att30: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att31: None | int = field(
+    att31: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att32: None | int = field(
+    att32: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att33: None | int = field(
+    att33: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att34: None | int = field(
+    att34: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att35: None | int = field(
+    att35: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att36: None | int = field(
+    att36: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att37: None | int = field(
+    att37: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att38: None | int = field(
+    att38: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att39: None | int = field(
+    att39: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att40: None | int = field(
+    att40: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att41: None | int = field(
+    att41: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att42: None | int = field(
+    att42: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att43: None | int = field(
+    att43: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att44: None | int = field(
+    att44: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att45: None | int = field(
+    att45: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att46: None | int = field(
+    att46: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att47: None | int = field(
+    att47: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att48: None | int = field(
+    att48: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att49: None | int = field(
+    att49: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att50: None | int = field(
+    att50: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att51: None | int = field(
+    att51: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att52: None | int = field(
+    att52: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att53: None | int = field(
+    att53: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att54: None | int = field(
+    att54: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att55: None | int = field(
+    att55: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att56: None | int = field(
+    att56: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att57: None | int = field(
+    att57: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att58: None | int = field(
+    att58: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att59: None | int = field(
+    att59: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att60: None | int = field(
+    att60: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att61: None | int = field(
+    att61: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att62: None | int = field(
+    att62: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att63: None | int = field(
+    att63: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att64: None | int = field(
+    att64: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att65: None | int = field(
+    att65: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att66: None | int = field(
+    att66: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att67: None | int = field(
+    att67: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att68: None | int = field(
+    att68: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att69: None | int = field(
+    att69: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att70: None | int = field(
+    att70: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att71: None | int = field(
+    att71: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att72: None | int = field(
+    att72: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att73: None | int = field(
+    att73: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att74: None | int = field(
+    att74: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att75: None | int = field(
+    att75: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att76: None | int = field(
+    att76: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att77: None | int = field(
+    att77: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att78: None | int = field(
+    att78: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att79: None | int = field(
+    att79: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att80: None | int = field(
+    att80: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att81: None | int = field(
+    att81: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att82: None | int = field(
+    att82: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att83: None | int = field(
+    att83: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att84: None | int = field(
+    att84: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att85: None | int = field(
+    att85: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att86: None | int = field(
+    att86: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att87: None | int = field(
+    att87: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att88: None | int = field(
+    att88: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att89: None | int = field(
+    att89: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att90: None | int = field(
+    att90: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att91: None | int = field(
+    att91: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att92: None | int = field(
+    att92: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att93: None | int = field(
+    att93: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att94: None | int = field(
+    att94: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att95: None | int = field(
+    att95: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att96: None | int = field(
+    att96: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att97: None | int = field(
+    att97: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att98: None | int = field(
+    att98: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att99: None | int = field(
+    att99: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att100: None | int = field(
+    att100: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att101: None | int = field(
+    att101: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att102: None | int = field(
+    att102: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att103: None | int = field(
+    att103: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att104: None | int = field(
+    att104: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att105: None | int = field(
+    att105: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att106: None | int = field(
+    att106: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att107: None | int = field(
+    att107: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att108: None | int = field(
+    att108: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att109: None | int = field(
+    att109: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att110: None | int = field(
+    att110: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att111: None | int = field(
+    att111: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att112: None | int = field(
+    att112: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att113: None | int = field(
+    att113: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att114: None | int = field(
+    att114: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att115: None | int = field(
+    att115: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att116: None | int = field(
+    att116: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att117: None | int = field(
+    att117: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att118: None | int = field(
+    att118: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att119: None | int = field(
+    att119: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att120: None | int = field(
+    att120: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att121: None | int = field(
+    att121: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att122: None | int = field(
+    att122: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att123: None | int = field(
+    att123: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att124: None | int = field(
+    att124: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att125: None | int = field(
+    att125: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att126: None | int = field(
+    att126: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att127: None | int = field(
+    att127: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att128: None | int = field(
+    att128: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att129: None | int = field(
+    att129: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att130: None | int = field(
+    att130: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att131: None | int = field(
+    att131: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att132: None | int = field(
+    att132: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att133: None | int = field(
+    att133: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att134: None | int = field(
+    att134: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att135: None | int = field(
+    att135: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att136: None | int = field(
+    att136: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att137: None | int = field(
+    att137: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att138: None | int = field(
+    att138: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att139: None | int = field(
+    att139: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att140: None | int = field(
+    att140: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att141: None | int = field(
+    att141: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att142: None | int = field(
+    att142: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att143: None | int = field(
+    att143: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att144: None | int = field(
+    att144: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att145: None | int = field(
+    att145: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att146: None | int = field(
+    att146: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att147: None | int = field(
+    att147: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att148: None | int = field(
+    att148: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att149: None | int = field(
+    att149: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att150: None | int = field(
+    att150: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att151: None | int = field(
+    att151: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att152: None | int = field(
+    att152: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att153: None | int = field(
+    att153: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att154: None | int = field(
+    att154: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att155: None | int = field(
+    att155: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att156: None | int = field(
+    att156: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att157: None | int = field(
+    att157: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att158: None | int = field(
+    att158: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att159: None | int = field(
+    att159: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att160: None | int = field(
+    att160: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att161: None | int = field(
+    att161: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att162: None | int = field(
+    att162: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att163: None | int = field(
+    att163: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att164: None | int = field(
+    att164: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att165: None | int = field(
+    att165: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att166: None | int = field(
+    att166: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att167: None | int = field(
+    att167: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att168: None | int = field(
+    att168: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att169: None | int = field(
+    att169: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att170: None | int = field(
+    att170: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att171: None | int = field(
+    att171: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att172: None | int = field(
+    att172: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att173: None | int = field(
+    att173: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att174: None | int = field(
+    att174: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att175: None | int = field(
+    att175: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att176: None | int = field(
+    att176: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att177: None | int = field(
+    att177: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att178: None | int = field(
+    att178: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att179: None | int = field(
+    att179: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att180: None | int = field(
+    att180: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att181: None | int = field(
+    att181: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att182: None | int = field(
+    att182: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att183: None | int = field(
+    att183: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att184: None | int = field(
+    att184: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att185: None | int = field(
+    att185: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att186: None | int = field(
+    att186: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att187: None | int = field(
+    att187: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att188: None | int = field(
+    att188: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att189: None | int = field(
+    att189: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att190: None | int = field(
+    att190: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att191: None | int = field(
+    att191: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att192: None | int = field(
+    att192: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att193: None | int = field(
+    att193: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att194: None | int = field(
+    att194: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att195: None | int = field(
+    att195: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att196: None | int = field(
+    att196: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att197: None | int = field(
+    att197: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att198: None | int = field(
+    att198: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att199: None | int = field(
+    att199: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att200: None | int = field(
+    att200: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att201: None | int = field(
+    att201: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att202: None | int = field(
+    att202: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att203: None | int = field(
+    att203: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att204: None | int = field(
+    att204: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att205: None | int = field(
+    att205: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att206: None | int = field(
+    att206: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att207: None | int = field(
+    att207: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att208: None | int = field(
+    att208: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att209: None | int = field(
+    att209: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att210: None | int = field(
+    att210: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att211: None | int = field(
+    att211: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att212: None | int = field(
+    att212: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att213: None | int = field(
+    att213: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att214: None | int = field(
+    att214: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att215: None | int = field(
+    att215: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att216: None | int = field(
+    att216: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att217: None | int = field(
+    att217: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att218: None | int = field(
+    att218: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att219: None | int = field(
+    att219: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att220: None | int = field(
+    att220: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att221: None | int = field(
+    att221: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att222: None | int = field(
+    att222: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att223: None | int = field(
+    att223: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att224: None | int = field(
+    att224: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att225: None | int = field(
+    att225: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att226: None | int = field(
+    att226: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att227: None | int = field(
+    att227: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att228: None | int = field(
+    att228: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att229: None | int = field(
+    att229: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att230: None | int = field(
+    att230: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att231: None | int = field(
+    att231: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att232: None | int = field(
+    att232: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att233: None | int = field(
+    att233: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att234: None | int = field(
+    att234: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att235: None | int = field(
+    att235: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att236: None | int = field(
+    att236: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att237: None | int = field(
+    att237: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att238: None | int = field(
+    att238: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att239: None | int = field(
+    att239: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att240: None | int = field(
+    att240: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att241: None | int = field(
+    att241: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att242: None | int = field(
+    att242: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att243: None | int = field(
+    att243: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att244: None | int = field(
+    att244: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att245: None | int = field(
+    att245: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att246: None | int = field(
+    att246: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att247: None | int = field(
+    att247: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att248: None | int = field(
+    att248: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att249: None | int = field(
+    att249: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att250: None | int = field(
+    att250: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att251: None | int = field(
+    att251: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att252: None | int = field(
+    att252: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att253: None | int = field(
+    att253: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att254: None | int = field(
+    att254: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att255: None | int = field(
+    att255: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att256: None | int = field(
+    att256: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att257: None | int = field(
+    att257: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att258: None | int = field(
+    att258: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att259: None | int = field(
+    att259: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att260: None | int = field(
+    att260: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att261: None | int = field(
+    att261: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att262: None | int = field(
+    att262: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att263: None | int = field(
+    att263: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att264: None | int = field(
+    att264: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att265: None | int = field(
+    att265: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att266: None | int = field(
+    att266: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att267: None | int = field(
+    att267: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att268: None | int = field(
+    att268: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att269: None | int = field(
+    att269: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att270: None | int = field(
+    att270: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att271: None | int = field(
+    att271: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att272: None | int = field(
+    att272: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att273: None | int = field(
+    att273: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att274: None | int = field(
+    att274: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att275: None | int = field(
+    att275: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att276: None | int = field(
+    att276: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att277: None | int = field(
+    att277: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att278: None | int = field(
+    att278: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att279: None | int = field(
+    att279: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att280: None | int = field(
+    att280: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att281: None | int = field(
+    att281: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att282: None | int = field(
+    att282: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att283: None | int = field(
+    att283: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att284: None | int = field(
+    att284: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att285: None | int = field(
+    att285: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att286: None | int = field(
+    att286: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att287: None | int = field(
+    att287: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att288: None | int = field(
+    att288: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att289: None | int = field(
+    att289: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att290: None | int = field(
+    att290: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att291: None | int = field(
+    att291: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att292: None | int = field(
+    att292: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att293: None | int = field(
+    att293: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att294: None | int = field(
+    att294: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att295: None | int = field(
+    att295: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att296: None | int = field(
+    att296: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att297: None | int = field(
+    att297: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att298: None | int = field(
+    att298: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att299: None | int = field(
+    att299: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att300: None | int = field(
+    att300: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att301: None | int = field(
+    att301: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att302: None | int = field(
+    att302: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att303: None | int = field(
+    att303: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att304: None | int = field(
+    att304: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att305: None | int = field(
+    att305: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att306: None | int = field(
+    att306: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att307: None | int = field(
+    att307: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att308: None | int = field(
+    att308: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att309: None | int = field(
+    att309: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att310: None | int = field(
+    att310: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att311: None | int = field(
+    att311: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att312: None | int = field(
+    att312: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att313: None | int = field(
+    att313: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att314: None | int = field(
+    att314: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att315: None | int = field(
+    att315: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att316: None | int = field(
+    att316: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att317: None | int = field(
+    att317: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att318: None | int = field(
+    att318: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att319: None | int = field(
+    att319: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att320: None | int = field(
+    att320: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att321: None | int = field(
+    att321: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att322: None | int = field(
+    att322: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att323: None | int = field(
+    att323: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att324: None | int = field(
+    att324: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att325: None | int = field(
+    att325: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att326: None | int = field(
+    att326: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att327: None | int = field(
+    att327: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att328: None | int = field(
+    att328: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att329: None | int = field(
+    att329: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att330: None | int = field(
+    att330: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att331: None | int = field(
+    att331: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att332: None | int = field(
+    att332: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att333: None | int = field(
+    att333: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att334: None | int = field(
+    att334: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att335: None | int = field(
+    att335: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att336: None | int = field(
+    att336: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att337: None | int = field(
+    att337: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att338: None | int = field(
+    att338: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att339: None | int = field(
+    att339: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att340: None | int = field(
+    att340: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att341: None | int = field(
+    att341: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att342: None | int = field(
+    att342: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att343: None | int = field(
+    att343: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att344: None | int = field(
+    att344: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att345: None | int = field(
+    att345: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att346: None | int = field(
+    att346: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att347: None | int = field(
+    att347: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att348: None | int = field(
+    att348: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att349: None | int = field(
+    att349: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att350: None | int = field(
+    att350: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att351: None | int = field(
+    att351: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att352: None | int = field(
+    att352: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att353: None | int = field(
+    att353: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att354: None | int = field(
+    att354: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att355: None | int = field(
+    att355: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att356: None | int = field(
+    att356: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att357: None | int = field(
+    att357: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att358: None | int = field(
+    att358: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att359: None | int = field(
+    att359: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att360: None | int = field(
+    att360: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att361: None | int = field(
+    att361: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att362: None | int = field(
+    att362: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att363: None | int = field(
+    att363: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att364: None | int = field(
+    att364: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att365: None | int = field(
+    att365: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att366: None | int = field(
+    att366: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att367: None | int = field(
+    att367: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att368: None | int = field(
+    att368: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att369: None | int = field(
+    att369: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att370: None | int = field(
+    att370: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att371: None | int = field(
+    att371: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att372: None | int = field(
+    att372: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att373: None | int = field(
+    att373: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att374: None | int = field(
+    att374: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att375: None | int = field(
+    att375: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att376: None | int = field(
+    att376: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att377: None | int = field(
+    att377: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att378: None | int = field(
+    att378: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att379: None | int = field(
+    att379: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att380: None | int = field(
+    att380: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att381: None | int = field(
+    att381: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att382: None | int = field(
+    att382: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att383: None | int = field(
+    att383: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att384: None | int = field(
+    att384: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att385: None | int = field(
+    att385: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att386: None | int = field(
+    att386: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att387: None | int = field(
+    att387: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att388: None | int = field(
+    att388: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att389: None | int = field(
+    att389: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att390: None | int = field(
+    att390: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att391: None | int = field(
+    att391: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att392: None | int = field(
+    att392: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att393: None | int = field(
+    att393: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att394: None | int = field(
+    att394: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att395: None | int = field(
+    att395: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att396: None | int = field(
+    att396: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att397: None | int = field(
+    att397: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att398: None | int = field(
+    att398: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att399: None | int = field(
+    att399: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att400: None | int = field(
+    att400: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att401: None | int = field(
+    att401: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att402: None | int = field(
+    att402: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att403: None | int = field(
+    att403: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att404: None | int = field(
+    att404: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att405: None | int = field(
+    att405: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att406: None | int = field(
+    att406: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att407: None | int = field(
+    att407: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att408: None | int = field(
+    att408: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att409: None | int = field(
+    att409: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att410: None | int = field(
+    att410: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att411: None | int = field(
+    att411: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att412: None | int = field(
+    att412: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att413: None | int = field(
+    att413: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att414: None | int = field(
+    att414: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att415: None | int = field(
+    att415: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att416: None | int = field(
+    att416: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att417: None | int = field(
+    att417: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att418: None | int = field(
+    att418: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att419: None | int = field(
+    att419: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att420: None | int = field(
+    att420: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att421: None | int = field(
+    att421: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att422: None | int = field(
+    att422: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att423: None | int = field(
+    att423: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att424: None | int = field(
+    att424: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att425: None | int = field(
+    att425: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att426: None | int = field(
+    att426: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att427: None | int = field(
+    att427: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att428: None | int = field(
+    att428: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att429: None | int = field(
+    att429: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att430: None | int = field(
+    att430: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att431: None | int = field(
+    att431: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att432: None | int = field(
+    att432: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att433: None | int = field(
+    att433: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att434: None | int = field(
+    att434: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att435: None | int = field(
+    att435: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att436: None | int = field(
+    att436: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att437: None | int = field(
+    att437: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att438: None | int = field(
+    att438: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att439: None | int = field(
+    att439: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att440: None | int = field(
+    att440: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att441: None | int = field(
+    att441: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att442: None | int = field(
+    att442: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att443: None | int = field(
+    att443: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att444: None | int = field(
+    att444: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att445: None | int = field(
+    att445: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att446: None | int = field(
+    att446: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att447: None | int = field(
+    att447: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att448: None | int = field(
+    att448: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att449: None | int = field(
+    att449: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att450: None | int = field(
+    att450: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att451: None | int = field(
+    att451: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att452: None | int = field(
+    att452: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att453: None | int = field(
+    att453: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att454: None | int = field(
+    att454: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att455: None | int = field(
+    att455: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att456: None | int = field(
+    att456: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att457: None | int = field(
+    att457: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att458: None | int = field(
+    att458: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att459: None | int = field(
+    att459: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att460: None | int = field(
+    att460: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att461: None | int = field(
+    att461: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att462: None | int = field(
+    att462: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att463: None | int = field(
+    att463: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att464: None | int = field(
+    att464: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att465: None | int = field(
+    att465: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att466: None | int = field(
+    att466: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att467: None | int = field(
+    att467: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att468: None | int = field(
+    att468: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att469: None | int = field(
+    att469: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att470: None | int = field(
+    att470: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att471: None | int = field(
+    att471: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att472: None | int = field(
+    att472: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att473: None | int = field(
+    att473: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att474: None | int = field(
+    att474: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att475: None | int = field(
+    att475: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att476: None | int = field(
+    att476: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att477: None | int = field(
+    att477: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att478: None | int = field(
+    att478: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att479: None | int = field(
+    att479: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att480: None | int = field(
+    att480: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att481: None | int = field(
+    att481: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att482: None | int = field(
+    att482: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att483: None | int = field(
+    att483: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att484: None | int = field(
+    att484: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att485: None | int = field(
+    att485: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att486: None | int = field(
+    att486: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att487: None | int = field(
+    att487: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att488: None | int = field(
+    att488: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att489: None | int = field(
+    att489: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att490: None | int = field(
+    att490: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att491: None | int = field(
+    att491: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att492: None | int = field(
+    att492: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att493: None | int = field(
+    att493: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att494: None | int = field(
+    att494: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att495: None | int = field(
+    att495: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att496: None | int = field(
+    att496: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att497: None | int = field(
+    att497: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att498: None | int = field(
+    att498: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att499: None | int = field(
+    att499: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att500: None | int = field(
+    att500: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att501: None | int = field(
+    att501: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att502: None | int = field(
+    att502: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att503: None | int = field(
+    att503: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att504: None | int = field(
+    att504: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att505: None | int = field(
+    att505: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att506: None | int = field(
+    att506: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att507: None | int = field(
+    att507: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att508: None | int = field(
+    att508: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att509: None | int = field(
+    att509: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att510: None | int = field(
+    att510: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att511: None | int = field(
+    att511: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att512: None | int = field(
+    att512: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att513: None | int = field(
+    att513: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att514: None | int = field(
+    att514: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att515: None | int = field(
+    att515: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att516: None | int = field(
+    att516: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att517: None | int = field(
+    att517: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att518: None | int = field(
+    att518: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att519: None | int = field(
+    att519: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att520: None | int = field(
+    att520: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att521: None | int = field(
+    att521: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att522: None | int = field(
+    att522: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att523: None | int = field(
+    att523: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att524: None | int = field(
+    att524: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att525: None | int = field(
+    att525: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att526: None | int = field(
+    att526: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att527: None | int = field(
+    att527: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att528: None | int = field(
+    att528: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att529: None | int = field(
+    att529: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att530: None | int = field(
+    att530: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att531: None | int = field(
+    att531: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att532: None | int = field(
+    att532: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att533: None | int = field(
+    att533: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att534: None | int = field(
+    att534: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att535: None | int = field(
+    att535: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att536: None | int = field(
+    att536: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att537: None | int = field(
+    att537: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att538: None | int = field(
+    att538: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att539: None | int = field(
+    att539: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att540: None | int = field(
+    att540: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att541: None | int = field(
+    att541: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att542: None | int = field(
+    att542: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att543: None | int = field(
+    att543: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att544: None | int = field(
+    att544: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att545: None | int = field(
+    att545: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att546: None | int = field(
+    att546: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att547: None | int = field(
+    att547: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att548: None | int = field(
+    att548: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att549: None | int = field(
+    att549: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att550: None | int = field(
+    att550: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att551: None | int = field(
+    att551: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att552: None | int = field(
+    att552: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att553: None | int = field(
+    att553: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att554: None | int = field(
+    att554: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att555: None | int = field(
+    att555: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att556: None | int = field(
+    att556: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att557: None | int = field(
+    att557: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att558: None | int = field(
+    att558: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att559: None | int = field(
+    att559: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att560: None | int = field(
+    att560: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att561: None | int = field(
+    att561: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att562: None | int = field(
+    att562: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att563: None | int = field(
+    att563: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att564: None | int = field(
+    att564: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att565: None | int = field(
+    att565: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att566: None | int = field(
+    att566: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att567: None | int = field(
+    att567: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att568: None | int = field(
+    att568: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att569: None | int = field(
+    att569: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att570: None | int = field(
+    att570: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att571: None | int = field(
+    att571: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att572: None | int = field(
+    att572: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att573: None | int = field(
+    att573: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att574: None | int = field(
+    att574: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att575: None | int = field(
+    att575: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att576: None | int = field(
+    att576: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att577: None | int = field(
+    att577: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att578: None | int = field(
+    att578: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att579: None | int = field(
+    att579: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att580: None | int = field(
+    att580: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att581: None | int = field(
+    att581: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att582: None | int = field(
+    att582: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att583: None | int = field(
+    att583: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att584: None | int = field(
+    att584: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att585: None | int = field(
+    att585: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att586: None | int = field(
+    att586: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att587: None | int = field(
+    att587: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att588: None | int = field(
+    att588: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att589: None | int = field(
+    att589: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att590: None | int = field(
+    att590: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att591: None | int = field(
+    att591: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att592: None | int = field(
+    att592: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att593: None | int = field(
+    att593: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att594: None | int = field(
+    att594: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att595: None | int = field(
+    att595: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att596: None | int = field(
+    att596: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att597: None | int = field(
+    att597: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att598: None | int = field(
+    att598: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att599: None | int = field(
+    att599: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att600: None | int = field(
+    att600: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att601: None | int = field(
+    att601: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att602: None | int = field(
+    att602: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att603: None | int = field(
+    att603: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att604: None | int = field(
+    att604: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att605: None | int = field(
+    att605: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att606: None | int = field(
+    att606: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att607: None | int = field(
+    att607: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att608: None | int = field(
+    att608: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att609: None | int = field(
+    att609: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att610: None | int = field(
+    att610: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att611: None | int = field(
+    att611: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att612: None | int = field(
+    att612: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att613: None | int = field(
+    att613: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att614: None | int = field(
+    att614: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att615: None | int = field(
+    att615: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att616: None | int = field(
+    att616: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att617: None | int = field(
+    att617: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att618: None | int = field(
+    att618: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att619: None | int = field(
+    att619: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att620: None | int = field(
+    att620: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att621: None | int = field(
+    att621: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att622: None | int = field(
+    att622: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att623: None | int = field(
+    att623: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att624: None | int = field(
+    att624: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att625: None | int = field(
+    att625: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att626: None | int = field(
+    att626: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att627: None | int = field(
+    att627: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att628: None | int = field(
+    att628: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att629: None | int = field(
+    att629: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att630: None | int = field(
+    att630: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att631: None | int = field(
+    att631: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att632: None | int = field(
+    att632: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att633: None | int = field(
+    att633: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att634: None | int = field(
+    att634: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att635: None | int = field(
+    att635: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att636: None | int = field(
+    att636: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att637: None | int = field(
+    att637: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att638: None | int = field(
+    att638: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att639: None | int = field(
+    att639: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att640: None | int = field(
+    att640: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att641: None | int = field(
+    att641: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att642: None | int = field(
+    att642: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att643: None | int = field(
+    att643: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att644: None | int = field(
+    att644: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att645: None | int = field(
+    att645: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att646: None | int = field(
+    att646: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att647: None | int = field(
+    att647: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att648: None | int = field(
+    att648: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att649: None | int = field(
+    att649: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att650: None | int = field(
+    att650: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att651: None | int = field(
+    att651: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att652: None | int = field(
+    att652: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att653: None | int = field(
+    att653: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att654: None | int = field(
+    att654: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att655: None | int = field(
+    att655: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att656: None | int = field(
+    att656: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att657: None | int = field(
+    att657: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att658: None | int = field(
+    att658: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att659: None | int = field(
+    att659: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att660: None | int = field(
+    att660: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att661: None | int = field(
+    att661: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att662: None | int = field(
+    att662: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att663: None | int = field(
+    att663: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att664: None | int = field(
+    att664: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att665: None | int = field(
+    att665: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att666: None | int = field(
+    att666: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att667: None | int = field(
+    att667: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att668: None | int = field(
+    att668: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att669: None | int = field(
+    att669: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att670: None | int = field(
+    att670: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att671: None | int = field(
+    att671: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att672: None | int = field(
+    att672: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att673: None | int = field(
+    att673: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att674: None | int = field(
+    att674: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att675: None | int = field(
+    att675: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att676: None | int = field(
+    att676: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att677: None | int = field(
+    att677: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att678: None | int = field(
+    att678: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att679: None | int = field(
+    att679: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att680: None | int = field(
+    att680: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att681: None | int = field(
+    att681: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att682: None | int = field(
+    att682: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att683: None | int = field(
+    att683: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att684: None | int = field(
+    att684: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att685: None | int = field(
+    att685: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att686: None | int = field(
+    att686: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att687: None | int = field(
+    att687: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att688: None | int = field(
+    att688: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att689: None | int = field(
+    att689: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att690: None | int = field(
+    att690: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att691: None | int = field(
+    att691: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att692: None | int = field(
+    att692: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att693: None | int = field(
+    att693: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att694: None | int = field(
+    att694: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att695: None | int = field(
+    att695: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att696: None | int = field(
+    att696: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att697: None | int = field(
+    att697: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att698: None | int = field(
+    att698: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att699: None | int = field(
+    att699: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att700: None | int = field(
+    att700: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att701: None | int = field(
+    att701: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att702: None | int = field(
+    att702: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att703: None | int = field(
+    att703: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att704: None | int = field(
+    att704: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att705: None | int = field(
+    att705: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att706: None | int = field(
+    att706: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att707: None | int = field(
+    att707: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att708: None | int = field(
+    att708: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att709: None | int = field(
+    att709: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att710: None | int = field(
+    att710: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att711: None | int = field(
+    att711: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att712: None | int = field(
+    att712: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att713: None | int = field(
+    att713: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att714: None | int = field(
+    att714: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att715: None | int = field(
+    att715: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att716: None | int = field(
+    att716: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att717: None | int = field(
+    att717: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att718: None | int = field(
+    att718: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att719: None | int = field(
+    att719: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att720: None | int = field(
+    att720: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att721: None | int = field(
+    att721: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att722: None | int = field(
+    att722: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att723: None | int = field(
+    att723: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att724: None | int = field(
+    att724: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att725: None | int = field(
+    att725: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att726: None | int = field(
+    att726: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att727: None | int = field(
+    att727: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att728: None | int = field(
+    att728: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att729: None | int = field(
+    att729: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att730: None | int = field(
+    att730: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att731: None | int = field(
+    att731: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att732: None | int = field(
+    att732: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att733: None | int = field(
+    att733: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att734: None | int = field(
+    att734: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att735: None | int = field(
+    att735: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att736: None | int = field(
+    att736: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att737: None | int = field(
+    att737: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att738: None | int = field(
+    att738: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att739: None | int = field(
+    att739: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att740: None | int = field(
+    att740: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att741: None | int = field(
+    att741: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att742: None | int = field(
+    att742: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att743: None | int = field(
+    att743: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att744: None | int = field(
+    att744: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att745: None | int = field(
+    att745: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att746: None | int = field(
+    att746: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att747: None | int = field(
+    att747: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att748: None | int = field(
+    att748: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att749: None | int = field(
+    att749: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att750: None | int = field(
+    att750: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att751: None | int = field(
+    att751: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att752: None | int = field(
+    att752: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att753: None | int = field(
+    att753: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att754: None | int = field(
+    att754: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att755: None | int = field(
+    att755: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att756: None | int = field(
+    att756: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att757: None | int = field(
+    att757: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att758: None | int = field(
+    att758: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att759: None | int = field(
+    att759: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att760: None | int = field(
+    att760: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att761: None | int = field(
+    att761: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att762: None | int = field(
+    att762: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att763: None | int = field(
+    att763: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att764: None | int = field(
+    att764: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att765: None | int = field(
+    att765: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att766: None | int = field(
+    att766: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att767: None | int = field(
+    att767: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att768: None | int = field(
+    att768: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att769: None | int = field(
+    att769: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att770: None | int = field(
+    att770: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att771: None | int = field(
+    att771: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att772: None | int = field(
+    att772: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att773: None | int = field(
+    att773: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att774: None | int = field(
+    att774: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att775: None | int = field(
+    att775: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att776: None | int = field(
+    att776: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att777: None | int = field(
+    att777: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att778: None | int = field(
+    att778: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att779: None | int = field(
+    att779: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att780: None | int = field(
+    att780: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att781: None | int = field(
+    att781: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att782: None | int = field(
+    att782: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att783: None | int = field(
+    att783: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att784: None | int = field(
+    att784: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att785: None | int = field(
+    att785: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att786: None | int = field(
+    att786: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att787: None | int = field(
+    att787: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att788: None | int = field(
+    att788: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att789: None | int = field(
+    att789: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att790: None | int = field(
+    att790: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att791: None | int = field(
+    att791: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att792: None | int = field(
+    att792: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att793: None | int = field(
+    att793: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att794: None | int = field(
+    att794: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att795: None | int = field(
+    att795: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att796: None | int = field(
+    att796: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att797: None | int = field(
+    att797: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att798: None | int = field(
+    att798: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att799: None | int = field(
+    att799: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att800: None | int = field(
+    att800: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att801: None | int = field(
+    att801: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att802: None | int = field(
+    att802: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att803: None | int = field(
+    att803: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att804: None | int = field(
+    att804: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att805: None | int = field(
+    att805: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att806: None | int = field(
+    att806: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att807: None | int = field(
+    att807: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att808: None | int = field(
+    att808: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att809: None | int = field(
+    att809: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att810: None | int = field(
+    att810: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att811: None | int = field(
+    att811: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att812: None | int = field(
+    att812: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att813: None | int = field(
+    att813: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att814: None | int = field(
+    att814: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att815: None | int = field(
+    att815: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att816: None | int = field(
+    att816: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att817: None | int = field(
+    att817: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att818: None | int = field(
+    att818: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att819: None | int = field(
+    att819: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att820: None | int = field(
+    att820: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att821: None | int = field(
+    att821: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att822: None | int = field(
+    att822: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att823: None | int = field(
+    att823: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att824: None | int = field(
+    att824: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att825: None | int = field(
+    att825: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att826: None | int = field(
+    att826: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att827: None | int = field(
+    att827: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att828: None | int = field(
+    att828: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att829: None | int = field(
+    att829: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att830: None | int = field(
+    att830: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att831: None | int = field(
+    att831: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att832: None | int = field(
+    att832: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att833: None | int = field(
+    att833: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att834: None | int = field(
+    att834: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att835: None | int = field(
+    att835: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att836: None | int = field(
+    att836: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att837: None | int = field(
+    att837: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att838: None | int = field(
+    att838: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att839: None | int = field(
+    att839: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att840: None | int = field(
+    att840: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att841: None | int = field(
+    att841: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att842: None | int = field(
+    att842: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att843: None | int = field(
+    att843: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att844: None | int = field(
+    att844: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att845: None | int = field(
+    att845: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att846: None | int = field(
+    att846: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att847: None | int = field(
+    att847: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att848: None | int = field(
+    att848: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att849: None | int = field(
+    att849: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att850: None | int = field(
+    att850: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att851: None | int = field(
+    att851: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att852: None | int = field(
+    att852: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att853: None | int = field(
+    att853: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att854: None | int = field(
+    att854: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att855: None | int = field(
+    att855: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att856: None | int = field(
+    att856: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att857: None | int = field(
+    att857: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att858: None | int = field(
+    att858: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att859: None | int = field(
+    att859: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att860: None | int = field(
+    att860: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att861: None | int = field(
+    att861: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att862: None | int = field(
+    att862: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att863: None | int = field(
+    att863: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att864: None | int = field(
+    att864: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att865: None | int = field(
+    att865: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att866: None | int = field(
+    att866: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att867: None | int = field(
+    att867: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att868: None | int = field(
+    att868: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att869: None | int = field(
+    att869: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att870: None | int = field(
+    att870: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att871: None | int = field(
+    att871: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att872: None | int = field(
+    att872: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att873: None | int = field(
+    att873: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att874: None | int = field(
+    att874: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att875: None | int = field(
+    att875: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att876: None | int = field(
+    att876: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att877: None | int = field(
+    att877: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att878: None | int = field(
+    att878: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att879: None | int = field(
+    att879: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att880: None | int = field(
+    att880: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att881: None | int = field(
+    att881: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att882: None | int = field(
+    att882: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att883: None | int = field(
+    att883: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att884: None | int = field(
+    att884: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att885: None | int = field(
+    att885: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att886: None | int = field(
+    att886: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att887: None | int = field(
+    att887: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att888: None | int = field(
+    att888: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att889: None | int = field(
+    att889: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att890: None | int = field(
+    att890: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att891: None | int = field(
+    att891: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att892: None | int = field(
+    att892: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att893: None | int = field(
+    att893: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att894: None | int = field(
+    att894: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att895: None | int = field(
+    att895: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att896: None | int = field(
+    att896: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att897: None | int = field(
+    att897: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att898: None | int = field(
+    att898: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att899: None | int = field(
+    att899: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att900: None | int = field(
+    att900: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att901: None | int = field(
+    att901: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att902: None | int = field(
+    att902: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att903: None | int = field(
+    att903: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att904: None | int = field(
+    att904: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att905: None | int = field(
+    att905: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att906: None | int = field(
+    att906: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att907: None | int = field(
+    att907: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att908: None | int = field(
+    att908: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att909: None | int = field(
+    att909: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att910: None | int = field(
+    att910: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att911: None | int = field(
+    att911: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att912: None | int = field(
+    att912: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att913: None | int = field(
+    att913: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att914: None | int = field(
+    att914: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att915: None | int = field(
+    att915: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att916: None | int = field(
+    att916: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att917: None | int = field(
+    att917: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att918: None | int = field(
+    att918: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att919: None | int = field(
+    att919: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att920: None | int = field(
+    att920: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att921: None | int = field(
+    att921: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att922: None | int = field(
+    att922: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att923: None | int = field(
+    att923: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att924: None | int = field(
+    att924: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att925: None | int = field(
+    att925: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att926: None | int = field(
+    att926: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att927: None | int = field(
+    att927: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att928: None | int = field(
+    att928: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att929: None | int = field(
+    att929: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att930: None | int = field(
+    att930: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att931: None | int = field(
+    att931: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att932: None | int = field(
+    att932: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att933: None | int = field(
+    att933: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att934: None | int = field(
+    att934: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att935: None | int = field(
+    att935: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att936: None | int = field(
+    att936: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att937: None | int = field(
+    att937: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att938: None | int = field(
+    att938: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att939: None | int = field(
+    att939: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att940: None | int = field(
+    att940: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att941: None | int = field(
+    att941: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att942: None | int = field(
+    att942: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att943: None | int = field(
+    att943: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att944: None | int = field(
+    att944: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att945: None | int = field(
+    att945: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att946: None | int = field(
+    att946: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att947: None | int = field(
+    att947: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att948: None | int = field(
+    att948: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att949: None | int = field(
+    att949: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att950: None | int = field(
+    att950: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att951: None | int = field(
+    att951: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att952: None | int = field(
+    att952: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att953: None | int = field(
+    att953: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att954: None | int = field(
+    att954: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att955: None | int = field(
+    att955: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att956: None | int = field(
+    att956: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att957: None | int = field(
+    att957: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att958: None | int = field(
+    att958: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att959: None | int = field(
+    att959: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att960: None | int = field(
+    att960: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att961: None | int = field(
+    att961: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att962: None | int = field(
+    att962: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att963: None | int = field(
+    att963: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att964: None | int = field(
+    att964: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att965: None | int = field(
+    att965: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att966: None | int = field(
+    att966: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att967: None | int = field(
+    att967: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att968: None | int = field(
+    att968: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att969: None | int = field(
+    att969: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att970: None | int = field(
+    att970: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att971: None | int = field(
+    att971: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att972: None | int = field(
+    att972: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att973: None | int = field(
+    att973: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att974: None | int = field(
+    att974: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att975: None | int = field(
+    att975: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att976: None | int = field(
+    att976: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att977: None | int = field(
+    att977: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att978: None | int = field(
+    att978: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att979: None | int = field(
+    att979: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att980: None | int = field(
+    att980: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att981: None | int = field(
+    att981: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att982: None | int = field(
+    att982: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att983: None | int = field(
+    att983: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att984: None | int = field(
+    att984: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att985: None | int = field(
+    att985: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att986: None | int = field(
+    att986: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att987: None | int = field(
+    att987: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att988: None | int = field(
+    att988: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att989: None | int = field(
+    att989: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att990: None | int = field(
+    att990: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att991: None | int = field(
+    att991: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att992: None | int = field(
+    att992: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att993: None | int = field(
+    att993: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att994: None | int = field(
+    att994: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att995: None | int = field(
+    att995: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att996: None | int = field(
+    att996: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att997: None | int = field(
+    att997: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att998: None | int = field(
+    att998: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att999: None | int = field(
+    att999: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1000: None | int = field(
+    att1000: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1001: None | int = field(
+    att1001: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1002: None | int = field(
+    att1002: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1003: None | int = field(
+    att1003: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1004: None | int = field(
+    att1004: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1005: None | int = field(
+    att1005: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1006: None | int = field(
+    att1006: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1007: None | int = field(
+    att1007: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1008: None | int = field(
+    att1008: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1009: None | int = field(
+    att1009: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1010: None | int = field(
+    att1010: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1011: None | int = field(
+    att1011: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1012: None | int = field(
+    att1012: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1013: None | int = field(
+    att1013: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1014: None | int = field(
+    att1014: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1015: None | int = field(
+    att1015: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1016: None | int = field(
+    att1016: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1017: None | int = field(
+    att1017: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1018: None | int = field(
+    att1018: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1019: None | int = field(
+    att1019: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1020: None | int = field(
+    att1020: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1021: None | int = field(
+    att1021: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1022: None | int = field(
+    att1022: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1023: None | int = field(
+    att1023: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1024: None | int = field(
+    att1024: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1025: None | int = field(
+    att1025: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1026: None | int = field(
+    att1026: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1027: None | int = field(
+    att1027: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1028: None | int = field(
+    att1028: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1029: None | int = field(
+    att1029: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1030: None | int = field(
+    att1030: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1031: None | int = field(
+    att1031: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1032: None | int = field(
+    att1032: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1033: None | int = field(
+    att1033: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1034: None | int = field(
+    att1034: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1035: None | int = field(
+    att1035: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1036: None | int = field(
+    att1036: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1037: None | int = field(
+    att1037: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1038: None | int = field(
+    att1038: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1039: None | int = field(
+    att1039: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1040: None | int = field(
+    att1040: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1041: None | int = field(
+    att1041: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1042: None | int = field(
+    att1042: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1043: None | int = field(
+    att1043: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1044: None | int = field(
+    att1044: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1045: None | int = field(
+    att1045: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1046: None | int = field(
+    att1046: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1047: None | int = field(
+    att1047: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1048: None | int = field(
+    att1048: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1049: None | int = field(
+    att1049: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1050: None | int = field(
+    att1050: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1051: None | int = field(
+    att1051: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1052: None | int = field(
+    att1052: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1053: None | int = field(
+    att1053: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1054: None | int = field(
+    att1054: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1055: None | int = field(
+    att1055: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1056: None | int = field(
+    att1056: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1057: None | int = field(
+    att1057: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1058: None | int = field(
+    att1058: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1059: None | int = field(
+    att1059: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1060: None | int = field(
+    att1060: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1061: None | int = field(
+    att1061: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1062: None | int = field(
+    att1062: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1063: None | int = field(
+    att1063: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1064: None | int = field(
+    att1064: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1065: None | int = field(
+    att1065: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1066: None | int = field(
+    att1066: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1067: None | int = field(
+    att1067: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1068: None | int = field(
+    att1068: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1069: None | int = field(
+    att1069: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1070: None | int = field(
+    att1070: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1071: None | int = field(
+    att1071: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1072: None | int = field(
+    att1072: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1073: None | int = field(
+    att1073: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1074: None | int = field(
+    att1074: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1075: None | int = field(
+    att1075: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1076: None | int = field(
+    att1076: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1077: None | int = field(
+    att1077: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1078: None | int = field(
+    att1078: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1079: None | int = field(
+    att1079: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1080: None | int = field(
+    att1080: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1081: None | int = field(
+    att1081: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1082: None | int = field(
+    att1082: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1083: None | int = field(
+    att1083: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1084: None | int = field(
+    att1084: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1085: None | int = field(
+    att1085: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1086: None | int = field(
+    att1086: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1087: None | int = field(
+    att1087: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1088: None | int = field(
+    att1088: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1089: None | int = field(
+    att1089: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1090: None | int = field(
+    att1090: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1091: None | int = field(
+    att1091: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1092: None | int = field(
+    att1092: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1093: None | int = field(
+    att1093: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1094: None | int = field(
+    att1094: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1095: None | int = field(
+    att1095: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1096: None | int = field(
+    att1096: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1097: None | int = field(
+    att1097: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1098: None | int = field(
+    att1098: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1099: None | int = field(
+    att1099: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1100: None | int = field(
+    att1100: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1101: None | int = field(
+    att1101: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1102: None | int = field(
+    att1102: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1103: None | int = field(
+    att1103: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1104: None | int = field(
+    att1104: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1105: None | int = field(
+    att1105: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1106: None | int = field(
+    att1106: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1107: None | int = field(
+    att1107: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1108: None | int = field(
+    att1108: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1109: None | int = field(
+    att1109: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1110: None | int = field(
+    att1110: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1111: None | int = field(
+    att1111: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1112: None | int = field(
+    att1112: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1113: None | int = field(
+    att1113: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1114: None | int = field(
+    att1114: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1115: None | int = field(
+    att1115: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1116: None | int = field(
+    att1116: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1117: None | int = field(
+    att1117: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1118: None | int = field(
+    att1118: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1119: None | int = field(
+    att1119: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1120: None | int = field(
+    att1120: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1121: None | int = field(
+    att1121: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1122: None | int = field(
+    att1122: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1123: None | int = field(
+    att1123: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1124: None | int = field(
+    att1124: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1125: None | int = field(
+    att1125: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1126: None | int = field(
+    att1126: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1127: None | int = field(
+    att1127: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1128: None | int = field(
+    att1128: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1129: None | int = field(
+    att1129: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1130: None | int = field(
+    att1130: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1131: None | int = field(
+    att1131: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1132: None | int = field(
+    att1132: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1133: None | int = field(
+    att1133: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1134: None | int = field(
+    att1134: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1135: None | int = field(
+    att1135: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1136: None | int = field(
+    att1136: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1137: None | int = field(
+    att1137: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1138: None | int = field(
+    att1138: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1139: None | int = field(
+    att1139: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1140: None | int = field(
+    att1140: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1141: None | int = field(
+    att1141: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1142: None | int = field(
+    att1142: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1143: None | int = field(
+    att1143: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1144: None | int = field(
+    att1144: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1145: None | int = field(
+    att1145: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1146: None | int = field(
+    att1146: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1147: None | int = field(
+    att1147: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1148: None | int = field(
+    att1148: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1149: None | int = field(
+    att1149: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1150: None | int = field(
+    att1150: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1151: None | int = field(
+    att1151: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1152: None | int = field(
+    att1152: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1153: None | int = field(
+    att1153: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1154: None | int = field(
+    att1154: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1155: None | int = field(
+    att1155: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1156: None | int = field(
+    att1156: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1157: None | int = field(
+    att1157: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1158: None | int = field(
+    att1158: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1159: None | int = field(
+    att1159: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1160: None | int = field(
+    att1160: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1161: None | int = field(
+    att1161: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1162: None | int = field(
+    att1162: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1163: None | int = field(
+    att1163: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1164: None | int = field(
+    att1164: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1165: None | int = field(
+    att1165: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1166: None | int = field(
+    att1166: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1167: None | int = field(
+    att1167: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1168: None | int = field(
+    att1168: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1169: None | int = field(
+    att1169: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1170: None | int = field(
+    att1170: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1171: None | int = field(
+    att1171: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1172: None | int = field(
+    att1172: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1173: None | int = field(
+    att1173: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1174: None | int = field(
+    att1174: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1175: None | int = field(
+    att1175: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1176: None | int = field(
+    att1176: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1177: None | int = field(
+    att1177: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1178: None | int = field(
+    att1178: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1179: None | int = field(
+    att1179: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1180: None | int = field(
+    att1180: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1181: None | int = field(
+    att1181: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1182: None | int = field(
+    att1182: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1183: None | int = field(
+    att1183: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1184: None | int = field(
+    att1184: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1185: None | int = field(
+    att1185: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1186: None | int = field(
+    att1186: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1187: None | int = field(
+    att1187: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1188: None | int = field(
+    att1188: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1189: None | int = field(
+    att1189: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1190: None | int = field(
+    att1190: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1191: None | int = field(
+    att1191: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1192: None | int = field(
+    att1192: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1193: None | int = field(
+    att1193: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1194: None | int = field(
+    att1194: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1195: None | int = field(
+    att1195: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1196: None | int = field(
+    att1196: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1197: None | int = field(
+    att1197: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1198: None | int = field(
+    att1198: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1199: None | int = field(
+    att1199: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1200: None | int = field(
+    att1200: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1201: None | int = field(
+    att1201: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1202: None | int = field(
+    att1202: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1203: None | int = field(
+    att1203: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1204: None | int = field(
+    att1204: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1205: None | int = field(
+    att1205: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1206: None | int = field(
+    att1206: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1207: None | int = field(
+    att1207: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1208: None | int = field(
+    att1208: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1209: None | int = field(
+    att1209: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1210: None | int = field(
+    att1210: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1211: None | int = field(
+    att1211: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1212: None | int = field(
+    att1212: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1213: None | int = field(
+    att1213: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1214: None | int = field(
+    att1214: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1215: None | int = field(
+    att1215: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1216: None | int = field(
+    att1216: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1217: None | int = field(
+    att1217: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1218: None | int = field(
+    att1218: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1219: None | int = field(
+    att1219: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1220: None | int = field(
+    att1220: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1221: None | int = field(
+    att1221: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1222: None | int = field(
+    att1222: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1223: None | int = field(
+    att1223: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1224: None | int = field(
+    att1224: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1225: None | int = field(
+    att1225: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1226: None | int = field(
+    att1226: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1227: None | int = field(
+    att1227: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1228: None | int = field(
+    att1228: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1229: None | int = field(
+    att1229: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1230: None | int = field(
+    att1230: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1231: None | int = field(
+    att1231: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1232: None | int = field(
+    att1232: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1233: None | int = field(
+    att1233: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1234: None | int = field(
+    att1234: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1235: None | int = field(
+    att1235: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1236: None | int = field(
+    att1236: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1237: None | int = field(
+    att1237: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1238: None | int = field(
+    att1238: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1239: None | int = field(
+    att1239: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1240: None | int = field(
+    att1240: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1241: None | int = field(
+    att1241: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1242: None | int = field(
+    att1242: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1243: None | int = field(
+    att1243: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1244: None | int = field(
+    att1244: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1245: None | int = field(
+    att1245: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1246: None | int = field(
+    att1246: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1247: None | int = field(
+    att1247: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1248: None | int = field(
+    att1248: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1249: None | int = field(
+    att1249: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1250: None | int = field(
+    att1250: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1251: None | int = field(
+    att1251: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1252: None | int = field(
+    att1252: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1253: None | int = field(
+    att1253: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1254: None | int = field(
+    att1254: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1255: None | int = field(
+    att1255: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1256: None | int = field(
+    att1256: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1257: None | int = field(
+    att1257: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1258: None | int = field(
+    att1258: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1259: None | int = field(
+    att1259: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1260: None | int = field(
+    att1260: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1261: None | int = field(
+    att1261: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1262: None | int = field(
+    att1262: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1263: None | int = field(
+    att1263: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1264: None | int = field(
+    att1264: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1265: None | int = field(
+    att1265: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1266: None | int = field(
+    att1266: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1267: None | int = field(
+    att1267: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1268: None | int = field(
+    att1268: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1269: None | int = field(
+    att1269: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1270: None | int = field(
+    att1270: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1271: None | int = field(
+    att1271: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1272: None | int = field(
+    att1272: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1273: None | int = field(
+    att1273: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1274: None | int = field(
+    att1274: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1275: None | int = field(
+    att1275: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1276: None | int = field(
+    att1276: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1277: None | int = field(
+    att1277: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1278: None | int = field(
+    att1278: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1279: None | int = field(
+    att1279: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1280: None | int = field(
+    att1280: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1281: None | int = field(
+    att1281: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1282: None | int = field(
+    att1282: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1283: None | int = field(
+    att1283: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1284: None | int = field(
+    att1284: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1285: None | int = field(
+    att1285: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1286: None | int = field(
+    att1286: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1287: None | int = field(
+    att1287: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1288: None | int = field(
+    att1288: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1289: None | int = field(
+    att1289: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1290: None | int = field(
+    att1290: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1291: None | int = field(
+    att1291: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1292: None | int = field(
+    att1292: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1293: None | int = field(
+    att1293: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1294: None | int = field(
+    att1294: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1295: None | int = field(
+    att1295: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1296: None | int = field(
+    att1296: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1297: None | int = field(
+    att1297: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1298: None | int = field(
+    att1298: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1299: None | int = field(
+    att1299: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1300: None | int = field(
+    att1300: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1301: None | int = field(
+    att1301: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1302: None | int = field(
+    att1302: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1303: None | int = field(
+    att1303: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1304: None | int = field(
+    att1304: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1305: None | int = field(
+    att1305: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1306: None | int = field(
+    att1306: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1307: None | int = field(
+    att1307: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1308: None | int = field(
+    att1308: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1309: None | int = field(
+    att1309: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1310: None | int = field(
+    att1310: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1311: None | int = field(
+    att1311: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1312: None | int = field(
+    att1312: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1313: None | int = field(
+    att1313: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1314: None | int = field(
+    att1314: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1315: None | int = field(
+    att1315: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1316: None | int = field(
+    att1316: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1317: None | int = field(
+    att1317: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1318: None | int = field(
+    att1318: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1319: None | int = field(
+    att1319: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1320: None | int = field(
+    att1320: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1321: None | int = field(
+    att1321: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1322: None | int = field(
+    att1322: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1323: None | int = field(
+    att1323: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1324: None | int = field(
+    att1324: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1325: None | int = field(
+    att1325: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1326: None | int = field(
+    att1326: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1327: None | int = field(
+    att1327: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1328: None | int = field(
+    att1328: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1329: None | int = field(
+    att1329: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1330: None | int = field(
+    att1330: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1331: None | int = field(
+    att1331: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1332: None | int = field(
+    att1332: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1333: None | int = field(
+    att1333: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1334: None | int = field(
+    att1334: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1335: None | int = field(
+    att1335: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1336: None | int = field(
+    att1336: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1337: None | int = field(
+    att1337: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1338: None | int = field(
+    att1338: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1339: None | int = field(
+    att1339: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1340: None | int = field(
+    att1340: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1341: None | int = field(
+    att1341: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1342: None | int = field(
+    att1342: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1343: None | int = field(
+    att1343: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1344: None | int = field(
+    att1344: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1345: None | int = field(
+    att1345: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1346: None | int = field(
+    att1346: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1347: None | int = field(
+    att1347: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1348: None | int = field(
+    att1348: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1349: None | int = field(
+    att1349: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1350: None | int = field(
+    att1350: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1351: None | int = field(
+    att1351: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1352: None | int = field(
+    att1352: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1353: None | int = field(
+    att1353: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1354: None | int = field(
+    att1354: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1355: None | int = field(
+    att1355: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1356: None | int = field(
+    att1356: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1357: None | int = field(
+    att1357: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1358: None | int = field(
+    att1358: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1359: None | int = field(
+    att1359: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1360: None | int = field(
+    att1360: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1361: None | int = field(
+    att1361: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1362: None | int = field(
+    att1362: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1363: None | int = field(
+    att1363: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1364: None | int = field(
+    att1364: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1365: None | int = field(
+    att1365: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1366: None | int = field(
+    att1366: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1367: None | int = field(
+    att1367: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1368: None | int = field(
+    att1368: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1369: None | int = field(
+    att1369: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1370: None | int = field(
+    att1370: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1371: None | int = field(
+    att1371: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1372: None | int = field(
+    att1372: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1373: None | int = field(
+    att1373: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1374: None | int = field(
+    att1374: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1375: None | int = field(
+    att1375: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1376: None | int = field(
+    att1376: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1377: None | int = field(
+    att1377: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1378: None | int = field(
+    att1378: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1379: None | int = field(
+    att1379: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1380: None | int = field(
+    att1380: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1381: None | int = field(
+    att1381: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1382: None | int = field(
+    att1382: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1383: None | int = field(
+    att1383: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1384: None | int = field(
+    att1384: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1385: None | int = field(
+    att1385: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1386: None | int = field(
+    att1386: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1387: None | int = field(
+    att1387: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1388: None | int = field(
+    att1388: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1389: None | int = field(
+    att1389: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1390: None | int = field(
+    att1390: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1391: None | int = field(
+    att1391: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1392: None | int = field(
+    att1392: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1393: None | int = field(
+    att1393: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1394: None | int = field(
+    att1394: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1395: None | int = field(
+    att1395: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1396: None | int = field(
+    att1396: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1397: None | int = field(
+    att1397: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1398: None | int = field(
+    att1398: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1399: None | int = field(
+    att1399: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1400: None | int = field(
+    att1400: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1401: None | int = field(
+    att1401: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1402: None | int = field(
+    att1402: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1403: None | int = field(
+    att1403: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1404: None | int = field(
+    att1404: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1405: None | int = field(
+    att1405: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1406: None | int = field(
+    att1406: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1407: None | int = field(
+    att1407: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1408: None | int = field(
+    att1408: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1409: None | int = field(
+    att1409: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1410: None | int = field(
+    att1410: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1411: None | int = field(
+    att1411: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1412: None | int = field(
+    att1412: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1413: None | int = field(
+    att1413: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1414: None | int = field(
+    att1414: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1415: None | int = field(
+    att1415: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1416: None | int = field(
+    att1416: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1417: None | int = field(
+    att1417: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1418: None | int = field(
+    att1418: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1419: None | int = field(
+    att1419: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1420: None | int = field(
+    att1420: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1421: None | int = field(
+    att1421: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1422: None | int = field(
+    att1422: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1423: None | int = field(
+    att1423: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1424: None | int = field(
+    att1424: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1425: None | int = field(
+    att1425: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1426: None | int = field(
+    att1426: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1427: None | int = field(
+    att1427: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1428: None | int = field(
+    att1428: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1429: None | int = field(
+    att1429: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1430: None | int = field(
+    att1430: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1431: None | int = field(
+    att1431: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1432: None | int = field(
+    att1432: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1433: None | int = field(
+    att1433: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1434: None | int = field(
+    att1434: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1435: None | int = field(
+    att1435: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1436: None | int = field(
+    att1436: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1437: None | int = field(
+    att1437: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1438: None | int = field(
+    att1438: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1439: None | int = field(
+    att1439: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1440: None | int = field(
+    att1440: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1441: None | int = field(
+    att1441: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1442: None | int = field(
+    att1442: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1443: None | int = field(
+    att1443: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1444: None | int = field(
+    att1444: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1445: None | int = field(
+    att1445: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1446: None | int = field(
+    att1446: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1447: None | int = field(
+    att1447: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1448: None | int = field(
+    att1448: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1449: None | int = field(
+    att1449: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1450: None | int = field(
+    att1450: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1451: None | int = field(
+    att1451: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1452: None | int = field(
+    att1452: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1453: None | int = field(
+    att1453: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1454: None | int = field(
+    att1454: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1455: None | int = field(
+    att1455: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1456: None | int = field(
+    att1456: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1457: None | int = field(
+    att1457: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1458: None | int = field(
+    att1458: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1459: None | int = field(
+    att1459: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1460: None | int = field(
+    att1460: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1461: None | int = field(
+    att1461: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1462: None | int = field(
+    att1462: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1463: None | int = field(
+    att1463: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1464: None | int = field(
+    att1464: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1465: None | int = field(
+    att1465: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1466: None | int = field(
+    att1466: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1467: None | int = field(
+    att1467: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1468: None | int = field(
+    att1468: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1469: None | int = field(
+    att1469: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1470: None | int = field(
+    att1470: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1471: None | int = field(
+    att1471: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1472: None | int = field(
+    att1472: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1473: None | int = field(
+    att1473: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1474: None | int = field(
+    att1474: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1475: None | int = field(
+    att1475: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1476: None | int = field(
+    att1476: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1477: None | int = field(
+    att1477: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1478: None | int = field(
+    att1478: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1479: None | int = field(
+    att1479: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1480: None | int = field(
+    att1480: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1481: None | int = field(
+    att1481: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1482: None | int = field(
+    att1482: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1483: None | int = field(
+    att1483: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1484: None | int = field(
+    att1484: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1485: None | int = field(
+    att1485: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1486: None | int = field(
+    att1486: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1487: None | int = field(
+    att1487: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1488: None | int = field(
+    att1488: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1489: None | int = field(
+    att1489: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1490: None | int = field(
+    att1490: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1491: None | int = field(
+    att1491: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1492: None | int = field(
+    att1492: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1493: None | int = field(
+    att1493: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1494: None | int = field(
+    att1494: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1495: None | int = field(
+    att1495: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1496: None | int = field(
+    att1496: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1497: None | int = field(
+    att1497: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1498: None | int = field(
+    att1498: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1499: None | int = field(
+    att1499: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1500: None | int = field(
+    att1500: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1501: None | int = field(
+    att1501: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1502: None | int = field(
+    att1502: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1503: None | int = field(
+    att1503: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1504: None | int = field(
+    att1504: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1505: None | int = field(
+    att1505: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1506: None | int = field(
+    att1506: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1507: None | int = field(
+    att1507: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1508: None | int = field(
+    att1508: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1509: None | int = field(
+    att1509: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1510: None | int = field(
+    att1510: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1511: None | int = field(
+    att1511: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1512: None | int = field(
+    att1512: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1513: None | int = field(
+    att1513: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1514: None | int = field(
+    att1514: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1515: None | int = field(
+    att1515: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1516: None | int = field(
+    att1516: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1517: None | int = field(
+    att1517: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1518: None | int = field(
+    att1518: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1519: None | int = field(
+    att1519: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1520: None | int = field(
+    att1520: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1521: None | int = field(
+    att1521: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1522: None | int = field(
+    att1522: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1523: None | int = field(
+    att1523: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1524: None | int = field(
+    att1524: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1525: None | int = field(
+    att1525: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1526: None | int = field(
+    att1526: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1527: None | int = field(
+    att1527: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1528: None | int = field(
+    att1528: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1529: None | int = field(
+    att1529: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1530: None | int = field(
+    att1530: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1531: None | int = field(
+    att1531: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1532: None | int = field(
+    att1532: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1533: None | int = field(
+    att1533: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1534: None | int = field(
+    att1534: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1535: None | int = field(
+    att1535: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1536: None | int = field(
+    att1536: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1537: None | int = field(
+    att1537: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1538: None | int = field(
+    att1538: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1539: None | int = field(
+    att1539: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1540: None | int = field(
+    att1540: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1541: None | int = field(
+    att1541: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1542: None | int = field(
+    att1542: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1543: None | int = field(
+    att1543: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1544: None | int = field(
+    att1544: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1545: None | int = field(
+    att1545: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1546: None | int = field(
+    att1546: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1547: None | int = field(
+    att1547: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1548: None | int = field(
+    att1548: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1549: None | int = field(
+    att1549: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1550: None | int = field(
+    att1550: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1551: None | int = field(
+    att1551: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1552: None | int = field(
+    att1552: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1553: None | int = field(
+    att1553: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1554: None | int = field(
+    att1554: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1555: None | int = field(
+    att1555: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1556: None | int = field(
+    att1556: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1557: None | int = field(
+    att1557: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1558: None | int = field(
+    att1558: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1559: None | int = field(
+    att1559: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1560: None | int = field(
+    att1560: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1561: None | int = field(
+    att1561: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1562: None | int = field(
+    att1562: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1563: None | int = field(
+    att1563: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1564: None | int = field(
+    att1564: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1565: None | int = field(
+    att1565: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1566: None | int = field(
+    att1566: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1567: None | int = field(
+    att1567: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1568: None | int = field(
+    att1568: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1569: None | int = field(
+    att1569: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1570: None | int = field(
+    att1570: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1571: None | int = field(
+    att1571: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1572: None | int = field(
+    att1572: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1573: None | int = field(
+    att1573: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1574: None | int = field(
+    att1574: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1575: None | int = field(
+    att1575: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1576: None | int = field(
+    att1576: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1577: None | int = field(
+    att1577: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1578: None | int = field(
+    att1578: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1579: None | int = field(
+    att1579: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1580: None | int = field(
+    att1580: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1581: None | int = field(
+    att1581: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1582: None | int = field(
+    att1582: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1583: None | int = field(
+    att1583: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1584: None | int = field(
+    att1584: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1585: None | int = field(
+    att1585: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1586: None | int = field(
+    att1586: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1587: None | int = field(
+    att1587: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1588: None | int = field(
+    att1588: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1589: None | int = field(
+    att1589: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1590: None | int = field(
+    att1590: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1591: None | int = field(
+    att1591: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1592: None | int = field(
+    att1592: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1593: None | int = field(
+    att1593: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1594: None | int = field(
+    att1594: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1595: None | int = field(
+    att1595: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1596: None | int = field(
+    att1596: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1597: None | int = field(
+    att1597: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1598: None | int = field(
+    att1598: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1599: None | int = field(
+    att1599: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1600: None | int = field(
+    att1600: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1601: None | int = field(
+    att1601: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1602: None | int = field(
+    att1602: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1603: None | int = field(
+    att1603: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1604: None | int = field(
+    att1604: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1605: None | int = field(
+    att1605: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1606: None | int = field(
+    att1606: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1607: None | int = field(
+    att1607: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1608: None | int = field(
+    att1608: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1609: None | int = field(
+    att1609: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1610: None | int = field(
+    att1610: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1611: None | int = field(
+    att1611: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1612: None | int = field(
+    att1612: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1613: None | int = field(
+    att1613: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1614: None | int = field(
+    att1614: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1615: None | int = field(
+    att1615: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1616: None | int = field(
+    att1616: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1617: None | int = field(
+    att1617: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1618: None | int = field(
+    att1618: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1619: None | int = field(
+    att1619: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1620: None | int = field(
+    att1620: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1621: None | int = field(
+    att1621: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1622: None | int = field(
+    att1622: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1623: None | int = field(
+    att1623: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1624: None | int = field(
+    att1624: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1625: None | int = field(
+    att1625: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1626: None | int = field(
+    att1626: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1627: None | int = field(
+    att1627: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1628: None | int = field(
+    att1628: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1629: None | int = field(
+    att1629: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1630: None | int = field(
+    att1630: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1631: None | int = field(
+    att1631: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1632: None | int = field(
+    att1632: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1633: None | int = field(
+    att1633: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1634: None | int = field(
+    att1634: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1635: None | int = field(
+    att1635: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1636: None | int = field(
+    att1636: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1637: None | int = field(
+    att1637: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1638: None | int = field(
+    att1638: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1639: None | int = field(
+    att1639: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1640: None | int = field(
+    att1640: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1641: None | int = field(
+    att1641: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1642: None | int = field(
+    att1642: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1643: None | int = field(
+    att1643: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1644: None | int = field(
+    att1644: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1645: None | int = field(
+    att1645: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1646: None | int = field(
+    att1646: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1647: None | int = field(
+    att1647: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1648: None | int = field(
+    att1648: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1649: None | int = field(
+    att1649: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1650: None | int = field(
+    att1650: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1651: None | int = field(
+    att1651: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1652: None | int = field(
+    att1652: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1653: None | int = field(
+    att1653: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1654: None | int = field(
+    att1654: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1655: None | int = field(
+    att1655: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1656: None | int = field(
+    att1656: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1657: None | int = field(
+    att1657: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1658: None | int = field(
+    att1658: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1659: None | int = field(
+    att1659: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1660: None | int = field(
+    att1660: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1661: None | int = field(
+    att1661: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1662: None | int = field(
+    att1662: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1663: None | int = field(
+    att1663: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1664: None | int = field(
+    att1664: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1665: None | int = field(
+    att1665: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1666: None | int = field(
+    att1666: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1667: None | int = field(
+    att1667: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1668: None | int = field(
+    att1668: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1669: None | int = field(
+    att1669: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1670: None | int = field(
+    att1670: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1671: None | int = field(
+    att1671: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1672: None | int = field(
+    att1672: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1673: None | int = field(
+    att1673: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1674: None | int = field(
+    att1674: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1675: None | int = field(
+    att1675: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1676: None | int = field(
+    att1676: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1677: None | int = field(
+    att1677: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1678: None | int = field(
+    att1678: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1679: None | int = field(
+    att1679: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1680: None | int = field(
+    att1680: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1681: None | int = field(
+    att1681: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1682: None | int = field(
+    att1682: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1683: None | int = field(
+    att1683: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1684: None | int = field(
+    att1684: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1685: None | int = field(
+    att1685: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1686: None | int = field(
+    att1686: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1687: None | int = field(
+    att1687: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1688: None | int = field(
+    att1688: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1689: None | int = field(
+    att1689: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1690: None | int = field(
+    att1690: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1691: None | int = field(
+    att1691: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1692: None | int = field(
+    att1692: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1693: None | int = field(
+    att1693: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1694: None | int = field(
+    att1694: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1695: None | int = field(
+    att1695: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1696: None | int = field(
+    att1696: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1697: None | int = field(
+    att1697: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1698: None | int = field(
+    att1698: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1699: None | int = field(
+    att1699: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1700: None | int = field(
+    att1700: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1701: None | int = field(
+    att1701: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1702: None | int = field(
+    att1702: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1703: None | int = field(
+    att1703: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1704: None | int = field(
+    att1704: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1705: None | int = field(
+    att1705: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1706: None | int = field(
+    att1706: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1707: None | int = field(
+    att1707: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1708: None | int = field(
+    att1708: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1709: None | int = field(
+    att1709: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1710: None | int = field(
+    att1710: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1711: None | int = field(
+    att1711: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1712: None | int = field(
+    att1712: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1713: None | int = field(
+    att1713: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1714: None | int = field(
+    att1714: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1715: None | int = field(
+    att1715: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1716: None | int = field(
+    att1716: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1717: None | int = field(
+    att1717: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1718: None | int = field(
+    att1718: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1719: None | int = field(
+    att1719: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1720: None | int = field(
+    att1720: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1721: None | int = field(
+    att1721: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1722: None | int = field(
+    att1722: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1723: None | int = field(
+    att1723: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1724: None | int = field(
+    att1724: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1725: None | int = field(
+    att1725: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1726: None | int = field(
+    att1726: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1727: None | int = field(
+    att1727: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1728: None | int = field(
+    att1728: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1729: None | int = field(
+    att1729: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1730: None | int = field(
+    att1730: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1731: None | int = field(
+    att1731: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1732: None | int = field(
+    att1732: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1733: None | int = field(
+    att1733: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1734: None | int = field(
+    att1734: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1735: None | int = field(
+    att1735: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1736: None | int = field(
+    att1736: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1737: None | int = field(
+    att1737: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1738: None | int = field(
+    att1738: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1739: None | int = field(
+    att1739: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1740: None | int = field(
+    att1740: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1741: None | int = field(
+    att1741: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1742: None | int = field(
+    att1742: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1743: None | int = field(
+    att1743: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1744: None | int = field(
+    att1744: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1745: None | int = field(
+    att1745: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1746: None | int = field(
+    att1746: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1747: None | int = field(
+    att1747: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1748: None | int = field(
+    att1748: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1749: None | int = field(
+    att1749: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1750: None | int = field(
+    att1750: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1751: None | int = field(
+    att1751: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1752: None | int = field(
+    att1752: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1753: None | int = field(
+    att1753: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1754: None | int = field(
+    att1754: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1755: None | int = field(
+    att1755: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1756: None | int = field(
+    att1756: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1757: None | int = field(
+    att1757: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1758: None | int = field(
+    att1758: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1759: None | int = field(
+    att1759: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1760: None | int = field(
+    att1760: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1761: None | int = field(
+    att1761: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1762: None | int = field(
+    att1762: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1763: None | int = field(
+    att1763: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1764: None | int = field(
+    att1764: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1765: None | int = field(
+    att1765: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1766: None | int = field(
+    att1766: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1767: None | int = field(
+    att1767: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1768: None | int = field(
+    att1768: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1769: None | int = field(
+    att1769: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1770: None | int = field(
+    att1770: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1771: None | int = field(
+    att1771: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1772: None | int = field(
+    att1772: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1773: None | int = field(
+    att1773: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1774: None | int = field(
+    att1774: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1775: None | int = field(
+    att1775: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1776: None | int = field(
+    att1776: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1777: None | int = field(
+    att1777: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1778: None | int = field(
+    att1778: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1779: None | int = field(
+    att1779: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1780: None | int = field(
+    att1780: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1781: None | int = field(
+    att1781: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1782: None | int = field(
+    att1782: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1783: None | int = field(
+    att1783: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1784: None | int = field(
+    att1784: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1785: None | int = field(
+    att1785: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1786: None | int = field(
+    att1786: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1787: None | int = field(
+    att1787: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1788: None | int = field(
+    att1788: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1789: None | int = field(
+    att1789: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1790: None | int = field(
+    att1790: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1791: None | int = field(
+    att1791: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1792: None | int = field(
+    att1792: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1793: None | int = field(
+    att1793: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1794: None | int = field(
+    att1794: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1795: None | int = field(
+    att1795: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1796: None | int = field(
+    att1796: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1797: None | int = field(
+    att1797: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1798: None | int = field(
+    att1798: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1799: None | int = field(
+    att1799: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1800: None | int = field(
+    att1800: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1801: None | int = field(
+    att1801: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1802: None | int = field(
+    att1802: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1803: None | int = field(
+    att1803: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1804: None | int = field(
+    att1804: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1805: None | int = field(
+    att1805: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1806: None | int = field(
+    att1806: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1807: None | int = field(
+    att1807: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1808: None | int = field(
+    att1808: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1809: None | int = field(
+    att1809: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1810: None | int = field(
+    att1810: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1811: None | int = field(
+    att1811: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1812: None | int = field(
+    att1812: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1813: None | int = field(
+    att1813: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1814: None | int = field(
+    att1814: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1815: None | int = field(
+    att1815: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1816: None | int = field(
+    att1816: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1817: None | int = field(
+    att1817: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1818: None | int = field(
+    att1818: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1819: None | int = field(
+    att1819: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1820: None | int = field(
+    att1820: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1821: None | int = field(
+    att1821: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1822: None | int = field(
+    att1822: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1823: None | int = field(
+    att1823: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1824: None | int = field(
+    att1824: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1825: None | int = field(
+    att1825: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1826: None | int = field(
+    att1826: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1827: None | int = field(
+    att1827: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1828: None | int = field(
+    att1828: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1829: None | int = field(
+    att1829: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1830: None | int = field(
+    att1830: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1831: None | int = field(
+    att1831: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1832: None | int = field(
+    att1832: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1833: None | int = field(
+    att1833: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1834: None | int = field(
+    att1834: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1835: None | int = field(
+    att1835: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1836: None | int = field(
+    att1836: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1837: None | int = field(
+    att1837: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1838: None | int = field(
+    att1838: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1839: None | int = field(
+    att1839: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1840: None | int = field(
+    att1840: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1841: None | int = field(
+    att1841: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1842: None | int = field(
+    att1842: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1843: None | int = field(
+    att1843: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1844: None | int = field(
+    att1844: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1845: None | int = field(
+    att1845: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1846: None | int = field(
+    att1846: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1847: None | int = field(
+    att1847: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1848: None | int = field(
+    att1848: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1849: None | int = field(
+    att1849: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1850: None | int = field(
+    att1850: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1851: None | int = field(
+    att1851: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1852: None | int = field(
+    att1852: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1853: None | int = field(
+    att1853: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1854: None | int = field(
+    att1854: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1855: None | int = field(
+    att1855: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1856: None | int = field(
+    att1856: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1857: None | int = field(
+    att1857: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1858: None | int = field(
+    att1858: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1859: None | int = field(
+    att1859: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1860: None | int = field(
+    att1860: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1861: None | int = field(
+    att1861: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1862: None | int = field(
+    att1862: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1863: None | int = field(
+    att1863: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1864: None | int = field(
+    att1864: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1865: None | int = field(
+    att1865: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1866: None | int = field(
+    att1866: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1867: None | int = field(
+    att1867: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1868: None | int = field(
+    att1868: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1869: None | int = field(
+    att1869: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1870: None | int = field(
+    att1870: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1871: None | int = field(
+    att1871: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1872: None | int = field(
+    att1872: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1873: None | int = field(
+    att1873: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1874: None | int = field(
+    att1874: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1875: None | int = field(
+    att1875: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1876: None | int = field(
+    att1876: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1877: None | int = field(
+    att1877: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1878: None | int = field(
+    att1878: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1879: None | int = field(
+    att1879: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1880: None | int = field(
+    att1880: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1881: None | int = field(
+    att1881: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1882: None | int = field(
+    att1882: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1883: None | int = field(
+    att1883: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1884: None | int = field(
+    att1884: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1885: None | int = field(
+    att1885: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1886: None | int = field(
+    att1886: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1887: None | int = field(
+    att1887: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1888: None | int = field(
+    att1888: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1889: None | int = field(
+    att1889: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1890: None | int = field(
+    att1890: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1891: None | int = field(
+    att1891: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1892: None | int = field(
+    att1892: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1893: None | int = field(
+    att1893: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1894: None | int = field(
+    att1894: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1895: None | int = field(
+    att1895: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1896: None | int = field(
+    att1896: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1897: None | int = field(
+    att1897: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1898: None | int = field(
+    att1898: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1899: None | int = field(
+    att1899: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1900: None | int = field(
+    att1900: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1901: None | int = field(
+    att1901: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1902: None | int = field(
+    att1902: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1903: None | int = field(
+    att1903: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1904: None | int = field(
+    att1904: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1905: None | int = field(
+    att1905: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1906: None | int = field(
+    att1906: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1907: None | int = field(
+    att1907: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1908: None | int = field(
+    att1908: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1909: None | int = field(
+    att1909: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1910: None | int = field(
+    att1910: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1911: None | int = field(
+    att1911: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1912: None | int = field(
+    att1912: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1913: None | int = field(
+    att1913: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1914: None | int = field(
+    att1914: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1915: None | int = field(
+    att1915: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1916: None | int = field(
+    att1916: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1917: None | int = field(
+    att1917: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1918: None | int = field(
+    att1918: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1919: None | int = field(
+    att1919: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1920: None | int = field(
+    att1920: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1921: None | int = field(
+    att1921: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1922: None | int = field(
+    att1922: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1923: None | int = field(
+    att1923: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1924: None | int = field(
+    att1924: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1925: None | int = field(
+    att1925: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1926: None | int = field(
+    att1926: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1927: None | int = field(
+    att1927: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1928: None | int = field(
+    att1928: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1929: None | int = field(
+    att1929: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1930: None | int = field(
+    att1930: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1931: None | int = field(
+    att1931: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1932: None | int = field(
+    att1932: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1933: None | int = field(
+    att1933: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1934: None | int = field(
+    att1934: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1935: None | int = field(
+    att1935: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1936: None | int = field(
+    att1936: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1937: None | int = field(
+    att1937: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1938: None | int = field(
+    att1938: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1939: None | int = field(
+    att1939: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1940: None | int = field(
+    att1940: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1941: None | int = field(
+    att1941: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1942: None | int = field(
+    att1942: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1943: None | int = field(
+    att1943: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1944: None | int = field(
+    att1944: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1945: None | int = field(
+    att1945: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1946: None | int = field(
+    att1946: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1947: None | int = field(
+    att1947: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1948: None | int = field(
+    att1948: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1949: None | int = field(
+    att1949: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1950: None | int = field(
+    att1950: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1951: None | int = field(
+    att1951: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1952: None | int = field(
+    att1952: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1953: None | int = field(
+    att1953: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1954: None | int = field(
+    att1954: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1955: None | int = field(
+    att1955: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1956: None | int = field(
+    att1956: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1957: None | int = field(
+    att1957: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1958: None | int = field(
+    att1958: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1959: None | int = field(
+    att1959: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1960: None | int = field(
+    att1960: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1961: None | int = field(
+    att1961: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1962: None | int = field(
+    att1962: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1963: None | int = field(
+    att1963: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1964: None | int = field(
+    att1964: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1965: None | int = field(
+    att1965: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1966: None | int = field(
+    att1966: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1967: None | int = field(
+    att1967: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1968: None | int = field(
+    att1968: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1969: None | int = field(
+    att1969: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1970: None | int = field(
+    att1970: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1971: None | int = field(
+    att1971: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1972: None | int = field(
+    att1972: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1973: None | int = field(
+    att1973: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1974: None | int = field(
+    att1974: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1975: None | int = field(
+    att1975: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1976: None | int = field(
+    att1976: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1977: None | int = field(
+    att1977: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1978: None | int = field(
+    att1978: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1979: None | int = field(
+    att1979: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1980: None | int = field(
+    att1980: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1981: None | int = field(
+    att1981: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1982: None | int = field(
+    att1982: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1983: None | int = field(
+    att1983: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1984: None | int = field(
+    att1984: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1985: None | int = field(
+    att1985: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1986: None | int = field(
+    att1986: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1987: None | int = field(
+    att1987: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1988: None | int = field(
+    att1988: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1989: None | int = field(
+    att1989: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1990: None | int = field(
+    att1990: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1991: None | int = field(
+    att1991: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1992: None | int = field(
+    att1992: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1993: None | int = field(
+    att1993: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1994: None | int = field(
+    att1994: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1995: None | int = field(
+    att1995: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1996: None | int = field(
+    att1996: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1997: None | int = field(
+    att1997: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1998: None | int = field(
+    att1998: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1999: None | int = field(
+    att1999: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2000: None | int = field(
+    att2000: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -12015,7 +12015,7 @@ class Doc:
     class Meta:
         name = "doc"
 
-    elem: None | AttgRef = field(
+    elem: AttgRef | None = field(
         default=None,
         metadata={
             "type": "Element",

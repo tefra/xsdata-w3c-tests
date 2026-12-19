@@ -39,7 +39,7 @@ class BookCatalogue:
                 "type": "Element",
             }
         )
-        isbn: None | str = field(
+        isbn: str | None = field(
             default=None,
             metadata={
                 "name": "ISBN",

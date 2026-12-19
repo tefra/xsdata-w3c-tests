@@ -11,7 +11,7 @@ class ScopeType(StrEnum):
 
 @dataclass(kw_only=True)
 class EventType:
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -31,7 +31,7 @@ class EventType:
 
 @dataclass(kw_only=True)
 class PropertyType:
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -68,7 +68,7 @@ class EventsType:
 
 @dataclass(kw_only=True)
 class ClassType:
-    events: None | EventsType = field(
+    events: EventsType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -85,7 +85,7 @@ class ClassType:
             "type": "Attribute",
         }
     )
-    inherits: None | str = field(
+    inherits: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

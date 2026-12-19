@@ -5,7 +5,7 @@ from output.models.ms_data.attribute_group.attg_c037_xsd.attg_c037 import (
 )
 
 __all__ = [
-    "E",
     "Doc",
+    "E",
     "Test",
 ]

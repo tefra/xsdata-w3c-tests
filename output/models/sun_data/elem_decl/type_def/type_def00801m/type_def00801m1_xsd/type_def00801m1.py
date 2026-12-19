@@ -7,7 +7,7 @@ __NAMESPACE__ = "ElemDecl/typeDef"
 
 @dataclass(kw_only=True)
 class Type:
-    value: None | bool = field(
+    value: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -20,7 +20,7 @@ class DerivedType(Type):
     class Meta:
         name = "derivedType"
 
-    value1: None | bool = field(
+    value1: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

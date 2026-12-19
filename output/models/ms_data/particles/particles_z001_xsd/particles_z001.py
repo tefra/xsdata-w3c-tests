@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class Base:
-    annotation: None | object = field(
+    annotation: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -36,7 +36,7 @@ class Base:
 
     @dataclass(kw_only=True)
     class Element:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -46,7 +46,7 @@ class Base:
 
     @dataclass(kw_only=True)
     class AnyType:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -72,7 +72,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: None | Derived = field(
+    elem: Derived | None = field(
         default=None,
         metadata={
             "type": "Element",

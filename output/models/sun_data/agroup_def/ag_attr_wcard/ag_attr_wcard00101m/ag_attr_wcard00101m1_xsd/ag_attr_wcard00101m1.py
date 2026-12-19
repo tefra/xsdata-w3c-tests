@@ -12,19 +12,19 @@ class ElementWithAttr:
         name = "elementWithAttr"
         namespace = "AttrGroup/attrWCard"
 
-    good: None | str = field(
+    good: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    number: None | int = field(
+    number: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    height: None | Decimal = field(
+    height: Decimal | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -45,7 +45,7 @@ class Root:
         name = "root"
         namespace = "AttrGroup/attrWCard"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

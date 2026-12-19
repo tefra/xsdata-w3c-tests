@@ -13,14 +13,14 @@ class Doc:
     class Meta:
         name = "doc"
 
-    foo: None | EnumType = field(
+    foo: EnumType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    att: None | EnumType = field(
+    att: EnumType | None = field(
         default=None,
         metadata={
             "type": "Attribute",

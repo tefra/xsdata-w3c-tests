@@ -17,7 +17,7 @@ class ComplexType:
     class Meta:
         name = "complexType"
 
-    in_value: None | object = field(
+    in_value: object | None = field(
         default=None,
         metadata={
             "name": "in",
@@ -32,14 +32,14 @@ class ComplexType:
             "namespace": "foo",
         },
     )
-    out: None | object = field(
+    out: object | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "foo",
         },
     )
-    g_att: None | SimpleType = field(
+    g_att: SimpleType | None = field(
         default=None,
         metadata={
             "name": "gAtt",
@@ -47,13 +47,13 @@ class ComplexType:
             "namespace": "foo",
         },
     )
-    add: None | Decimal = field(
+    add: Decimal | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    tail: None | object = field(
+    tail: object | None = field(
         default=None,
         metadata={
             "type": "Element",

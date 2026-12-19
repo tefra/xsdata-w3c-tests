@@ -5,7 +5,7 @@ from output.models.saxon_data.wild.wild083_xsd.wild083 import (
 )
 
 __all__ = [
-    "B",
     "E1",
+    "B",
     "E",
 ]

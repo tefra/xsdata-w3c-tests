@@ -6,7 +6,7 @@ from typing import ForwardRef
 
 @dataclass(kw_only=True)
 class B:
-    x: None | object = field(
+    x: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -20,7 +20,7 @@ class Elem(B):
     class Meta:
         name = "elem"
 
-    a1_or_a2: None | Elem.A1 | Elem.A2 = field(
+    a1_or_a2: Elem.A1 | Elem.A2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -41,7 +41,7 @@ class Elem(B):
 
     @dataclass(kw_only=True)
     class A1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -51,7 +51,7 @@ class Elem(B):
 
     @dataclass(kw_only=True)
     class A2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

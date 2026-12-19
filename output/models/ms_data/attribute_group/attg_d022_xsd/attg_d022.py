@@ -8,13 +8,13 @@ class Doc:
     class Meta:
         name = "doc"
 
-    att1: None | str = field(
+    att1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    foo: None | int = field(
+    foo: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

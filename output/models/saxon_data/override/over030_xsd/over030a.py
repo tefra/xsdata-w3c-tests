@@ -11,20 +11,20 @@ class InlineType:
     class Meta:
         name = "inline.type"
 
-    role: None | object = field(
+    role: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -79,7 +79,7 @@ class Xsdextra:
         name = "xsdextra"
         namespace = "http://example.org/ns/document"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -142,20 +142,20 @@ class ParaType:
     class Meta:
         name = "para.type"
 
-    role: None | object = field(
+    role: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -222,7 +222,7 @@ class Blockquote:
         name = "blockquote"
         namespace = "http://example.org/ns/document"
 
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -233,20 +233,20 @@ class Blockquote:
             "type": "Element",
         }
     )
-    role: None | object = field(
+    role: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -266,7 +266,7 @@ class Doc:
             "type": "Element",
         }
     )
-    xsdextra: None | Xsdextra = field(
+    xsdextra: Xsdextra | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -288,20 +288,20 @@ class Doc:
             ),
         },
     )
-    role: None | object = field(
+    role: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

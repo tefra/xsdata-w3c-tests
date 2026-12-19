@@ -26,7 +26,7 @@ class FooType:
     @dataclass(kw_only=True)
     class Foo:
         value: str = field()
-        attr_test: None | BuildNotation = field(
+        attr_test: BuildNotation | None = field(
             default=None,
             metadata={
                 "name": "attrTest",

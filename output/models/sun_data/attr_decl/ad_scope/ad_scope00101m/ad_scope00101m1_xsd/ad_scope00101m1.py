@@ -18,7 +18,7 @@ class ElementWithAttr:
             "namespace": "AttrDecl/scope",
         }
     )
-    price: None | Decimal = field(
+    price: Decimal | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -32,7 +32,7 @@ class Root:
         name = "root"
         namespace = "AttrDecl/scope"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

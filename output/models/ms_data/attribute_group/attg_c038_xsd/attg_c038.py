@@ -8,37 +8,37 @@ class Test:
     class Meta:
         name = "test"
 
-    att: None | int = field(
+    att: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att1: None | str = field(
+    att1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    att2: None | str = field(
+    att2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    foo1: None | int = field(
+    foo1: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    foo2: None | str = field(
+    foo2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    ext_foo: None | int = field(
+    ext_foo: int | None = field(
         default=None,
         metadata={
             "name": "extFoo",

@@ -9,14 +9,14 @@ class Ct1:
     class Meta:
         name = "ct1"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",
         },
     )
-    element1: None | object = field(
+    element1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -29,13 +29,13 @@ class Ct2:
     class Meta:
         name = "ct2"
 
-    element1: None | object = field(
+    element1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -72,7 +72,7 @@ class Ct3:
 
     @dataclass(kw_only=True)
     class Element1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -108,7 +108,7 @@ class Ct4:
 
     @dataclass(kw_only=True)
     class Element1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -121,7 +121,7 @@ class Ct5:
     class Meta:
         name = "ct5"
 
-    element1: None | object = field(
+    element1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -142,7 +142,7 @@ class Ct6:
     class Meta:
         name = "ct6"
 
-    element1: None | object = field(
+    element1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -163,7 +163,7 @@ class Element1:
     class Meta:
         name = "element1"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -177,7 +177,7 @@ class Element2:
     class Meta:
         name = "element2"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -191,7 +191,7 @@ class Element3:
     class Meta:
         name = "element3"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

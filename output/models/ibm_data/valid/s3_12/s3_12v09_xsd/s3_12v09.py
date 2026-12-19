@@ -21,14 +21,14 @@ class AddressType:
     class Meta:
         name = "addressType"
 
-    type_value: None | AddressTypeType = field(
+    type_value: AddressTypeType | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    country: None | CountryType = field(
+    country: CountryType | None = field(
         default=None,
         metadata={
             "type": "Attribute",

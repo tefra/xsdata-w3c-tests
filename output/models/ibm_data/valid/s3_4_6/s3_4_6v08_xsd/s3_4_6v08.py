@@ -16,7 +16,7 @@ class CmplxBase:
             "namespace": "",
         }
     )
-    element2: None | int = field(
+    element2: int | None = field(
         default=None,
         metadata={
             "type": "Element",

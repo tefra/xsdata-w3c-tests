@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 
 @dataclass(kw_only=True)
 class ProductType:
-    child1: None | object = field(
+    child1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -16,7 +16,7 @@ class ProductType:
 
 @dataclass(kw_only=True)
 class ExtendedProductType(ProductType):
-    child2: None | object = field(
+    child2: object | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 
 @dataclass(kw_only=True)
 class Regex:
-    att: None | str = field(
+    att: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

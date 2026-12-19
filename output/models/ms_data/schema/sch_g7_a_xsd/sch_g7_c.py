@@ -30,7 +30,7 @@ class Foo:
         name = "foo"
         namespace = "ns-c"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

@@ -28,7 +28,7 @@ class RootType:
     class Meta:
         name = "rootType"
 
-    elem2_or_elem1: None | Elem2 | Elem1 = field(
+    elem2_or_elem1: Elem2 | Elem1 | None = field(
         default=None,
         metadata={
             "type": "Elements",

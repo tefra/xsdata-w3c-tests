@@ -11,31 +11,31 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    a1: None | object = field(
+    a1: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    a2: None | object = field(
+    a2: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    a5: None | object = field(
+    a5: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    a4: None | object = field(
+    a4: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    a3: None | object = field(
+    a3: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -49,7 +49,7 @@ class Foo:
         name = "foo"
         namespace = "http://xsdtesting"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

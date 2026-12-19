@@ -8,7 +8,7 @@ class AnyAttr:
     class Meta:
         name = "anyAttr"
 
-    id1: None | str = field(
+    id1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

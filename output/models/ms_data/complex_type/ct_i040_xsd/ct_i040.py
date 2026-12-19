@@ -23,7 +23,7 @@ class FooType:
             "namespace": "",
         }
     )
-    foo_ele3: None | bool = field(
+    foo_ele3: bool | None = field(
         default=None,
         metadata={
             "name": "fooEle3",

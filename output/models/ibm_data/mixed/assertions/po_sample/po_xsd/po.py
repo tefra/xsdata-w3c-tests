@@ -16,30 +16,21 @@ class Address:
     class Meta:
         name = "ADDRESS"
 
-    street1: None | str = field(
+    street1: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    street2: None | str = field(
+    street2: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    city: None | str = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "",
-            "min_length": 3,
-            "max_length": 30,
-        },
-    )
-    zipcode: None | str = field(
+    city: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -48,7 +39,7 @@ class Address:
             "max_length": 30,
         },
     )
-    state: None | str = field(
+    zipcode: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -57,7 +48,16 @@ class Address:
             "max_length": 30,
         },
     )
-    country: None | str = field(
+    state: str | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "",
+            "min_length": 3,
+            "max_length": 30,
+        },
+    )
+    country: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -173,7 +173,7 @@ class Order1(PoBusinessRules):
         metadata={
             "type": "Element",
             "namespace": "",
-            "min_inclusive": Decimal("0"),
+            "min_inclusive": Decimal(0),
         }
     )
     bill_amount: Decimal = field(
@@ -181,7 +181,7 @@ class Order1(PoBusinessRules):
             "name": "bill-amount",
             "type": "Element",
             "namespace": "",
-            "min_inclusive": Decimal("0"),
+            "min_inclusive": Decimal(0),
         }
     )
     currency: str = field(

@@ -30,7 +30,7 @@ class Root:
 
     @dataclass(kw_only=True)
     class Foo:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -40,7 +40,7 @@ class Root:
 
     @dataclass(kw_only=True)
     class Sg:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",

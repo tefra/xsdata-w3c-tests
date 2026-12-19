@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class A:
-    a1_or_a2: None | A.A1 | A.A2 = field(
+    a1_or_a2: A.A1 | A.A2 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -29,7 +29,7 @@ class A:
 
     @dataclass(kw_only=True)
     class A1:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -39,7 +39,7 @@ class A:
 
     @dataclass(kw_only=True)
     class A2:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -54,7 +54,7 @@ class Foo:
         name = "foo"
         namespace = "http://xsdtesting"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",
@@ -69,7 +69,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem1: None | object = field(
+    elem1: object | None = field(
         default=None,
         metadata={
             "type": "Element",

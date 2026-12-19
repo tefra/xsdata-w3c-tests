@@ -44,7 +44,7 @@ class E(B):
     class Meta:
         name = "e"
 
-    e: None | object = field(
+    e: object | None = field(
         default=None,
         metadata={
             "type": "Element",

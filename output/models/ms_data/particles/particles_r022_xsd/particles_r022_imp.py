@@ -2,14 +2,12 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-__NAMESPACE__ = "http://xsdtesting"
-
 
 @dataclass(kw_only=True)
 class ImpElem1:
     class Meta:
         name = "impElem1"
-        namespace = "http://xsdtesting"
+        namespace = ""
 
     any_element: None | object = field(
         default=None,
@@ -24,7 +22,7 @@ class ImpElem1:
 class ImpElem2:
     class Meta:
         name = "impElem2"
-        namespace = "http://xsdtesting"
+        namespace = ""
 
     any_element: None | object = field(
         default=None,

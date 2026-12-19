@@ -2,20 +2,40 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-__NAMESPACE__ = "http://xsdtesting"
+
+@dataclass(kw_only=True)
+class B:
+    class Meta:
+        namespace = ""
+
+    any_element: None | object = field(
+        default=None,
+        metadata={
+            "type": "Wildcard",
+            "namespace": "##any",
+        },
+    )
+    e2: list[object] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "min_occurs": 1,
+            "max_occurs": 5,
+        },
+    )
 
 
 @dataclass(kw_only=True)
 class ExtRefType:
     class Meta:
         name = "extRefType"
+        namespace = ""
 
     imp_e1: None | object = field(
         default=None,
         metadata={
             "name": "impE1",
             "type": "Element",
-            "namespace": "",
         },
     )
     imp_e2: None | object = field(
@@ -23,7 +43,6 @@ class ExtRefType:
         metadata={
             "name": "impE2",
             "type": "Element",
-            "namespace": "",
         },
     )
     imp_a1: None | object = field(
@@ -39,7 +58,7 @@ class ExtRefType:
 class ImpElem1:
     class Meta:
         name = "impElem1"
-        namespace = "http://xsdtesting"
+        namespace = ""
 
     any_element: None | object = field(
         default=None,
@@ -54,4 +73,4 @@ class ImpElem1:
 class ImpElem2(ExtRefType):
     class Meta:
         name = "impElem2"
-        namespace = "http://xsdtesting"
+        namespace = ""

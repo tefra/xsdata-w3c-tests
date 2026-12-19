@@ -1,5 +1,5 @@
 from output.models.ms_data.particles.particles_ju001_xsd.particles_ju001 import (
-    B as B,
+    B as ParticlesJu001B,
 )
 from output.models.ms_data.particles.particles_ju001_xsd.particles_ju001 import (
     Doc,
@@ -15,7 +15,7 @@ from output.models.ms_data.particles.particles_ju001_xsd.particles_ju001_imp imp
 )
 
 __all__ = [
-    "B",
+    "ParticlesJu001B",
     "R",
     "Doc",
     "ImpB",

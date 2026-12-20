@@ -19,3 +19,8 @@ run = "pytest -n auto --mode build"
 description = "Run all tests"
 alias = "t"
 run = "pytest -n auto --mode xsd tests --save-output --runxfail"
+
+[tasks.models]
+description = "Regenerate the test suite models from w3c/common/xsts.xsd"
+alias = "m"
+run = "xsdata generate w3c/common/xsts.xsd --package models"

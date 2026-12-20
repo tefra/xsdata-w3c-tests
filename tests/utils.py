@@ -60,7 +60,7 @@ def assert_bindings(
 
     clazz = import_class(package, class_name)
 
-    models_package = None
+    models_package = filters.package_name(package)
     if clazz is not None:
         levels = package.count(".")
         models_package = ".".join(clazz.__module__.split(".")[: levels + 1])

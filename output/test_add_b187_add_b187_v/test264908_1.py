@@ -1,6 +1,11 @@
-from output.models.ms_data.additional.fixed1_xsd.fixed1 import Doc
+from output.models.ms_data.additional.test264908_1_xsd.test264908_1 import T
+from xsdata.formats.dataclass.models.generics import DerivedElement
 
 
-obj = Doc(
-
+obj = DerivedElement(
+    qname='doc',
+    value=T(
+        blah='a'
+    ),
+    type='t'
 )

@@ -6,10 +6,10 @@ from xsdata.models.datatype import XmlDate
 obj = Doc(
     temp=[
         Temp(
-            d=XmlDate(2008, 7, 1)
+            event=XmlDate(2008, 7, 1)
         ),
         Temp(
-            d=XmlDate(2010, 11, 17, 0)
+            event=XmlDate(2010, 11, 17, 0)
         ),
     ]
 )

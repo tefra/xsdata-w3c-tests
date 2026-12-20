@@ -3,7 +3,7 @@ from output.models.ibm_data.mixed.target_namespace.tns4_xsd.tns4_imp import A
 
 
 obj = X(
-    a=[
+    y=[
         A(
             value=1
         ),

@@ -13,10 +13,11 @@ class X:
         name = "x"
         namespace = "http://test1"
 
-    a: list[A] = field(
+    y: list[A] = field(
         default_factory=list,
         metadata={
             "wrapper": "y",
+            "name": "a",
             "type": "Element",
             "namespace": "http://test2",
             "min_occurs": 1,

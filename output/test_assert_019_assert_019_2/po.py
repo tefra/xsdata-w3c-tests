@@ -29,7 +29,7 @@ obj = Order(
 
     ),
     email='jimmy.nice@jimmy.org',
-    item=[
+    items=[
         LongItemDefn(
             quantity=1,
             price=Decimal('88.10'),

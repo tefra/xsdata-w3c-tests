@@ -22,9 +22,10 @@ class DatedEvent:
     class Meta:
         name = "datedEvent"
 
-    d: XmlDate = field(
+    event: XmlDate = field(
         metadata={
             "wrapper": "event",
+            "name": "d",
             "type": "Element",
         }
     )

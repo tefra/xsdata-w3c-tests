@@ -21,33 +21,17 @@ class Elem1:
 
 
 @dataclass(kw_only=True)
-class Elem2:
+class Elem2(Elem1):
     class Meta:
         name = "elem2"
         namespace = "http://xsdtesting"
 
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
 
 @dataclass(kw_only=True)
-class Elem3:
+class Elem3(Elem1):
     class Meta:
         name = "elem3"
         namespace = "http://xsdtesting"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
 
 
 @dataclass(kw_only=True)

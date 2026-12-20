@@ -35,20 +35,6 @@ class Ca:
 
 
 @dataclass(kw_only=True)
-class Sa:
-    class Meta:
-        name = "sa"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
-
-@dataclass(kw_only=True)
 class Test4:
     class Meta:
         name = "test4"
@@ -121,6 +107,12 @@ class Test3:
         name = "test3"
 
     value: A = field()
+
+
+@dataclass(kw_only=True)
+class Sa(Test):
+    class Meta:
+        name = "sa"
 
 
 @dataclass(kw_only=True)

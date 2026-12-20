@@ -27,20 +27,6 @@ class Ca:
 
 
 @dataclass(kw_only=True)
-class SA:
-    class Meta:
-        name = "s-a"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
-
-@dataclass(kw_only=True)
 class Test:
     class Meta:
         name = "test"
@@ -102,6 +88,12 @@ class RCa(Ca):
             "max_occurs": 2,
         },
     )
+
+
+@dataclass(kw_only=True)
+class SA(Test):
+    class Meta:
+        name = "s-a"
 
 
 @dataclass(kw_only=True)

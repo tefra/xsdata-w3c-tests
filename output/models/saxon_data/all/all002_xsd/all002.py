@@ -4,34 +4,6 @@ from dataclasses import dataclass, field
 
 
 @dataclass(kw_only=True)
-class C1:
-    class Meta:
-        name = "C"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
-
-@dataclass(kw_only=True)
-class D1:
-    class Meta:
-        name = "D"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
-
-@dataclass(kw_only=True)
 class C2:
     class Meta:
         name = "c"
@@ -57,6 +29,18 @@ class D2:
             "namespace": "##any",
         },
     )
+
+
+@dataclass(kw_only=True)
+class C1(C2):
+    class Meta:
+        name = "C"
+
+
+@dataclass(kw_only=True)
+class D1(D2):
+    class Meta:
+        name = "D"
 
 
 @dataclass(kw_only=True)

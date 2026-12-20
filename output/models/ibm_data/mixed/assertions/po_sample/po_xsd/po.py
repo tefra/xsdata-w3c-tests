@@ -160,10 +160,11 @@ class Order1(PoBusinessRules):
             "pattern": r".*@.*\..*",
         }
     )
-    item: list[Item | ShortItemDefn | LongItemDefn] = field(
+    items: list[Item | ShortItemDefn | LongItemDefn] = field(
         default_factory=list,
         metadata={
             "wrapper": "items",
+            "name": "item",
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,

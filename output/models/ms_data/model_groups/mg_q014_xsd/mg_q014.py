@@ -21,16 +21,16 @@ class Foo:
     class Meta:
         name = "foo"
 
-    e1_element: str = field(
+    e1: str = field(
         metadata={
-            "name": "e1",
             "type": "Element",
             "namespace": "",
         }
     )
-    e1: str = field(
+    e2: str = field(
         metadata={
             "wrapper": "e2",
+            "name": "e1",
             "type": "Element",
             "namespace": "",
         }

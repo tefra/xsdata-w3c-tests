@@ -8,10 +8,11 @@ class Bar:
     class Meta:
         name = "bar"
 
-    e1: object | None = field(
+    child: object | None = field(
         default=None,
         metadata={
             "wrapper": "child",
+            "name": "e1",
             "type": "Element",
             "namespace": "",
         },

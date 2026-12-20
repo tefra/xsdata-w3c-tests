@@ -21,7 +21,7 @@ obj = Root(
         ]
     ),
     a_or_a=A1(
-
+        value=''
     ),
     b='',
     c=''

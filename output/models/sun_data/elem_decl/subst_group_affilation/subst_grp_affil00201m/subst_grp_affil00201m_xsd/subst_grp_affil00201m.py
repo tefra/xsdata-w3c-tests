@@ -6,34 +6,6 @@ __NAMESPACE__ = "ElemDecl/substGroupAffilation"
 
 
 @dataclass(kw_only=True)
-class Element:
-    class Meta:
-        namespace = "ElemDecl/substGroupAffilation"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
-
-@dataclass(kw_only=True)
-class SuperElement:
-    class Meta:
-        namespace = "ElemDecl/substGroupAffilation"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
-
-@dataclass(kw_only=True)
 class SuperSuperElement:
     class Meta:
         namespace = "ElemDecl/substGroupAffilation"
@@ -45,6 +17,18 @@ class SuperSuperElement:
             "namespace": "##any",
         },
     )
+
+
+@dataclass(kw_only=True)
+class SuperElement(SuperSuperElement):
+    class Meta:
+        namespace = "ElemDecl/substGroupAffilation"
+
+
+@dataclass(kw_only=True)
+class Element(SuperElement):
+    class Meta:
+        namespace = "ElemDecl/substGroupAffilation"
 
 
 @dataclass(kw_only=True)

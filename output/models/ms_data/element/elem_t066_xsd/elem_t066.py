@@ -40,20 +40,6 @@ class RA(Enum):
 
 
 @dataclass(kw_only=True)
-class Sa3:
-    class Meta:
-        name = "sa3"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
-
-@dataclass(kw_only=True)
 class EA:
     class Meta:
         name = "E-A"
@@ -152,6 +138,12 @@ class Test5(Ca):
 class Sa2(EA):
     class Meta:
         name = "sa2"
+
+
+@dataclass(kw_only=True)
+class Sa3(Test1):
+    class Meta:
+        name = "sa3"
 
 
 @dataclass(kw_only=True)

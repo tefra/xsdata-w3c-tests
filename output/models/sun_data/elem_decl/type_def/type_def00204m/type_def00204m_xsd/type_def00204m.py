@@ -14,15 +14,7 @@ class Head:
 
 
 @dataclass(kw_only=True)
-class Root:
+class Root(Head):
     class Meta:
         name = "root"
         namespace = "ElemDecl/typeDef"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )

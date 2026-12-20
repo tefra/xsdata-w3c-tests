@@ -15,21 +15,6 @@ class E:
 
 
 @dataclass(kw_only=True)
-class E1:
-    class Meta:
-        name = "e1"
-        namespace = "http://www.w3.org/XML/2008/xsdl-exx/ns1"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
-
-@dataclass(kw_only=True)
 class T:
     e_or_e1: E | str | None = field(
         default=None,
@@ -49,6 +34,13 @@ class T:
             ),
         },
     )
+
+
+@dataclass(kw_only=True)
+class E1(E):
+    class Meta:
+        name = "e1"
+        namespace = "http://www.w3.org/XML/2008/xsdl-exx/ns1"
 
 
 @dataclass(kw_only=True)

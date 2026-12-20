@@ -9,7 +9,7 @@ obj = Root(
     ),
     any_element=[
         A1(
-
+            value=''
         ),
     ]
 )

@@ -4,25 +4,17 @@ from dataclasses import dataclass, field
 
 
 @dataclass(kw_only=True)
-class A1:
-    class Meta:
-        name = "A"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
-
-@dataclass(kw_only=True)
 class A2:
     class Meta:
         name = "a"
 
     value: str = field()
+
+
+@dataclass(kw_only=True)
+class A1(A2):
+    class Meta:
+        name = "A"
 
 
 @dataclass(kw_only=True)

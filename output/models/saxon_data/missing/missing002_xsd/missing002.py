@@ -8,14 +8,6 @@ class Bad:
     class Meta:
         name = "bad"
 
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
-
 
 @dataclass(kw_only=True)
 class Good:

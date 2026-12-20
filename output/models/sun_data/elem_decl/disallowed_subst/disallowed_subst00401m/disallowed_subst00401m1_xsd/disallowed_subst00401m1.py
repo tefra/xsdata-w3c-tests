@@ -20,31 +20,15 @@ class Head:
 
 
 @dataclass(kw_only=True)
-class Member1:
+class Member1(Head):
     class Meta:
         namespace = "ElemDecl/disallowedSubst"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
 
 
 @dataclass(kw_only=True)
-class Member2:
+class Member2(Member1):
     class Meta:
         namespace = "ElemDecl/disallowedSubst"
-
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-        },
-    )
 
 
 @dataclass(kw_only=True)

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from decimal import Decimal
-from enum import Enum
+from enum import StrEnum
 
 from xsdata.models.datatype import XmlDate
 
@@ -18,7 +18,7 @@ class Appinfo:
         name = "appinfo"
         namespace = "http://www.w3.org/XML/2004/xml-schema-test-suite/"
 
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -41,7 +41,7 @@ class Appinfo:
     )
 
 
-class ExpectedOutcome(Enum):
+class ExpectedOutcome(StrEnum):
     """
     <div> <p> Enumerates the possible values for the prescribed outcome of
     a test.
@@ -115,7 +115,7 @@ class ExpectedOutcome(Enum):
     INVALID_LATENT = "invalid-latent"
 
 
-class KnownToken(Enum):
+class KnownToken(StrEnum):
     """
     <div> <p>Tokens to denote well-known (i.e. documented) versions,
     features, or implementation-defined behaviors, of XSD.</p> <p>The
@@ -148,7 +148,7 @@ class KnownToken(Enum):
     COMMENTS_AND_PIS_INCLUDED = "comments-and-PIs-included"
 
 
-class SchemaDocumentRefRole(Enum):
+class SchemaDocumentRefRole(StrEnum):
     PRINCIPAL = "principal"
     IMPORTED = "imported"
     INCLUDED = "included"
@@ -156,7 +156,7 @@ class SchemaDocumentRefRole(Enum):
     OVERRIDDEN = "overridden"
 
 
-class Status(Enum):
+class Status(StrEnum):
     SUBMITTED = "submitted"
     ACCEPTED = "accepted"
     STABLE = "stable"
@@ -165,7 +165,7 @@ class Status(Enum):
     DISPUTED_SPEC = "disputed-spec"
 
 
-class TestOutcome(Enum):
+class TestOutcome(StrEnum):
     """
     <div> <p> Enumerates the possible outcomes of running a test.
 
@@ -212,7 +212,7 @@ class TestOutcome(Enum):
     RUNTIME_SCHEMA_ERROR = "runtime-schema-error"
 
 
-class TestSuiteResultsPublicationPermission(Enum):
+class TestSuiteResultsPublicationPermission(StrEnum):
     W3_C_MEMBERS = "W3C members"
     PUBLIC = "public"
 
@@ -223,13 +223,13 @@ class Documentation:
         name = "documentation"
         namespace = "http://www.w3.org/XML/2004/xml-schema-test-suite/"
 
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -382,7 +382,7 @@ class Ref:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -420,7 +420,7 @@ class StatusEntry:
             "type": "Attribute",
         }
     )
-    bugzilla: None | str = field(
+    bugzilla: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -500,7 +500,7 @@ class TestResult:
             "type": "Attribute",
         }
     )
-    normalized_load: None | Decimal = field(
+    normalized_load: Decimal | None = field(
         default=None,
         metadata={
             "name": "normalizedLoad",
@@ -588,7 +588,7 @@ class SchemaDocumentRef(Ref):
     class Meta:
         name = "schemaDocumentRef"
 
-    role: None | SchemaDocumentRefRole = field(
+    role: SchemaDocumentRefRole | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -668,7 +668,7 @@ class TestSuiteResults:
             "type": "Attribute",
         }
     )
-    publication_permission: None | TestSuiteResultsPublicationPermission = (
+    publication_permission: TestSuiteResultsPublicationPermission | None = (
         field(
             default=None,
             metadata={
@@ -761,7 +761,7 @@ class InstanceTest:
             "type": "Element",
         },
     )
-    current: None | Current = field(
+    current: Current | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -971,7 +971,7 @@ class SchemaTest:
             "type": "Element",
         },
     )
-    current: None | Current = field(
+    current: Current | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1083,7 +1083,7 @@ class TestGroup:
             "type": "Element",
         },
     )
-    schema_test: None | SchemaTest = field(
+    schema_test: SchemaTest | None = field(
         default=None,
         metadata={
             "name": "schemaTest",

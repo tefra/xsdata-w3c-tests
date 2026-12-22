@@ -70,7 +70,11 @@ def assert_bindings(
     schema_path = w3c.joinpath(schema)
     context = XmlContext(class_type=output_format, models_package=models_package)
     parser = XmlParser(context=context)
-    obj = parser.from_path(instance_path, clazz, ns_map)
+    try:
+        obj = parser.from_path(instance_path, clazz, ns_map)
+    except Exception:
+        skip_invalid(get_validator(schema_path, version), instance_path)
+        raise
 
     save_path = None
     if save_output:
@@ -102,7 +106,7 @@ def assert_xml_bindings(
 
     schema_validator = get_validator(schema_path, version)
     if schema_validator is None:
-        pytest.skip("Schema validator failed on parsing definition")
+        skip_invalid(schema_validator, instance_path)
 
     try:
         xsdata_xml = XmlSerializer(context=context, config=config).render(obj, ns_map)
@@ -113,13 +117,20 @@ def assert_xml_bindings(
 
         return assert_valid(schema_validator, xsdata_xml)
     except Exception:
-        try:
-            original_tree = etree.parse(str(instance_path))
-            assert_valid(schema_validator, original_tree)
-        except Exception:  # noqa: BLE001
-            pytest.skip("Original instance failed to validate!")
-
+        skip_invalid(schema_validator, instance_path)
         raise
+
+
+def skip_invalid(validator: Any, instance_path: Path):
+    """Skip the test if the original schema or instance is invalid."""
+    __tracebackhide__ = True
+    if validator is None:
+        pytest.skip("Schema validator failed on parsing definition")
+
+    try:
+        assert_valid(validator, etree.parse(str(instance_path)))
+    except Exception:  # noqa: BLE001
+        pytest.skip("Original instance failed to validate!")
 
 
 def assert_valid(validator, tree):

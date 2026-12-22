@@ -14,6 +14,11 @@ def test_ipo6_ipo_1(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "boeingData/ipo6/address.xsd",
+            "boeingData/ipo6/itematt.xsd",
+            "boeingData/ipo6/extend.xsd",
+        ),
     )
 
 
@@ -30,6 +35,11 @@ def test_ipo6_ipo_2(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "boeingData/ipo6/address.xsd",
+            "boeingData/ipo6/itematt.xsd",
+            "boeingData/ipo6/extend.xsd",
+        ),
     )
 
 
@@ -46,6 +56,10 @@ def test_ipo5_ipo_1(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "boeingData/ipo5/address.xsd",
+            "boeingData/ipo5/itematt.xsd",
+        ),
     )
 
 
@@ -62,6 +76,10 @@ def test_ipo5_ipo_2(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "boeingData/ipo5/address.xsd",
+            "boeingData/ipo5/itematt.xsd",
+        ),
     )
 
 
@@ -78,6 +96,10 @@ def test_ipo4_ipo_1(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "boeingData/ipo4/address.xsd",
+            "boeingData/ipo4/itematt.xsd",
+        ),
     )
 
 
@@ -94,6 +116,10 @@ def test_ipo4_ipo_2(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "boeingData/ipo4/address.xsd",
+            "boeingData/ipo4/itematt.xsd",
+        ),
     )
 
 
@@ -110,6 +136,10 @@ def test_ipo3_ipo_1(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "boeingData/ipo3/address.xsd",
+            "boeingData/ipo3/itematt.xsd",
+        ),
     )
 
 
@@ -126,6 +156,10 @@ def test_ipo3_ipo_2(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "boeingData/ipo3/address.xsd",
+            "boeingData/ipo3/itematt.xsd",
+        ),
     )
 
 
@@ -142,6 +176,9 @@ def test_ipo2_ipo_1(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "boeingData/ipo2/address.xsd",
+        ),
     )
 
 
@@ -158,6 +195,9 @@ def test_ipo2_ipo_2(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "boeingData/ipo2/address.xsd",
+        ),
     )
 
 

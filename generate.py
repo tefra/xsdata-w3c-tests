@@ -41,7 +41,7 @@ def test_{name}(mode, save_output, output_format):
         mode=mode,
         save_output=save_output,
         output_format=output_format,
-        structure_style="{test.structure_style}",
+        structure_style="{test.structure_style}",{extra_schemas}
     )
 """
 
@@ -63,6 +63,7 @@ class TestCase(NamedTuple):
     instance_path: str
     class_name: str
     structure_style: str
+    extra_schemas: list[str]
 
 
 def generate():
@@ -124,7 +125,19 @@ def render_test_cases(test_file, cases: list[TestCase]) -> str:
             markers.insert(0, "")
 
         decorators = "\n".join(markers)
-        output.append(test_case_tpl.format(name=name, decorators=decorators, test=case))
+        extra_schemas = ""
+        if case.extra_schemas:
+            paths = "".join(f'            "{path}",\n' for path in case.extra_schemas)
+            extra_schemas = f"\n        extra_schemas=(\n{paths}        ),"
+
+        output.append(
+            test_case_tpl.format(
+                name=name,
+                decorators=decorators,
+                test=case,
+                extra_schemas=extra_schemas,
+            )
+        )
 
     return test_module_tpl.format("\n".join(output))
 
@@ -146,6 +159,7 @@ def make_test_cases(path: Path, group: TestGroup):
     schema_href = None
     schema_is_valid = False
     schema_versions = []
+    extra_schemas = []
 
     if (
         group.schema_test
@@ -165,6 +179,11 @@ def make_test_cases(path: Path, group: TestGroup):
 
         schema_is_valid = schema_validity.validity == ExpectedOutcome.VALID
         schema_versions = schema_validity.version
+        extra_schemas = [
+            str(path.joinpath(doc.href).resolve().relative_to(w3c))
+            for doc in group.schema_test.schema_document
+            if doc.href and doc.href != schema_doc
+        ]
 
     schema_name = text.snake_case(group.name)
     documentation = make_docstring(group)
@@ -198,6 +217,7 @@ def make_test_cases(path: Path, group: TestGroup):
                 instance_path=str(instance_href),
                 class_name=class_name,
                 structure_style=structure_style,
+                extra_schemas=extra_schemas,
             )
 
 

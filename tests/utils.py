@@ -41,6 +41,7 @@ def assert_bindings(
     save_output: bool,
     output_format: str,
     structure_style: str,
+    extra_schemas: tuple[str, ...] = (),
 ):
     __tracebackhide__ = True
 
@@ -67,13 +68,13 @@ def assert_bindings(
 
     ns_map: dict[str | None, str] = {}
     instance_path = w3c.joinpath(instance)
-    schema_path = w3c.joinpath(schema)
+    schema_paths = tuple(w3c.joinpath(path) for path in (schema, *extra_schemas))
     context = XmlContext(class_type=output_format, models_package=models_package)
     parser = XmlParser(context=context)
     try:
         obj = parser.from_path(instance_path, clazz, ns_map)
     except Exception:
-        skip_invalid(get_validator(schema_path, version), instance_path)
+        skip_invalid(get_validator(schema_paths, version), instance_path)
         raise
 
     save_path = None
@@ -86,7 +87,7 @@ def assert_bindings(
         context,
         obj,
         ns_map,
-        schema_path,
+        schema_paths,
         instance_path,
         save_path,
         version,
@@ -97,14 +98,14 @@ def assert_xml_bindings(
     context: XmlContext,
     obj: Any,
     ns_map: dict[str | None, str],
-    schema_path: Path,
+    schema_paths: tuple[Path, ...],
     instance_path: Path,
     save_path: Path | None,
     version: str,
 ):
     __tracebackhide__ = True
 
-    schema_validator = get_validator(schema_path, version)
+    schema_validator = get_validator(schema_paths, version)
     if schema_validator is None:
         skip_invalid(schema_validator, instance_path)
 
@@ -198,16 +199,17 @@ def generate_models(
 
 
 @functools.lru_cache(maxsize=5)
-def get_validator(path: Path, version: str):
-    return initialize_validator(path, version)
+def get_validator(paths: tuple[Path, ...], version: str):
+    return initialize_validator(paths, version)
 
 
-def initialize_validator(path: Path, version: str):
+def initialize_validator(paths: tuple[Path, ...], version: str):
     try:
         __tracebackhide__ = True
+        sources = [str(path) for path in paths]
         if version == "1.1":
-            return xmlschema.XMLSchema11(str(path))
+            return xmlschema.XMLSchema11(sources)
         else:
-            return xmlschema.XMLSchema10(str(path))
+            return xmlschema.XMLSchema10(sources)
     except Exception:  # noqa: BLE001
         return None

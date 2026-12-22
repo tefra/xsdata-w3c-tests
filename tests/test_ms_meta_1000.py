@@ -1099,6 +1099,9 @@ def test_add_b140_add_b140_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/additional/test78000b.xsd",
+        ),
     )
 
 
@@ -1150,6 +1153,9 @@ def test_add_b132_add_b132_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="single-package",
+        extra_schemas=(
+            "msData/additional/test66745_b.xsd",
+        ),
     )
 
 
@@ -1509,6 +1515,9 @@ def test_add_b040_add_b040_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/additional/test72049_b.xsd",
+        ),
     )
 
 
@@ -1772,6 +1781,9 @@ def test_attg_d025_attg_d025_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/attributeGroup/attgD025a.xsd",
+        ),
     )
 
 
@@ -1791,6 +1803,9 @@ def test_attg_d022_attg_d022_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/attributeGroup/attgD022a.xsd",
+        ),
     )
 
 
@@ -1809,6 +1824,9 @@ def test_attg_d021_attg_d021_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/attributeGroup/attgD021a.xsd",
+        ),
     )
 
 
@@ -1827,6 +1845,9 @@ def test_attg_d020_attg_d020_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/attributeGroup/attgD020a.xsd",
+        ),
     )
 
 
@@ -1844,6 +1865,9 @@ def test_attg_d019_attg_d019_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/attributeGroup/attgD019a.xsd",
+        ),
     )
 
 
@@ -3527,6 +3551,9 @@ def test_ct_z007_ct_z007_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="single-package",
+        extra_schemas=(
+            "msData/complexType/ctZ007_b.xsd",
+        ),
     )
 
 

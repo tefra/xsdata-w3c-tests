@@ -10829,6 +10829,9 @@ def test_notat_h001v_notat_h001v_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/notations/notatH001a.xsd",
+        ),
     )
 
 
@@ -12427,6 +12430,9 @@ def test_particles_ob060_particles_ob060_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb060c.xsd",
+        ),
     )
 
 
@@ -12447,6 +12453,9 @@ def test_particles_ob059_particles_ob059_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb059b.xsd",
+        ),
     )
 
 
@@ -12467,6 +12476,10 @@ def test_particles_ob057_particles_ob057_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb057a.xsd",
+            "msData/particles/particlesOb057c.xsd",
+        ),
     )
 
 
@@ -12526,6 +12539,9 @@ def test_particles_ob054_particles_ob054_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb054b.xsd",
+        ),
     )
 
 
@@ -12565,6 +12581,9 @@ def test_particles_ob052_particles_ob052_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb052a.xsd",
+        ),
     )
 
 
@@ -12585,6 +12604,10 @@ def test_particles_ob048_particles_ob048_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb048b.xsd",
+            "msData/particles/particlesOb048c.xsd",
+        ),
     )
 
 
@@ -12605,6 +12628,10 @@ def test_particles_ob047_particles_ob047_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb047b.xsd",
+            "msData/particles/particlesOb047c.xsd",
+        ),
     )
 
 
@@ -12625,6 +12652,10 @@ def test_particles_ob042_particles_ob042_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb042b.xsd",
+            "msData/particles/particlesOb042c.xsd",
+        ),
     )
 
 
@@ -12664,6 +12695,9 @@ def test_particles_ob022_particles_ob022_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb022a.xsd",
+        ),
     )
 
 
@@ -12684,6 +12718,9 @@ def test_particles_ob015_particles_ob015_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb015b.xsd",
+        ),
     )
 
 
@@ -12704,6 +12741,9 @@ def test_particles_ob012_particles_ob012_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb012b.xsd",
+        ),
     )
 
 
@@ -12724,6 +12764,9 @@ def test_particles_ob007_particles_ob007_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb007b.xsd",
+        ),
     )
 
 
@@ -12744,6 +12787,10 @@ def test_particles_ob006_particles_ob006_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb006b.xsd",
+            "msData/particles/particlesOb006c.xsd",
+        ),
     )
 
 
@@ -12783,6 +12830,9 @@ def test_particles_ob003_particles_ob003_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/particles/particlesOb003b.xsd",
+        ),
     )
 
 

@@ -227,7 +227,8 @@ def make_docstring(group: TestGroup) -> str:
         if element
     )
 
-    documentation = "\n".join(textwrap.wrap(" ".join(raw.split())))
+    lines = textwrap.wrap(" ".join(raw.split()))
+    documentation = "\n".join(line.rstrip() for line in lines)
     if documentation:
         raw = "r" if documentation.find("\\") > -1 else ""
         return textwrap.indent(f'{raw}"""\n{documentation}\n"""', "    ")

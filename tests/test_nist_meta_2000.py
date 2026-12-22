@@ -10634,7 +10634,7 @@ def test_list_token_pattern_2_nistxml_sv_iv_list_token_pattern_3_1(mode, save_ou
     Z]{2}_12210 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_10273 \d{1,5}_([A-Z][a-
     z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_15228-1341 \d{1,5
-    }_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_19382 
+    }_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_19382
     \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_15012-1071 \d{1,5}_([A-Z][a-z]{1,20}_){1}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16723.
@@ -10659,7 +10659,7 @@ def test_list_token_pattern_2_nistxml_sv_iv_list_token_pattern_3_2(mode, save_ou
     Z]{2}_12210 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_10273 \d{1,5}_([A-Z][a-
     z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_15228-1341 \d{1,5
-    }_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_19382 
+    }_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_19382
     \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_15012-1071 \d{1,5}_([A-Z][a-z]{1,20}_){1}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16723.
@@ -10684,7 +10684,7 @@ def test_list_token_pattern_2_nistxml_sv_iv_list_token_pattern_3_3(mode, save_ou
     Z]{2}_12210 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_10273 \d{1,5}_([A-Z][a-
     z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_15228-1341 \d{1,5
-    }_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_19382 
+    }_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_19382
     \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_15012-1071 \d{1,5}_([A-Z][a-z]{1,20}_){1}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16723.
@@ -10709,7 +10709,7 @@ def test_list_token_pattern_2_nistxml_sv_iv_list_token_pattern_3_4(mode, save_ou
     Z]{2}_12210 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_10273 \d{1,5}_([A-Z][a-
     z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_15228-1341 \d{1,5
-    }_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_19382 
+    }_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_19382
     \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_15012-1071 \d{1,5}_([A-Z][a-z]{1,20}_){1}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16723.
@@ -10734,7 +10734,7 @@ def test_list_token_pattern_2_nistxml_sv_iv_list_token_pattern_3_5(mode, save_ou
     Z]{2}_12210 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_10273 \d{1,5}_([A-Z][a-
     z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_15228-1341 \d{1,5
-    }_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_19382 
+    }_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_19382
     \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_15012-1071 \d{1,5}_([A-Z][a-z]{1,20}_){1}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16723.
@@ -10890,7 +10890,7 @@ def test_list_token_pattern_nistxml_sv_iv_list_token_pattern_1_1(mode, save_outp
     r"""
     Type list/token is restricted by facet pattern with value \d{1,5}_([A-
     Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_15685 \d{1,5
-    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_13673 
+    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_13673
     \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_10126 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_12533 \d{1,5}_([A-Z][a-
@@ -10912,7 +10912,7 @@ def test_list_token_pattern_nistxml_sv_iv_list_token_pattern_1_2(mode, save_outp
     r"""
     Type list/token is restricted by facet pattern with value \d{1,5}_([A-
     Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_15685 \d{1,5
-    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_13673 
+    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_13673
     \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_10126 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_12533 \d{1,5}_([A-Z][a-
@@ -10934,7 +10934,7 @@ def test_list_token_pattern_nistxml_sv_iv_list_token_pattern_1_3(mode, save_outp
     r"""
     Type list/token is restricted by facet pattern with value \d{1,5}_([A-
     Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_15685 \d{1,5
-    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_13673 
+    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_13673
     \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_10126 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_12533 \d{1,5}_([A-Z][a-
@@ -10956,7 +10956,7 @@ def test_list_token_pattern_nistxml_sv_iv_list_token_pattern_1_4(mode, save_outp
     r"""
     Type list/token is restricted by facet pattern with value \d{1,5}_([A-
     Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_15685 \d{1,5
-    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_13673 
+    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_13673
     \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_10126 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_12533 \d{1,5}_([A-Z][a-
@@ -10978,7 +10978,7 @@ def test_list_token_pattern_nistxml_sv_iv_list_token_pattern_1_5(mode, save_outp
     r"""
     Type list/token is restricted by facet pattern with value \d{1,5}_([A-
     Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_15685 \d{1,5
-    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_13673 
+    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_13673
     \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_10126 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_12533 \d{1,5}_([A-Z][a-
@@ -12688,7 +12688,7 @@ def test_list_normalized_string_pattern_4_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_14600 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_15165-1290 \d{1,5}_([A-Z][a-
     z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_17813-1396 \d{1,5
-    }_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18970 
+    }_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18970
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_13025 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_15706-1707 \d{1,5}_([A-Z][a-
@@ -12713,7 +12713,7 @@ def test_list_normalized_string_pattern_4_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_14600 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_15165-1290 \d{1,5}_([A-Z][a-
     z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_17813-1396 \d{1,5
-    }_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18970 
+    }_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18970
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_13025 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_15706-1707 \d{1,5}_([A-Z][a-
@@ -12738,7 +12738,7 @@ def test_list_normalized_string_pattern_4_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_14600 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_15165-1290 \d{1,5}_([A-Z][a-
     z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_17813-1396 \d{1,5
-    }_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18970 
+    }_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18970
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_13025 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_15706-1707 \d{1,5}_([A-Z][a-
@@ -12763,7 +12763,7 @@ def test_list_normalized_string_pattern_4_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_14600 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_15165-1290 \d{1,5}_([A-Z][a-
     z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_17813-1396 \d{1,5
-    }_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18970 
+    }_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18970
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_13025 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_15706-1707 \d{1,5}_([A-Z][a-
@@ -12788,7 +12788,7 @@ def test_list_normalized_string_pattern_4_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_14600 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_15165-1290 \d{1,5}_([A-Z][a-
     z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_17813-1396 \d{1,5
-    }_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18970 
+    }_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18970
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_13025 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_15706-1707 \d{1,5}_([A-Z][a-
@@ -12813,7 +12813,7 @@ def test_list_normalized_string_pattern_3_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_17466-1733 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16877 \d{1,5}_([A-Z][a-
     z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_16698-1324 \d{1,5
-    }_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18587 
+    }_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18587
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_10792 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_11619-1091.
@@ -12837,7 +12837,7 @@ def test_list_normalized_string_pattern_3_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_17466-1733 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16877 \d{1,5}_([A-Z][a-
     z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_16698-1324 \d{1,5
-    }_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18587 
+    }_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18587
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_10792 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_11619-1091.
@@ -12861,7 +12861,7 @@ def test_list_normalized_string_pattern_3_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_17466-1733 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16877 \d{1,5}_([A-Z][a-
     z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_16698-1324 \d{1,5
-    }_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18587 
+    }_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18587
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_10792 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_11619-1091.
@@ -12885,7 +12885,7 @@ def test_list_normalized_string_pattern_3_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_17466-1733 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16877 \d{1,5}_([A-Z][a-
     z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_16698-1324 \d{1,5
-    }_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18587 
+    }_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18587
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_10792 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_11619-1091.
@@ -12909,7 +12909,7 @@ def test_list_normalized_string_pattern_3_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_17466-1733 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16877 \d{1,5}_([A-Z][a-
     z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_16698-1324 \d{1,5
-    }_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18587 
+    }_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_18587
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_10792 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_11619-1091.
@@ -12933,7 +12933,7 @@ def test_list_normalized_string_pattern_2_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_12432 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_10161 \d{1,5}_([A-Z][a-
     z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11432-1137 \d{1,5
-    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14004 
+    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14004
     \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_19543-1772 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_16553-1944.
@@ -12957,7 +12957,7 @@ def test_list_normalized_string_pattern_2_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_12432 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_10161 \d{1,5}_([A-Z][a-
     z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11432-1137 \d{1,5
-    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14004 
+    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14004
     \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_19543-1772 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_16553-1944.
@@ -12981,7 +12981,7 @@ def test_list_normalized_string_pattern_2_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_12432 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_10161 \d{1,5}_([A-Z][a-
     z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11432-1137 \d{1,5
-    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14004 
+    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14004
     \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_19543-1772 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_16553-1944.
@@ -13005,7 +13005,7 @@ def test_list_normalized_string_pattern_2_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_12432 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_10161 \d{1,5}_([A-Z][a-
     z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11432-1137 \d{1,5
-    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14004 
+    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14004
     \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_19543-1772 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_16553-1944.
@@ -13029,7 +13029,7 @@ def test_list_normalized_string_pattern_2_nistxml_sv_iv_list_normalized_string_p
     Z]{2}_12432 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_10161 \d{1,5}_([A-Z][a-
     z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11432-1137 \d{1,5
-    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14004 
+    }_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14004
     \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_19543-1772 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){3},_[A-Z]{2}_16553-1944.
@@ -13168,7 +13168,7 @@ def test_list_normalized_string_pattern_nistxml_sv_iv_list_normalized_string_pat
     Z]{2}_13058 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_14172 \d{1,5}_([A-Z][a-
     z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_13454 \d{1,5}_([A
-    -Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_10133-1061 
+    -Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_10133-1061
     \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_10981 \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16632 \d{1,5}_([A-Z][a-
@@ -13193,7 +13193,7 @@ def test_list_normalized_string_pattern_nistxml_sv_iv_list_normalized_string_pat
     Z]{2}_13058 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_14172 \d{1,5}_([A-Z][a-
     z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_13454 \d{1,5}_([A
-    -Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_10133-1061 
+    -Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_10133-1061
     \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_10981 \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16632 \d{1,5}_([A-Z][a-
@@ -13218,7 +13218,7 @@ def test_list_normalized_string_pattern_nistxml_sv_iv_list_normalized_string_pat
     Z]{2}_13058 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_14172 \d{1,5}_([A-Z][a-
     z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_13454 \d{1,5}_([A
-    -Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_10133-1061 
+    -Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_10133-1061
     \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_10981 \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16632 \d{1,5}_([A-Z][a-
@@ -13243,7 +13243,7 @@ def test_list_normalized_string_pattern_nistxml_sv_iv_list_normalized_string_pat
     Z]{2}_13058 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_14172 \d{1,5}_([A-Z][a-
     z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_13454 \d{1,5}_([A
-    -Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_10133-1061 
+    -Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_10133-1061
     \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_10981 \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16632 \d{1,5}_([A-Z][a-
@@ -13268,7 +13268,7 @@ def test_list_normalized_string_pattern_nistxml_sv_iv_list_normalized_string_pat
     Z]{2}_13058 \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_14172 \d{1,5}_([A-Z][a-
     z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_13454 \d{1,5}_([A
-    -Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_10133-1061 
+    -Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){3},_[A-Z]{2}_10133-1061
     \d{1,5}_([A-Z][a-z]{1,20}_){5}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_10981 \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16632 \d{1,5}_([A-Z][a-
@@ -15029,12 +15029,12 @@ def test_list_string_enumeration_nistxml_sv_iv_list_string_enumeration_1_5(mode,
 def test_list_string_pattern_4_nistxml_sv_iv_list_string_pattern_5_1(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_17435-1843 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_17435-1843
     \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_16376 \d{1,5}_([A-Z][a-z]{1,20}_){1}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_11348 \d{1,5}_([A-Z][a-
     z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14973 \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_16518-1410 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_16518-1410
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_10254-1649 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_17642 \d{1,5}_([A-Z][a-
@@ -15056,12 +15056,12 @@ def test_list_string_pattern_4_nistxml_sv_iv_list_string_pattern_5_1(mode, save_
 def test_list_string_pattern_4_nistxml_sv_iv_list_string_pattern_5_2(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_17435-1843 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_17435-1843
     \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_16376 \d{1,5}_([A-Z][a-z]{1,20}_){1}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_11348 \d{1,5}_([A-Z][a-
     z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14973 \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_16518-1410 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_16518-1410
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_10254-1649 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_17642 \d{1,5}_([A-Z][a-
@@ -15083,12 +15083,12 @@ def test_list_string_pattern_4_nistxml_sv_iv_list_string_pattern_5_2(mode, save_
 def test_list_string_pattern_4_nistxml_sv_iv_list_string_pattern_5_3(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_17435-1843 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_17435-1843
     \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_16376 \d{1,5}_([A-Z][a-z]{1,20}_){1}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_11348 \d{1,5}_([A-Z][a-
     z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14973 \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_16518-1410 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_16518-1410
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_10254-1649 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_17642 \d{1,5}_([A-Z][a-
@@ -15110,12 +15110,12 @@ def test_list_string_pattern_4_nistxml_sv_iv_list_string_pattern_5_3(mode, save_
 def test_list_string_pattern_4_nistxml_sv_iv_list_string_pattern_5_4(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_17435-1843 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_17435-1843
     \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_16376 \d{1,5}_([A-Z][a-z]{1,20}_){1}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_11348 \d{1,5}_([A-Z][a-
     z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14973 \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_16518-1410 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_16518-1410
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_10254-1649 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_17642 \d{1,5}_([A-Z][a-
@@ -15137,12 +15137,12 @@ def test_list_string_pattern_4_nistxml_sv_iv_list_string_pattern_5_4(mode, save_
 def test_list_string_pattern_4_nistxml_sv_iv_list_string_pattern_5_5(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_17435-1843 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){1},_[A-Z]{2}_17435-1843
     \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_16376 \d{1,5}_([A-Z][a-z]{1,20}_){1}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_11348 \d{1,5}_([A-Z][a-
     z]{1,20}_){4}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_14973 \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_16518-1410 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_16518-1410
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){3},_[A-
     Z]{2}_10254-1649 \d{1,5}_([A-Z][a-z]{1,20}_){2}Street_([A-Z][a-
     z]{1,20}_){1},_[A-Z]{2}_17642 \d{1,5}_([A-Z][a-
@@ -15279,7 +15279,7 @@ def test_list_string_pattern_3_nistxml_sv_iv_list_string_pattern_4_5(mode, save_
 def test_list_string_pattern_2_nistxml_sv_iv_list_string_pattern_3_1(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11654-1789 
+    -Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11654-1789
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_19111-1980 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_15774-1852 \d{1,5}_([A-Z][a-
@@ -15301,7 +15301,7 @@ def test_list_string_pattern_2_nistxml_sv_iv_list_string_pattern_3_1(mode, save_
 def test_list_string_pattern_2_nistxml_sv_iv_list_string_pattern_3_2(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11654-1789 
+    -Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11654-1789
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_19111-1980 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_15774-1852 \d{1,5}_([A-Z][a-
@@ -15323,7 +15323,7 @@ def test_list_string_pattern_2_nistxml_sv_iv_list_string_pattern_3_2(mode, save_
 def test_list_string_pattern_2_nistxml_sv_iv_list_string_pattern_3_3(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11654-1789 
+    -Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11654-1789
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_19111-1980 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_15774-1852 \d{1,5}_([A-Z][a-
@@ -15345,7 +15345,7 @@ def test_list_string_pattern_2_nistxml_sv_iv_list_string_pattern_3_3(mode, save_
 def test_list_string_pattern_2_nistxml_sv_iv_list_string_pattern_3_4(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11654-1789 
+    -Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11654-1789
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_19111-1980 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_15774-1852 \d{1,5}_([A-Z][a-
@@ -15367,7 +15367,7 @@ def test_list_string_pattern_2_nistxml_sv_iv_list_string_pattern_3_4(mode, save_
 def test_list_string_pattern_2_nistxml_sv_iv_list_string_pattern_3_5(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11654-1789 
+    -Z][a-z]{1,20}_){2}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11654-1789
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){1},_[A-
     Z]{2}_19111-1980 \d{1,5}_([A-Z][a-z]{1,20}_){4}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_15774-1852 \d{1,5}_([A-Z][a-
@@ -15389,7 +15389,7 @@ def test_list_string_pattern_2_nistxml_sv_iv_list_string_pattern_3_5(mode, save_
 def test_list_string_pattern_1_nistxml_sv_iv_list_string_pattern_2_1(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11551-1386 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11551-1386
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_15792-1475 \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16933 \d{1,5}_([A-Z][a-
@@ -15414,7 +15414,7 @@ def test_list_string_pattern_1_nistxml_sv_iv_list_string_pattern_2_1(mode, save_
 def test_list_string_pattern_1_nistxml_sv_iv_list_string_pattern_2_2(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11551-1386 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11551-1386
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_15792-1475 \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16933 \d{1,5}_([A-Z][a-
@@ -15439,7 +15439,7 @@ def test_list_string_pattern_1_nistxml_sv_iv_list_string_pattern_2_2(mode, save_
 def test_list_string_pattern_1_nistxml_sv_iv_list_string_pattern_2_3(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11551-1386 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11551-1386
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_15792-1475 \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16933 \d{1,5}_([A-Z][a-
@@ -15464,7 +15464,7 @@ def test_list_string_pattern_1_nistxml_sv_iv_list_string_pattern_2_3(mode, save_
 def test_list_string_pattern_1_nistxml_sv_iv_list_string_pattern_2_4(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11551-1386 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11551-1386
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_15792-1475 \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16933 \d{1,5}_([A-Z][a-
@@ -15489,7 +15489,7 @@ def test_list_string_pattern_1_nistxml_sv_iv_list_string_pattern_2_4(mode, save_
 def test_list_string_pattern_1_nistxml_sv_iv_list_string_pattern_2_5(mode, save_output, output_format):
     r"""
     Type list/string is restricted by facet pattern with value \d{1,5}_([A
-    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11551-1386 
+    -Z][a-z]{1,20}_){1}Street_([A-Z][a-z]{1,20}_){2},_[A-Z]{2}_11551-1386
     \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-z]{1,20}_){2},_[A-
     Z]{2}_15792-1475 \d{1,5}_([A-Z][a-z]{1,20}_){3}Street_([A-Z][a-
     z]{1,20}_){2},_[A-Z]{2}_16933 \d{1,5}_([A-Z][a-

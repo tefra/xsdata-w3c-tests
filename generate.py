@@ -145,6 +145,7 @@ def fetch_test_cases() -> Iterator[TestCase]:
 def make_test_cases(path: Path, group: TestGroup):
     schema_href = None
     schema_is_valid = False
+    schema_versions = []
 
     if (
         group.schema_test
@@ -163,6 +164,7 @@ def make_test_cases(path: Path, group: TestGroup):
         schema_href = path.joinpath(schema_doc).resolve().relative_to(w3c)
 
         schema_is_valid = schema_validity.validity == ExpectedOutcome.VALID
+        schema_versions = schema_validity.version
 
     schema_name = text.snake_case(group.name)
     documentation = make_docstring(group)
@@ -181,7 +183,8 @@ def make_test_cases(path: Path, group: TestGroup):
         instance_href = instance_path.relative_to(w3c)
         instance_validity = validity(instance.expected)
         class_name = read_root_name(instance_path)
-        version = pick_version(group.version)
+        expected_versions = [*schema_versions, *instance_validity.version]
+        version = pick_version(expected_versions, group.version)
         instance_is_valid = instance_validity.validity == ExpectedOutcome.VALID
         schema_path = str(schema_href) or ""
         if schema_path and instance_is_valid and schema_is_valid:
@@ -208,14 +211,15 @@ def validity(expects: list[Expected]) -> Expected:
     return expect if expect else expects[0]
 
 
-def pick_version(versions: list[KnownToken | Decimal | str]):
-    choices = {v.value if isinstance(v, Enum) else str(v) for v in versions}
-    if "1.1" in choices:
-        return "1.1"
-    elif "1.0" in choices:
-        return "1.0"
-    else:
-        return "1.1"
+def pick_version(*sources: list[KnownToken | Decimal | str]) -> str:
+    for versions in sources:
+        choices = {v.value if isinstance(v, Enum) else str(v) for v in versions}
+        if "1.1" in choices:
+            return "1.1"
+        if "1.0" in choices:
+            return "1.0"
+
+    return "1.1"
 
 
 def make_docstring(group: TestGroup) -> str:

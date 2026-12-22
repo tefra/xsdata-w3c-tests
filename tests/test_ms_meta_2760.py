@@ -11853,6 +11853,9 @@ def test_wild_z003_wild_z003_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildZ003_b.xsd",
+        ),
     )
 
 
@@ -11870,6 +11873,10 @@ def test_wild_z002_wild_z002_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildZ002_a.xsd",
+            "msData/wildcards/wildZ002_b.xsd",
+        ),
     )
 
 
@@ -11984,6 +11991,9 @@ def test_wild_o040_wild_o040_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO040a.xsd",
+        ),
     )
 
 
@@ -12022,6 +12032,9 @@ def test_wild_o037_wild_o037_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO037a.xsd",
+        ),
     )
 
 
@@ -12040,6 +12053,9 @@ def test_wild_o033_wild_o033_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO033a.xsd",
+        ),
     )
 
 
@@ -12076,6 +12092,9 @@ def test_wild_o029_wild_o029_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO029a.xsd",
+        ),
     )
 
 
@@ -12112,6 +12131,9 @@ def test_wild_o026_wild_o026_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO026a.xsd",
+        ),
     )
 
 
@@ -12166,6 +12188,9 @@ def test_wild_o019_wild_o019_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO019a.xsd",
+        ),
     )
 
 
@@ -12184,6 +12209,9 @@ def test_wild_o018_wild_o018_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO018a.xsd",
+        ),
     )
 
 
@@ -12202,6 +12230,9 @@ def test_wild_o016_wild_o016_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO016a.xsd",
+        ),
     )
 
 
@@ -12238,6 +12269,9 @@ def test_wild_o013_wild_o013_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO013a.xsd",
+        ),
     )
 
 
@@ -12274,6 +12308,9 @@ def test_wild_o010_wild_o010_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO010a.xsd",
+        ),
     )
 
 
@@ -12309,6 +12346,9 @@ def test_wild_o005_wild_o005_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO005a.xsd",
+        ),
     )
 
 
@@ -12327,6 +12367,9 @@ def test_wild_o004_wild_o004_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO004a.xsd",
+        ),
     )
 
 
@@ -12344,6 +12387,9 @@ def test_wild_o002_wild_o002_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildO002a.xsd",
+        ),
     )
 
 
@@ -12429,6 +12475,9 @@ def test_wild_i006_wild_i006_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildI006a.xsd",
+        ),
     )
 
 
@@ -12446,6 +12495,9 @@ def test_wild_i005_wild_i005_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildI005a.xsd",
+        ),
     )
 
 
@@ -12535,6 +12587,9 @@ def test_wild_h009_wild_h009_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildH009a.xsd",
+        ),
     )
 
 
@@ -12664,6 +12719,9 @@ def test_wild_g037_wild_g037_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildG037a.xsd",
+        ),
     )
 
 
@@ -12683,6 +12741,9 @@ def test_wild_g035_wild_g035_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildG035a.xsd",
+        ),
     )
 
 
@@ -12701,6 +12762,9 @@ def test_wild_g033_wild_g033_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildG033a.xsd",
+        ),
     )
 
 
@@ -12719,6 +12783,9 @@ def test_wild_g031_wild_g031_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildG031a.xsd",
+        ),
     )
 
 
@@ -12755,6 +12822,9 @@ def test_wild_g026_wild_g026_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildG026a.xsd",
+        ),
     )
 
 
@@ -12809,6 +12879,9 @@ def test_wild_g018_wild_g018_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildG018a.xsd",
+        ),
     )
 
 
@@ -12827,6 +12900,9 @@ def test_wild_g016_wild_g016_v(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "msData/wildcards/wildG016a.xsd",
+        ),
     )
 
 

@@ -1397,6 +1397,9 @@ def test_s3_4_2_4ii06_s3_4_2_4ii06i(mode, save_output, output_format):
         save_output=save_output,
         output_format=output_format,
         structure_style="filenames",
+        extra_schemas=(
+            "ibmData/instance_invalid/S3_4_2_4/s3_4_2_4ii06b.xsd",
+        ),
     )
 
 

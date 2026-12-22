@@ -2,29 +2,80 @@
 
 [![Build Status](https://github.com/tefra/xsdata-w3c-tests/workflows/tests/badge.svg)](https://github.com/tefra/xsdata-w3c-tests/actions)
 
-Run xsdata code generator and data binding modules against the W3C XML Schema 1.1 test
-suite.
+Runs the [xsdata](https://github.com/tefra/xsdata) code generator and XML bindings
+against the [W3C XML Schema 1.1 test suite](https://github.com/w3c/xsdtests).
 
-The invalid schema tests are ignored (~12k tests) as xsdata is not really a validator.
+xsdata isn't a validator, so the suite only includes the tests with a valid schema and a
+valid instance. About 12k instance tests are left out.
 
-# XSD Mode
+## Setup
 
-Each test case will generate the models for the schema document, parse the xml instance
-document and serialize it back to xml checking that the output is still valid.
+The W3C tests are a git submodule.
 
-```terminal
-$ pytest -n 4  --mode xsd --runxfail --save-output
+```console
+$ git clone --recurse-submodules https://github.com/tefra/xsdata-w3c-tests
+$ cd xsdata-w3c-tests
+$ mise run install
 ```
 
-Results: **5** failed, **14580** passed, **89** skipped, **16** warnings
+Without [mise](https://mise.jdx.dev), create a virtual environment and run
+`pip install -r requirements.txt`.
 
-XSD mode imports the models committed under `output/`, it doesn't run the code
-generator. After xsdata changes, rebuild the models and commit the diff:
+## Build mode
 
-```terminal
+Generates the models for every schema and saves them under `output/models`.
+
+```console
 $ pytest -n auto --mode build
 ```
 
-The save output option will store the output xml document. The xml mode's drawback is
-that it doesn't do any quality checks that all elements and values actually match the
-original document.
+The models are committed. Rebuild them after a change in xsdata and commit the diff, CI
+fails if they are out of date.
+
+## XSD mode
+
+Parses every instance with the committed models, serializes it back to XML and validates
+the result with [xmlschema](https://github.com/sissaschool/xmlschema).
+
+```console
+$ pytest -n auto --mode xsd
+```
+
+Results: **14652** passed, **37** skipped, **3** xfailed
+
+It doesn't compare the values with the original document, only that the output is valid.
+
+Add `--save-output` to save the documents as XML and python code under `output`.
+
+### Skipped tests
+
+A test is skipped when the output can't be checked, because the validator rejects the
+original schema or instance. Most of them:
+
+- use XML 1.1 characters or old Unicode and date formats
+- refer to types or schemas that are missing or not listed in the test
+- use XPath conditions the validator can't evaluate
+
+## Output formats
+
+Both modes generate dataclasses by default. Use `--output-format` for the
+[attrs](https://github.com/tefra/xsdata-attrs) and
+[pydantic](https://github.com/tefra/xsdata-pydantic) plugins. Build the models first and
+don't commit them.
+
+```console
+$ pytest -n auto --mode build --output-format pydantic
+$ pytest -n auto --mode xsd --output-format pydantic
+```
+
+## Update the W3C tests
+
+`generate.py` writes the test cases from the W3C metadata. It marks the tests that
+failed in the last run as `xfail`, so run them first.
+
+```console
+$ git submodule update --remote w3c
+$ mise run test
+$ mise run generate
+$ mise run build
+```

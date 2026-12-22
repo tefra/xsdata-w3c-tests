@@ -1,9 +1,9 @@
 import fcntl
 import functools
 import importlib
-import inspect
 import logging
 import os
+import sys
 import tempfile
 from pathlib import Path
 from typing import Any
@@ -78,7 +78,7 @@ def assert_bindings(
 
     save_path = None
     if save_output:
-        caller = inspect.stack()[1].function
+        caller = sys._getframe(1).f_code.co_name
         save_path = output.joinpath(caller).joinpath(instance_path.name)
         save_path.parent.mkdir(parents=True, exist_ok=True)
 

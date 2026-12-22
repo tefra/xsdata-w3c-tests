@@ -1,4 +1,19 @@
+import gc
+import os
+
 import pytest
+
+
+def pytest_configure():
+    # Every schema is formatted once, the ruff cache only adds writes
+    os.environ["RUFF_NO_CACHE"] = "true"
+    # Costs ~3GB across all workers, saves ~20% of the xsd mode run time
+    gc.disable()
+
+
+def pytest_sessionfinish():
+    # Skip the full collections pytest and the interpreter run on exit
+    gc.freeze()
 
 
 def pytest_addoption(parser):

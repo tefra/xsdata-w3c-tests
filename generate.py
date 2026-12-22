@@ -191,7 +191,7 @@ def make_test_cases(path: Path, group: TestGroup):
     structure_style = "filenames"
     if group.name in ("schD5", "schD7", "xsd003b", "over015"):
         structure_style = "namespaces"
-    elif group.name in ("addB132", "ctZ007"):
+    elif group.name in ("addB132", "ctZ007", "subsgroup003"):
         structure_style = "single-package"
 
     for instance in group.instance_test:

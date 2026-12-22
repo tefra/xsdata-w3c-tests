@@ -48,12 +48,14 @@ def assert_bindings(
     schema_path = Path(schema)
     pck_arr = list(map(text.snake_case, schema_path.parts))
     package = f"output.models.{'.'.join(pck_arr)}"
-    schema_path = w3c.joinpath(schema)
-    source = str(schema_path)
+    schema_paths = tuple(w3c.joinpath(path) for path in (schema, *extra_schemas))
 
     if mode == "build":
+        # The same class name in two schemas makes the root class ambiguous
+        combine = structure_style == "single-package"
+        sources = schema_paths if combine else schema_paths[:1]
         result = generate_models(
-            source, package, class_name, output_format, structure_style
+            sources, package, class_name, output_format, structure_style
         )
         if isinstance(result, Exception):
             raise result
@@ -68,7 +70,6 @@ def assert_bindings(
 
     ns_map: dict[str | None, str] = {}
     instance_path = w3c.joinpath(instance)
-    schema_paths = tuple(w3c.joinpath(path) for path in (schema, *extra_schemas))
     context = XmlContext(class_type=output_format, models_package=models_package)
     parser = XmlParser(context=context)
     try:
@@ -156,13 +157,13 @@ def import_class(package: str, class_name: str) -> Any:
 
 @functools.lru_cache(maxsize=5)
 def generate_models(
-    xsd: str,
+    schema_paths: tuple[Path, ...],
     package: str,
     class_name: str,
     output_format: str,
     structure_style: str,
 ):
-    """Generate the models for the schema and load the root class.
+    """Generate the models for the schemas and load the root class.
 
     Tests sharing a schema can run on different xdist workers at the same
     time. A lock per package serializes them, otherwise one worker can
@@ -177,7 +178,7 @@ def generate_models(
             cli,
             [
                 "generate",
-                xsd,
+                *map(str, schema_paths),
                 "-ss",
                 structure_style,
                 "-p",

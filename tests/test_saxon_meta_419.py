@@ -4435,7 +4435,6 @@ def test_simple001_simple001_v01_xml(mode, save_output, output_format):
     )
 
 
-@pytest.mark.xfail
 def test_subsgroup003_subsgroup003_v1_xml(mode, save_output, output_format):
     """
     Tests to show an a substitution group with declarations in different
@@ -4452,7 +4451,7 @@ def test_subsgroup003_subsgroup003_v1_xml(mode, save_output, output_format):
         mode=mode,
         save_output=save_output,
         output_format=output_format,
-        structure_style="filenames",
+        structure_style="single-package",
         extra_schemas=(
             "saxonData/Subsgroup/subsgroup003b.xsd",
             "saxonData/Subsgroup/subsgroup003c.xsd",

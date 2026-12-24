@@ -10,11 +10,27 @@ class Global1:
     class Meta:
         namespace = "ElemDecl/name"
 
+    any_element: object | None = field(
+        default=None,
+        metadata={
+            "type": "Wildcard",
+            "namespace": "##any",
+        },
+    )
+
 
 @dataclass(kw_only=True)
 class Global2:
     class Meta:
         namespace = "ElemDecl/name"
+
+    any_element: object | None = field(
+        default=None,
+        metadata={
+            "type": "Wildcard",
+            "namespace": "##any",
+        },
+    )
 
 
 @dataclass(kw_only=True)

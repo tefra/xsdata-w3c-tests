@@ -16,6 +16,7 @@ class ComplexfooType:
             "type": "Element",
             "namespace": "",
             "tokens": True,
+            "required": True,
         },
     )
 

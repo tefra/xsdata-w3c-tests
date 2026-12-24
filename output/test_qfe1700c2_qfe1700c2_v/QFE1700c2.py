@@ -7,18 +7,18 @@ obj = Root(
     e1='abc',
     any_element=AnyElement(
         qname='e2',
-        text='abc',
-        children=[
+        text='',
+        attributes={
+            '{http://www.w3.org/2001/XMLSchema-instance}nil': 'true',
+        }
+    ),
+    e2=E2(
+        content=[
+            'abc',
             AnyElement(
                 qname='e3',
                 text=''
             ),
-        ],
-        attributes={
-            '{http://www.w3.org/2001/XMLSchema-instance}nil': 'false',
-        }
-    ),
-    e2=E2(
-
+        ]
     )
 )

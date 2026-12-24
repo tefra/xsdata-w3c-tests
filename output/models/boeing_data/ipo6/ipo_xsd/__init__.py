@@ -13,7 +13,7 @@ from output.models.boeing_data.ipo6.ipo_xsd.ipo import (
     Usaddress,
     Usstate,
 )
-from output.models.boeing_data.ipo6.ipo_xsd.itematt import ItemShipBy
+from output.models.boeing_data.ipo6.ipo_xsd.itematt import ItemDeliveryShipBy
 
 __all__ = [
     "Address",
@@ -21,7 +21,7 @@ __all__ = [
     "Comment",
     "CustomerComment",
     "ExternFirstElement",
-    "ItemShipBy",
+    "ItemDeliveryShipBy",
     "ItemsType",
     "PurchaseOrder",
     "PurchaseOrderType",

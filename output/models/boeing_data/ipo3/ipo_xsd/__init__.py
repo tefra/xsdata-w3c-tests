@@ -12,13 +12,13 @@ from output.models.boeing_data.ipo3.ipo_xsd.ipo import (
     PurchaseOrderType,
     ShipComment,
 )
-from output.models.boeing_data.ipo3.ipo_xsd.itematt import ItemShipBy
+from output.models.boeing_data.ipo3.ipo_xsd.itematt import ItemDeliveryShipBy
 
 __all__ = [
     "AddressType",
     "Comment",
     "CustomerComment",
-    "ItemShipBy",
+    "ItemDeliveryShipBy",
     "ItemsType",
     "PurchaseOrder",
     "PurchaseOrderType",

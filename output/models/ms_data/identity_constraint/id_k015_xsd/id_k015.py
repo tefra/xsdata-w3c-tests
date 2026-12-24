@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 from enum import StrEnum
 
 
-class UidValue(StrEnum):
+class UidPid(StrEnum):
     SMALL = "small"
     MEDIUM = "medium"
     LARGE = "large"
@@ -15,7 +15,7 @@ class Uid:
     class Meta:
         name = "uid"
 
-    pid: list[UidValue] = field(
+    pid: list[UidPid] = field(
         default_factory=list,
         metadata={
             "type": "Element",

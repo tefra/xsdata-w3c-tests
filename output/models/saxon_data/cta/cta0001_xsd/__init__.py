@@ -4,9 +4,9 @@ from output.models.saxon_data.cta.cta0001_xsd.cta0001 import (
     MessageType,
     MessageTypeBase64,
     MessageTypeDate,
+    MessageTypeKind,
     MessageTypeString,
     MessageTypeTime,
-    MessageTypeValue,
     MessageTypeXml,
 )
 
@@ -15,9 +15,9 @@ __all__ = [
     "MessageType",
     "MessageTypeBase64",
     "MessageTypeDate",
+    "MessageTypeKind",
     "MessageTypeString",
     "MessageTypeTime",
-    "MessageTypeValue",
     "MessageTypeXml",
     "Messages",
 ]

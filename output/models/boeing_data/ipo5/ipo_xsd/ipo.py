@@ -8,7 +8,7 @@ from typing import ForwardRef
 from xsdata.models.datatype import XmlDate
 
 from output.models.boeing_data.ipo5.ipo_xsd.address import AddressType
-from output.models.boeing_data.ipo5.ipo_xsd.itematt import ItemShipBy
+from output.models.boeing_data.ipo5.ipo_xsd.itematt import ItemDeliveryShipBy
 
 __NAMESPACE__ = "http://www.example.com/IPO"
 
@@ -134,7 +134,7 @@ class ItemsType:
                 "type": "Attribute",
             },
         )
-        ship_by: ItemShipBy | None = field(
+        ship_by: ItemDeliveryShipBy | None = field(
             default=None,
             metadata={
                 "name": "shipBy",

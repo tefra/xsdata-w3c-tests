@@ -7,7 +7,7 @@ from typing import Any
 from xsdata.models.datatype import XmlDate, XmlTime
 
 
-class MessageTypeValue(StrEnum):
+class MessageTypeKind(StrEnum):
     STRING = "string"
     BASE64 = "base64"
     BINARY = "binary"
@@ -22,7 +22,7 @@ class MessageType:
     class Meta:
         name = "messageType"
 
-    kind: MessageTypeValue | None = field(
+    kind: MessageTypeKind | None = field(
         default=None,
         metadata={
             "type": "Attribute",

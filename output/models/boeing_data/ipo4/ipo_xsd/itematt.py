@@ -5,7 +5,7 @@ from enum import StrEnum
 __NAMESPACE__ = "http://www.example.com/att"
 
 
-class ItemShipBy(StrEnum):
+class ItemDeliveryShipBy(StrEnum):
     AIR = "air"
     LAND = "land"
     ANY = "any"

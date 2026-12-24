@@ -14,6 +14,7 @@ class Root:
             "type": "Element",
             "namespace": "",
             "tokens": True,
+            "required": True,
         },
     )
     idref: str = field(

@@ -15,6 +15,7 @@ class ComplexfooType:
             "namespace": "",
             "tokens": True,
             "format": "base16",
+            "required": True,
         },
     )
 

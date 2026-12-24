@@ -43,6 +43,7 @@ class Root:
         metadata={
             "type": "Element",
             "tokens": True,
+            "required": True,
         },
     )
     nmtoken: str = field(
@@ -55,5 +56,6 @@ class Root:
         metadata={
             "type": "Element",
             "tokens": True,
+            "required": True,
         },
     )

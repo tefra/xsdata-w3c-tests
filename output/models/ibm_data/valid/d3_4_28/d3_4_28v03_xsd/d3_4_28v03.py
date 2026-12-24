@@ -52,6 +52,7 @@ class DTimeStampRoot:
             "type": "Element",
             "namespace": "",
             "tokens": True,
+            "required": True,
         },
     )
     eld_time_stamp_list_c: EldTimeStampListC = field(

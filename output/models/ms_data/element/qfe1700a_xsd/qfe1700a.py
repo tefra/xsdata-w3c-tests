@@ -9,7 +9,7 @@ class E2:
         name = "e2"
         nillable = True
 
-    e3: int = field(
+    e3: int | None = field(
         metadata={
             "type": "Element",
             "namespace": "",

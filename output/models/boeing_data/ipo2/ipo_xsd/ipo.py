@@ -12,6 +12,12 @@ from output.models.boeing_data.ipo2.ipo_xsd.address import AddressType
 __NAMESPACE__ = "http://www.example.com/IPO"
 
 
+class ItemDeliveryShipBy(StrEnum):
+    AIR = "air"
+    LAND = "land"
+    ANY = "any"
+
+
 @dataclass(kw_only=True)
 class Comment:
     class Meta:
@@ -28,12 +34,6 @@ class CustomerComment:
         namespace = "http://www.example.com/IPO"
 
     value: str = field()
-
-
-class ItemShipBy(StrEnum):
-    AIR = "air"
-    LAND = "land"
-    ANY = "any"
 
 
 @dataclass(kw_only=True)
@@ -137,7 +137,7 @@ class ItemsType:
                 "type": "Attribute",
             },
         )
-        ship_by: ItemShipBy | None = field(
+        ship_by: ItemDeliveryShipBy | None = field(
             default=None,
             metadata={
                 "name": "shipBy",

@@ -1,13 +1,13 @@
 from output.models.ms_data.identity_constraint.id_k015_xsd.id_k015 import Root
 from output.models.ms_data.identity_constraint.id_k015_xsd.id_k015 import Uid
-from output.models.ms_data.identity_constraint.id_k015_xsd.id_k015 import UidValue
+from output.models.ms_data.identity_constraint.id_k015_xsd.id_k015 import UidPid
 
 
 obj = Root(
     uid=[
         Uid(
             pid=[
-                UidValue.SMALL,
+                UidPid.SMALL,
             ],
             val='1'
         ),

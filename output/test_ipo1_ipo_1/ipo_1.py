@@ -1,7 +1,7 @@
 from decimal import Decimal
 from output.models.boeing_data.ipo1.ipo_xsd.ipo import Comment
 from output.models.boeing_data.ipo1.ipo_xsd.ipo import CustomerComment
-from output.models.boeing_data.ipo1.ipo_xsd.ipo import ItemShipBy
+from output.models.boeing_data.ipo1.ipo_xsd.ipo import ItemDeliveryShipBy
 from output.models.boeing_data.ipo1.ipo_xsd.ipo import ItemsType
 from output.models.boeing_data.ipo1.ipo_xsd.ipo import PurchaseOrder
 from output.models.boeing_data.ipo1.ipo_xsd.ipo import ShipComment
@@ -56,7 +56,7 @@ obj = PurchaseOrder(
                 ship_date=XmlDate(1999, 12, 5),
                 part_num='777-BA',
                 weight_kg=Decimal('4.5'),
-                ship_by=ItemShipBy.LAND
+                ship_by=ItemDeliveryShipBy.LAND
             ),
             ItemsType.Item(
                 product_name='833 Model',

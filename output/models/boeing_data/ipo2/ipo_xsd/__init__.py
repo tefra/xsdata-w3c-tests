@@ -7,7 +7,7 @@ from output.models.boeing_data.ipo2.ipo_xsd.address import (
 from output.models.boeing_data.ipo2.ipo_xsd.ipo import (
     Comment,
     CustomerComment,
-    ItemShipBy,
+    ItemDeliveryShipBy,
     ItemsType,
     PurchaseOrder,
     PurchaseOrderType,
@@ -18,7 +18,7 @@ __all__ = [
     "AddressType",
     "Comment",
     "CustomerComment",
-    "ItemShipBy",
+    "ItemDeliveryShipBy",
     "ItemsType",
     "PurchaseOrder",
     "PurchaseOrderType",

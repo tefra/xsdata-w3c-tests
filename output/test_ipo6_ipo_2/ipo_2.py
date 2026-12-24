@@ -4,7 +4,7 @@ from output.models.boeing_data.ipo6.ipo_xsd.ipo import CustomerComment
 from output.models.boeing_data.ipo6.ipo_xsd.ipo import ItemsType
 from output.models.boeing_data.ipo6.ipo_xsd.ipo import PurchaseOrder
 from output.models.boeing_data.ipo6.ipo_xsd.ipo import Ukaddress
-from output.models.boeing_data.ipo6.ipo_xsd.itematt import ItemShipBy
+from output.models.boeing_data.ipo6.ipo_xsd.itematt import ItemDeliveryShipBy
 from xsdata.formats.dataclass.models.generics import DerivedElement
 from xsdata.models.datatype import XmlDate
 
@@ -37,7 +37,7 @@ obj = PurchaseOrder(
                 ship_date=XmlDate(1999, 12, 5),
                 part_num='777-BA',
                 weight_kg=Decimal('4.5'),
-                ship_by=ItemShipBy.AIR
+                ship_by=ItemDeliveryShipBy.AIR
             ),
             ItemsType.Item(
                 product_name='833 Model',

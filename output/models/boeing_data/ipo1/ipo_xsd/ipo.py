@@ -32,6 +32,12 @@ class AddressType:
     )
 
 
+class ItemDeliveryShipBy(StrEnum):
+    AIR = "air"
+    LAND = "land"
+    ANY = "any"
+
+
 class Usstate(StrEnum):
     AK = "AK"
     AL = "AL"
@@ -56,12 +62,6 @@ class CustomerComment:
         namespace = "http://www.example.com/IPO"
 
     value: str = field()
-
-
-class ItemShipBy(StrEnum):
-    AIR = "air"
-    LAND = "land"
-    ANY = "any"
 
 
 @dataclass(kw_only=True)
@@ -165,7 +165,7 @@ class ItemsType:
                 "type": "Attribute",
             },
         )
-        ship_by: ItemShipBy | None = field(
+        ship_by: ItemDeliveryShipBy | None = field(
             default=None,
             metadata={
                 "name": "shipBy",

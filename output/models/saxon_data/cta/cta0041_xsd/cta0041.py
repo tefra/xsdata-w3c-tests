@@ -54,5 +54,6 @@ class Doc:
                     "type": Chap,
                 },
             ),
+            "min_occurs": 1,
         },
     )

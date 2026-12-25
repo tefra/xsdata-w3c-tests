@@ -49,6 +49,7 @@ class B:
                     "max_occurs": 1000,
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 1000,
         },
     )

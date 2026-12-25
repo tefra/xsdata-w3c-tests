@@ -23,18 +23,6 @@ class Member2:
 
 @dataclass(kw_only=True)
 class ContainHead2Type:
-    member2: Member2 | None = field(
-        default=None,
-        metadata={
-            "name": "Member2",
-            "type": "Element",
-            "namespace": "urn:my-namespace",
-        },
-    )
-
-
-@dataclass(kw_only=True)
-class ContainMember2Type(ContainHead2Type):
     member2: Member2 = field(
         metadata={
             "name": "Member2",
@@ -42,6 +30,11 @@ class ContainMember2Type(ContainHead2Type):
             "namespace": "urn:my-namespace",
         }
     )
+
+
+@dataclass(kw_only=True)
+class ContainMember2Type(ContainHead2Type):
+    pass
 
 
 @dataclass(kw_only=True)

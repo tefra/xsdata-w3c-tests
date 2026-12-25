@@ -8,8 +8,7 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class A:
-    a1_or_a2: A.A1 | A.A2 | None = field(
-        default=None,
+    a1_or_a2: A.A1 | A.A2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -24,7 +23,7 @@ class A:
                     "namespace": "http://xsdtesting",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

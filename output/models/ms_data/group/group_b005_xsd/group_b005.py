@@ -27,6 +27,7 @@ class ComplexType:
                     "max_occurs": 100,
                 },
             ),
+            "min_occurs": 2,
             "max_occurs": 100,
         },
     )

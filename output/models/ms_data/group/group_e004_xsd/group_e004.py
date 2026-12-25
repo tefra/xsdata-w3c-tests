@@ -20,8 +20,7 @@ class Elem(B):
     class Meta:
         name = "elem"
 
-    a1_or_a2: Elem.A1 | Elem.A2 | None = field(
-        default=None,
+    a1_or_a2: Elem.A1 | Elem.A2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -36,7 +35,7 @@ class Elem(B):
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

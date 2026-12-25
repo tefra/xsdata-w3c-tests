@@ -25,8 +25,7 @@ class Zing:
     class Meta:
         name = "zing"
 
-    g_or_e: G | E | None = field(
-        default=None,
+    g_or_e: G | E = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -39,7 +38,7 @@ class Zing:
                     "type": E,
                 },
             ),
-        },
+        }
     )
     f: int = field(
         metadata={

@@ -22,8 +22,7 @@ class Zing:
     class Meta:
         name = "zing"
 
-    a_or_a: A1 | A2 | None = field(
-        default=None,
+    a_or_a: A1 | A2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -36,7 +35,7 @@ class Zing:
                     "type": A2,
                 },
             ),
-        },
+        }
     )
     b: str = field(
         metadata={

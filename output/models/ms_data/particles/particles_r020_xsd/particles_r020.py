@@ -38,8 +38,7 @@ class R:
             "namespace": "",
         },
     )
-    imp_elem1_or_imp_elem2: ImpElem1 | ImpElem2 | None = field(
-        default=None,
+    imp_elem1_or_imp_elem2: ImpElem1 | ImpElem2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -54,7 +53,7 @@ class R:
                     "namespace": "http://importedXSD",
                 },
             ),
-        },
+        }
     )
 
 

@@ -71,6 +71,7 @@ class Root:
                     "type": ForwardRef("Root.ElementOnly"),
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

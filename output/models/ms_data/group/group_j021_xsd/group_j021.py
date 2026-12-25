@@ -25,6 +25,7 @@ class Elem:
                     "namespace": "",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

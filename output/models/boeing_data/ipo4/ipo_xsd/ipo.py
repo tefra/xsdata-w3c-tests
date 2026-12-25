@@ -183,6 +183,7 @@ class PurchaseOrderType:
                     "namespace": "http://www.example.com/IPO",
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 2,
         },
     )

@@ -12,8 +12,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    a1_or_a2: Doc.A1 | Doc.A2 | None = field(
-        default=None,
+    a1_or_a2: Doc.A1 | Doc.A2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -26,7 +25,7 @@ class Doc:
                     "type": ForwardRef("Doc.A2"),
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

@@ -37,8 +37,7 @@ class Foo:
             "namespace": "",
         },
     )
-    c1_or_c2: Foo.C1 | Foo.C2 | None = field(
-        default=None,
+    c1_or_c2: Foo.C1 | Foo.C2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -53,10 +52,9 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
-    d1_or_d2: Foo.D1 | Foo.D2 | None = field(
-        default=None,
+    d1_or_d2: Foo.D1 | Foo.D2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -71,7 +69,7 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

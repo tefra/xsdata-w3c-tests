@@ -179,5 +179,6 @@ class Root:
                     "type": Item3To7,
                 },
             ),
+            "min_occurs": 1,
         },
     )

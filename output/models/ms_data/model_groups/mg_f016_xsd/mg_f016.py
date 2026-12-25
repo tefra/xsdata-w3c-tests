@@ -9,8 +9,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    g1_or_g12: Foo.G1 | Foo.G12 | None = field(
-        default=None,
+    g1_or_g12: Foo.G1 | Foo.G12 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -25,10 +24,9 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
-    g2_or_g22: Foo.G2 | Foo.G22 | None = field(
-        default=None,
+    g2_or_g22: Foo.G2 | Foo.G22 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -43,10 +41,9 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
-    g3_or_g32: Foo.G3 | Foo.G32 | None = field(
-        default=None,
+    g3_or_g32: Foo.G3 | Foo.G32 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -61,10 +58,9 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
-    g4_or_g42: Foo.G4 | Foo.G42 | None = field(
-        default=None,
+    g4_or_g42: Foo.G4 | Foo.G42 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -79,7 +75,7 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
     c1: object | None = field(
         default=None,

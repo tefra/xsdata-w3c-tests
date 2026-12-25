@@ -60,6 +60,7 @@ class Root:
                     "type": Uid,
                 },
             ),
+            "min_occurs": 1,
         },
     )
     kid: list[Kid] = field(

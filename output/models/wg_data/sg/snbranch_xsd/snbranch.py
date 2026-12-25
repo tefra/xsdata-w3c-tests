@@ -124,7 +124,8 @@ class T:
                     "namespace": "##any",
                 },
             ),
-            "max_occurs": 10,
+            "min_occurs": 3,
+            "max_occurs": 4,
         },
     )
     c: C | None = field(

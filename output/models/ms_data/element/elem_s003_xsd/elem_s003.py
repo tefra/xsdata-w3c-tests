@@ -84,8 +84,7 @@ class Root:
         name = "root"
         namespace = "http://xsdtesting"
 
-    fe1_valid_or_fe_valid: Fe1Valid | FeValid | None = field(
-        default=None,
+    fe1_valid_or_fe_valid: Fe1Valid | FeValid = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -98,5 +97,5 @@ class Root:
                     "type": FeValid,
                 },
             ),
-        },
+        }
     )

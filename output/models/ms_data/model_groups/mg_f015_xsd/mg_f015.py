@@ -37,8 +37,7 @@ class Foo:
             "namespace": "",
         },
     )
-    five_or_five2: Foo.Five | Foo.Five2 | None = field(
-        default=None,
+    five_or_five2: Foo.Five | Foo.Five2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -53,10 +52,9 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
-    six_or_six2: Foo.Six | Foo.Six2 | None = field(
-        default=None,
+    six_or_six2: Foo.Six | Foo.Six2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -71,10 +69,9 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
-    seven_or_seven2: Foo.Seven | Foo.Seven2 | None = field(
-        default=None,
+    seven_or_seven2: Foo.Seven | Foo.Seven2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -89,10 +86,9 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
-    eight_or_eight2: Foo.Eight | Foo.Eight2 | None = field(
-        default=None,
+    eight_or_eight2: Foo.Eight | Foo.Eight2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -107,7 +103,7 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

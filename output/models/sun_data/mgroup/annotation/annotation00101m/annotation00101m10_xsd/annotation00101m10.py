@@ -27,8 +27,7 @@ class TheType:
     class Meta:
         name = "theType"
 
-    c_or_date: int | XmlDate | None = field(
-        default=None,
+    c_or_date: int | XmlDate = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -43,5 +42,5 @@ class TheType:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )

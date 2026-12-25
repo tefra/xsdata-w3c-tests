@@ -9,8 +9,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    b_or_b2: Foo.B | Foo.B2 | None = field(
-        default=None,
+    b_or_b2: Foo.B | Foo.B2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -25,7 +24,7 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
     w3_org_1999_xhtml_element: list[object] = field(
         default_factory=list,

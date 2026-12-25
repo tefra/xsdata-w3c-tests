@@ -84,5 +84,6 @@ class Root:
                     "type": Item,
                 },
             ),
+            "min_occurs": 1,
         },
     )

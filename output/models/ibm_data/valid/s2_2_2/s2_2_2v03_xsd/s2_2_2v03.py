@@ -28,8 +28,7 @@ class RootType:
     class Meta:
         name = "rootType"
 
-    elem2_or_elem1: Elem2 | Elem1 | None = field(
-        default=None,
+    elem2_or_elem1: Elem2 | Elem1 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -44,7 +43,7 @@ class RootType:
                     "namespace": "http://xstest-tns/ibms3_3_6_v01",
                 },
             ),
-        },
+        }
     )
 
 

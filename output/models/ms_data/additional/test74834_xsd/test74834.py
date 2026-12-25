@@ -177,6 +177,7 @@ class Datafile:
                         "namespace": "",
                     },
                 ),
+                "min_occurs": 1,
             },
         )
 

@@ -91,6 +91,7 @@ class Generic:
                     "type": Facet,
                 },
             ),
+            "min_occurs": 1,
         },
     )
 
@@ -130,5 +131,6 @@ class Root:
                         "type": Long,
                     },
                 ),
+                "min_occurs": 1,
             },
         )

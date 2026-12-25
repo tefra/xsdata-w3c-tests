@@ -12,8 +12,7 @@ class A:
         name = "a"
         namespace = "particles"
 
-    id_or_id_str: int | str | None = field(
-        default=None,
+    id_or_id_str: int | str = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -28,10 +27,9 @@ class A:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
-    name_or_type: A.Name | A.Type | None = field(
-        default=None,
+    name_or_type: A.Name | A.Type = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -46,7 +44,7 @@ class A:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

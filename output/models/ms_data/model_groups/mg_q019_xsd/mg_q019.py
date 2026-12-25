@@ -21,8 +21,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    e1_or_e2: str | Bar | None = field(
-        default=None,
+    e1_or_e2: str | Bar = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -37,7 +36,7 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
 

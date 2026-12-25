@@ -26,6 +26,7 @@ class FooType:
                     "max_occurs": 100000,
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

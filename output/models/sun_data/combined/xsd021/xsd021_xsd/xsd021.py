@@ -59,6 +59,7 @@ class Root:
                     "type": ForwardRef("Root.SkipBar"),
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

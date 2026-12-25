@@ -26,6 +26,7 @@ class B:
                     "max_occurs": 2,
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 2,
         },
     )
@@ -47,6 +48,7 @@ class B:
                     "max_occurs": 2,
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 2,
         },
     )

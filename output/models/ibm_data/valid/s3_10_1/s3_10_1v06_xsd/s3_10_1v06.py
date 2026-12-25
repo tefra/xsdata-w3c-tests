@@ -46,8 +46,7 @@ class T:
     class Meta:
         name = "t"
 
-    d_or_b: D | B | None = field(
-        default=None,
+    d_or_b: D | B = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -62,7 +61,7 @@ class T:
                     "namespace": "a",
                 },
             ),
-        },
+        }
     )
     any_element: list[object] = field(
         default_factory=list,

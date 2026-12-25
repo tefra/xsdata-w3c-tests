@@ -54,7 +54,26 @@ class B:
 
 @dataclass(kw_only=True)
 class R(B):
-    pass
+    e1: list[object] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "",
+            "min_occurs": 2,
+            "max_occurs": 4,
+            "sequence": 1,
+        },
+    )
+    e2: list[object] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "",
+            "min_occurs": 2,
+            "max_occurs": 4,
+            "sequence": 1,
+        },
+    )
 
 
 @dataclass(kw_only=True)

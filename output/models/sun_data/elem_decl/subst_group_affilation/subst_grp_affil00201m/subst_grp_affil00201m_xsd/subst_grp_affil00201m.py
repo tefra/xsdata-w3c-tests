@@ -67,5 +67,6 @@ class Root:
         metadata={
             "name": "Element",
             "type": "Element",
+            "min_occurs": 1,
         },
     )

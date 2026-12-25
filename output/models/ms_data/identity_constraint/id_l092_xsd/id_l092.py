@@ -77,5 +77,6 @@ class Root:
                     "type": U,
                 },
             ),
+            "min_occurs": 1,
         },
     )

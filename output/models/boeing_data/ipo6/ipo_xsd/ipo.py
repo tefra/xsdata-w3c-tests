@@ -216,25 +216,24 @@ class Address(AddressType):
 
 @dataclass(kw_only=True)
 class PurchaseOrderType:
-    salutation_or_extern_first_element: (
-        Salutation | ExternFirstElement | None
-    ) = field(
-        default=None,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "salutation",
-                    "type": Salutation,
-                    "namespace": "http://www.example.com/add",
-                },
-                {
-                    "name": "ExternFirstElement",
-                    "type": ExternFirstElement,
-                    "namespace": "http://www.example.com/IPO",
-                },
-            ),
-        },
+    salutation_or_extern_first_element: Salutation | ExternFirstElement = (
+        field(
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "salutation",
+                        "type": Salutation,
+                        "namespace": "http://www.example.com/add",
+                    },
+                    {
+                        "name": "ExternFirstElement",
+                        "type": ExternFirstElement,
+                        "namespace": "http://www.example.com/IPO",
+                    },
+                ),
+            }
+        )
     )
     ship_to_or_bill_to_or_single_address: list[
         PurchaseOrderType.ShipTo
@@ -261,6 +260,7 @@ class PurchaseOrderType:
                     "namespace": "http://www.example.com/IPO",
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 2,
         },
     )

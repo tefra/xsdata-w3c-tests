@@ -12,8 +12,7 @@ class A1:
     class Meta:
         name = "A"
 
-    c_or_date: int | XmlDate | None = field(
-        default=None,
+    c_or_date: int | XmlDate = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -28,7 +27,7 @@ class A1:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
 

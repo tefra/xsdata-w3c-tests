@@ -27,6 +27,7 @@ class Root:
                     "type": Decimal,
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

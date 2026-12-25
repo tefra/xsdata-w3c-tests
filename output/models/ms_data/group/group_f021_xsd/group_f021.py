@@ -36,6 +36,7 @@ class Elem(B):
                     "namespace": "",
                 },
             ),
+            "min_occurs": 3,
         },
     )
 

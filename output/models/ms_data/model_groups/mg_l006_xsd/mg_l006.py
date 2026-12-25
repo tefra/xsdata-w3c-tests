@@ -9,8 +9,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    e1_or_e2: Foo.E1 | Foo.E2 | None = field(
-        default=None,
+    e1_or_e2: Foo.E1 | Foo.E2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -25,7 +24,7 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

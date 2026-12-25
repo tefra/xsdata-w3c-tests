@@ -105,6 +105,7 @@ class Root:
                     "fraction_digits": 5,
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

@@ -40,6 +40,7 @@ class Base:
                     "namespace": "",
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 6,
         },
     )
@@ -99,6 +100,7 @@ class Doc(Base):
                     "type": Bar,
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 3,
         },
     )

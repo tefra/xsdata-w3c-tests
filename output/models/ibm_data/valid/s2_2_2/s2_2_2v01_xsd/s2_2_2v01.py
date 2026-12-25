@@ -63,6 +63,7 @@ class RootType:
                     "namespace": "http://xstest-tns/ibms3_3_6_v04",
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 2,
         },
     )

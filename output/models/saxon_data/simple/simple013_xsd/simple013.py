@@ -62,5 +62,6 @@ class Book:
                     "type": Doc,
                 },
             ),
+            "min_occurs": 1,
         },
     )

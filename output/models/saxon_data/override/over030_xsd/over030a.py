@@ -286,6 +286,7 @@ class Doc:
                     "type": Blockquote,
                 },
             ),
+            "min_occurs": 1,
         },
     )
     role: object | None = field(

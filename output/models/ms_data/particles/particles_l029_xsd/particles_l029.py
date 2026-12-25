@@ -23,8 +23,7 @@ class Foo:
 
 @dataclass(kw_only=True)
 class B:
-    foo_or_c2: Foo | object | None = field(
-        default=None,
+    foo_or_c2: Foo | object = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -39,10 +38,9 @@ class B:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
-    d1_or_d2: B.D1 | B.D2 | None = field(
-        default=None,
+    d1_or_d2: B.D1 | B.D2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -57,7 +55,7 @@ class B:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)
@@ -83,6 +81,13 @@ class B:
 
 @dataclass(kw_only=True)
 class R(B):
+    d1_or_d2: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
     c2: Any = field(
         init=False,
         default=None,

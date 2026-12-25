@@ -62,6 +62,7 @@ class B:
                     "namespace": "",
                 },
             ),
+            "min_occurs": 1,
         },
     )
     foo: object | None = field(

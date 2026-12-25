@@ -15,7 +15,7 @@ class Uid:
     class Meta:
         name = "uid"
 
-    pid: list[UidPid] = field(
+    pid: list[int | UidPid] = field(
         default_factory=list,
         metadata={
             "type": "Element",

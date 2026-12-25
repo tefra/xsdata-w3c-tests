@@ -45,7 +45,7 @@ class DTimeStampRoot:
             "tokens": True,
         },
     )
-    eld_time_stamp_list_b: list[str] = field(
+    eld_time_stamp_list_b: list[XmlDateTime] = field(
         default_factory=list,
         metadata={
             "name": "eldTimeStampListB",

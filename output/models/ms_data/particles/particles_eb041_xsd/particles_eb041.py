@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import Any
 
 __NAMESPACE__ = "foo"
 
@@ -17,7 +18,7 @@ class Foo:
             "namespace": "",
         },
     )
-    bar: Foo.Bar | None = field(
+    bar: FooBar | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -25,15 +26,19 @@ class Foo:
         },
     )
 
-    @dataclass(kw_only=True)
-    class Bar:
-        foo: object | None = field(
-            default=None,
-            metadata={
-                "type": "Element",
-                "namespace": "",
-            },
-        )
+
+@dataclass(kw_only=True)
+class FooBar(Foo):
+    class Meta:
+        global_type = False
+
+    bar: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
 
 
 @dataclass(kw_only=True)

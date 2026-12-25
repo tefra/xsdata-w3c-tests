@@ -118,12 +118,6 @@ class R(B):
             "type": "Ignore",
         },
     )
-    c1: NotMixed = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
-    )
     d1: object | None = field(
         default=None,
         metadata={

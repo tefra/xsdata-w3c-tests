@@ -32,11 +32,11 @@ class Base:
 
     @dataclass(kw_only=True)
     class E1:
-        value: str = field()
+        value: str = field(default="")
 
     @dataclass(kw_only=True)
     class E2:
-        value: str = field()
+        value: str = field(default="")
 
 
 @dataclass(kw_only=True)
@@ -65,11 +65,11 @@ class Testing(Base):
 
     @dataclass(kw_only=True)
     class E1:
-        value: str = field()
+        value: str = field(default="foo")
 
     @dataclass(kw_only=True)
     class E2:
-        value: str = field()
+        value: str = field(default="foo")
 
 
 @dataclass(kw_only=True)

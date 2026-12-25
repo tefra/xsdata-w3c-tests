@@ -102,13 +102,6 @@ class R(B):
             "type": "Ignore",
         },
     )
-    c2: object | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        },
-    )
     d1: object | None = field(
         default=None,
         metadata={

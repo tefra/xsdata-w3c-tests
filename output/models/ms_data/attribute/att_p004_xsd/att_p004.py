@@ -18,11 +18,10 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: Doc.Elem | None = field(
-        default=None,
+    elem: Doc.Elem = field(
         metadata={
             "type": "Element",
-        },
+        }
     )
 
     @dataclass(kw_only=True)

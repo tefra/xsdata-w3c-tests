@@ -48,12 +48,11 @@ class R:
             "namespace": "",
         },
     )
-    e1: E1 | None = field(
-        default=None,
+    e1: E1 = field(
         metadata={
             "type": "Element",
             "namespace": "http://xsdtesting",
-        },
+        }
     )
 
 
@@ -63,10 +62,9 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: R | None = field(
-        default=None,
+    elem: R = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )

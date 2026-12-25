@@ -73,11 +73,17 @@ class Datafile:
             "namespace": "",
         }
     )
-    stringsection: Datafile.Stringsection = field(
+    stringsection: list[str] = field(
+        default_factory=list,
         metadata={
+            "wrapper": "stringsection",
+            "name": "string",
             "type": "Element",
             "namespace": "",
-        }
+            "min_occurs": 1,
+            "min_length": 1,
+            "max_length": 4000,
+        },
     )
 
     @dataclass(kw_only=True)
@@ -247,15 +253,3 @@ class Datafile:
                     "max_inclusive": 3.4e38,
                 }
             )
-
-    @dataclass(kw_only=True)
-    class Stringsection:
-        string: list[str] = field(
-            default_factory=list,
-            metadata={
-                "type": "Element",
-                "namespace": "",
-                "min_length": 1,
-                "max_length": 4000,
-            },
-        )

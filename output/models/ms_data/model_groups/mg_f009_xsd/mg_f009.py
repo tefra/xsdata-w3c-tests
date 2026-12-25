@@ -33,12 +33,11 @@ class Foo:
             ),
         },
     )
-    c: bool | None = field(
-        default=None,
+    c: bool = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )
     d: object | None = field(
         default=None,

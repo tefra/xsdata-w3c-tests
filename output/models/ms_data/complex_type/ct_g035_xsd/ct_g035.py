@@ -74,6 +74,13 @@ class FooType(MyType):
             "type": "Ignore",
         },
     )
+    my_element1: str = field(
+        metadata={
+            "name": "myElement1",
+            "type": "Element",
+            "namespace": "",
+        }
+    )
     other_attributes: dict[str, str] = field(
         default_factory=dict,
         metadata={

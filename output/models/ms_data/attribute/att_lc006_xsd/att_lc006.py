@@ -51,11 +51,10 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: AttRef | None = field(
-        default=None,
+    elem: AttRef = field(
         metadata={
             "type": "Element",
-        },
+        }
     )
     ga1: int | None = field(
         default=None,

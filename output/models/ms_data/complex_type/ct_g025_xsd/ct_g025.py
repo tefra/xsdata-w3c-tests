@@ -74,6 +74,13 @@ class FooType(MyType):
             "type": "Ignore",
         },
     )
+    my_element1: str = field(
+        metadata={
+            "name": "myElement1",
+            "type": "Element",
+            "namespace": "",
+        }
+    )
 
 
 @dataclass(kw_only=True)

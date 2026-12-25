@@ -55,3 +55,11 @@ class Doc(Base):
             "type": "Ignore",
         },
     )
+    foo: list[bool] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "min_occurs": 2,
+            "max_occurs": 2,
+        },
+    )

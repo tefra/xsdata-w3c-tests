@@ -29,10 +29,9 @@ class Doc:
     class Meta:
         name = "doc"
 
-    elem: Elem | None = field(
-        default=None,
+    elem: Elem = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )

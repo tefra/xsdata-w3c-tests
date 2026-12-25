@@ -36,13 +36,12 @@ class R:
             "namespace": "",
         },
     )
-    imp_elem1: ImpElem1 | None = field(
-        default=None,
+    imp_elem1: ImpElem1 = field(
         metadata={
             "name": "impElem1",
             "type": "Element",
             "namespace": "foo",
-        },
+        }
     )
 
 
@@ -52,10 +51,9 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: R | None = field(
-        default=None,
+    elem: R = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )

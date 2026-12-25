@@ -8,13 +8,12 @@ class FooType:
     class Meta:
         name = "fooType"
 
-    my_element: str | None = field(
-        default=None,
+    my_element: str = field(
         metadata={
             "name": "myElement",
             "type": "Element",
             "namespace": "",
-        },
+        }
     )
 
 

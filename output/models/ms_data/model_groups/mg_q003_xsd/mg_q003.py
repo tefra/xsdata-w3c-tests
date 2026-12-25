@@ -24,10 +24,9 @@ class Foo:
                     "name": "e2",
                     "type": ForwardRef("Foo.E2"),
                     "namespace": "",
-                    "max_occurs": 2,
                 },
             ),
-            "max_occurs": 4,
+            "max_occurs": 3,
         },
     )
 

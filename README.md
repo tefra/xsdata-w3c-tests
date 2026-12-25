@@ -41,7 +41,7 @@ the result with [xmlschema](https://github.com/sissaschool/xmlschema).
 $ pytest -n auto --mode xsd
 ```
 
-Results: **14652** passed, **37** skipped, **3** xfailed
+Results: **14653** passed, **37** skipped, **2** xfailed
 
 It doesn't compare the values with the original document, only that the output is valid.
 

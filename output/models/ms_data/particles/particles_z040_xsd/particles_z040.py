@@ -32,29 +32,28 @@ class Doc:
     class Meta:
         name = "doc"
 
-    a: list[A] = field(
+    a_or_other_element_or_b: list[A | str | object] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-            "max_occurs": 3,
-            "sequence": 1,
-        },
-    )
-    other_element: list[object] = field(
-        default_factory=list,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##other",
-            "sequence": 1,
-        },
-    )
-    b: list[str] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "",
-            "empty_value": "e2",
-            "max_occurs": 6,
-            "sequence": 1,
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "a",
+                    "type": A,
+                    "max_occurs": 3,
+                },
+                {
+                    "name": "b",
+                    "type": str,
+                    "namespace": "",
+                    "empty_value": "e2",
+                    "max_occurs": 6,
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##other",
+                },
+            ),
         },
     )

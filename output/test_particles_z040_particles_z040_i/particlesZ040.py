@@ -4,12 +4,10 @@ from output.models.ms_data.particles.particles_z040_xsd.particles_z040a import A
 
 
 obj = Doc(
-    a=[
+    a_or_other_element_or_b=[
         A(
 
         ),
-    ],
-    other_element=[
         A1(
 
         ),
@@ -49,35 +47,33 @@ obj = Doc(
         A1(
 
         ),
-        A1(
-
-        ),
-        A1(
-
-        ),
-        A1(
-
-        ),
-        A1(
-
-        ),
-        A1(
-
-        ),
-        A1(
-
-        ),
-        A1(
-
-        ),
-        A1(
-
-        ),
-        A1(
-
-        ),
-    ],
-    b=[
         'e2',
+        A1(
+
+        ),
+        A1(
+
+        ),
+        A1(
+
+        ),
+        A1(
+
+        ),
+        A1(
+
+        ),
+        A1(
+
+        ),
+        A1(
+
+        ),
+        A1(
+
+        ),
+        A1(
+
+        ),
     ]
 )

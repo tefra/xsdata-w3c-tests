@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any, ForwardRef
 
 __NAMESPACE__ = "http://xsdtesting"
 
@@ -11,24 +11,47 @@ class Base:
     class Meta:
         name = "base"
 
-    e2: list[object] = field(
+    e2_or_e3: list[Base.E2 | Base.E3] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-            "namespace": "http://xsdtesting",
-            "max_occurs": 2,
-            "sequence": 1,
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "e2",
+                    "type": ForwardRef("Base.E2"),
+                    "namespace": "http://xsdtesting",
+                    "max_occurs": 2,
+                },
+                {
+                    "name": "e3",
+                    "type": ForwardRef("Base.E3"),
+                    "namespace": "http://xsdtesting",
+                    "max_occurs": 2,
+                },
+            ),
+            "max_occurs": 4,
         },
     )
-    e3: list[object] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://xsdtesting",
-            "max_occurs": 2,
-            "sequence": 1,
-        },
-    )
+
+    @dataclass(kw_only=True)
+    class E2:
+        content: object | None = field(
+            default=None,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "http://xsdtesting",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class E3:
+        content: object | None = field(
+            default=None,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "http://xsdtesting",
+            },
+        )
 
 
 @dataclass(kw_only=True)

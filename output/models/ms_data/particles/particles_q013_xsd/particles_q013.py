@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 __NAMESPACE__ = "http://xsdtesting"
 
@@ -33,26 +34,48 @@ class R:
             "namespace": "",
         },
     )
-    e1: list[object] = field(
+    e1_or_e2: list[R.E1 | R.E2] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-            "namespace": "",
-            "min_occurs": 2,
-            "max_occurs": 4,
-            "sequence": 1,
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "e1",
+                    "type": ForwardRef("R.E1"),
+                    "namespace": "",
+                    "max_occurs": 4,
+                },
+                {
+                    "name": "e2",
+                    "type": ForwardRef("R.E2"),
+                    "namespace": "",
+                    "max_occurs": 4,
+                },
+            ),
+            "min_occurs": 4,
+            "max_occurs": 8,
         },
     )
-    e2: list[object] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "",
-            "min_occurs": 2,
-            "max_occurs": 4,
-            "sequence": 1,
-        },
-    )
+
+    @dataclass(kw_only=True)
+    class E1:
+        content: object | None = field(
+            default=None,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class E2:
+        content: object | None = field(
+            default=None,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "",
+            },
+        )
 
 
 @dataclass(kw_only=True)

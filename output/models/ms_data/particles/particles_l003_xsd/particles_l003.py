@@ -108,15 +108,6 @@ class R(B):
             "type": "Ignore",
         },
     )
-    c1: list[object] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "",
-            "min_occurs": 1,
-            "max_occurs": 2,
-        },
-    )
     d1: list[object] = field(
         default_factory=list,
         metadata={

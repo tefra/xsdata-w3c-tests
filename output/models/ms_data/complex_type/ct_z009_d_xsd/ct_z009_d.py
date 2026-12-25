@@ -42,8 +42,8 @@ class Root:
 
         @dataclass(kw_only=True)
         class Group2Element1:
-            value: str = field()
+            value: str = field(default="a")
 
         @dataclass(kw_only=True)
         class Group2Element2:
-            value: str = field()
+            value: str = field(default="b")

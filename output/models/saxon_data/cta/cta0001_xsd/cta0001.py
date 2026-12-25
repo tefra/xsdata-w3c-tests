@@ -22,7 +22,7 @@ class MessageType:
     class Meta:
         name = "messageType"
 
-    kind: MessageTypeKind | None = field(
+    kind: str | MessageTypeKind | None = field(
         default=None,
         metadata={
             "type": "Attribute",

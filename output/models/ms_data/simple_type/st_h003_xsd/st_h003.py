@@ -15,7 +15,7 @@ class FooTest:
     class Meta:
         name = "fooTest"
 
-    value: list[ListOfStatesValue | str] = field(
+    value: list[ListOfStatesValue | int] = field(
         default_factory=list,
         metadata={
             "tokens": True,

@@ -12,9 +12,9 @@ obj = Root(
         ],
     ],
     eld_time_stamp_list_b=[
-        '2001-01-01T12:00:00.123-09:00',
-        '2004-01-01T12:00:00.123Z',
-        '2002-01-01T12:00:00.123+09:00',
+        XmlDateTime(2001, 1, 1, 12, 0, 0, 123000000, -540),
+        XmlDateTime(2004, 1, 1, 12, 0, 0, 123000000, 0),
+        XmlDateTime(2002, 1, 1, 12, 0, 0, 123000000, 540),
     ],
     eld_time_stamp_list_c=EldTimeStampListC(
         value=[

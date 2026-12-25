@@ -77,10 +77,10 @@ class Doc:
                     "type": C2,
                 },
             ),
+            "min_occurs": 2,
         },
     )
-    d_or_d: D1 | D2 | None = field(
-        default=None,
+    d_or_d: D1 | D2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -93,5 +93,5 @@ class Doc:
                     "type": D2,
                 },
             ),
-        },
+        }
     )

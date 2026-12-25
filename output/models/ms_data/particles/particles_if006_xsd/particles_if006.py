@@ -11,8 +11,7 @@ class Base:
     class Meta:
         name = "base"
 
-    e1_or_e2: Base.E1 | Base.E2 | None = field(
-        default=None,
+    e1_or_e2: Base.E1 | Base.E2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -27,7 +26,7 @@ class Base:
                     "namespace": "http://xsdtesting",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

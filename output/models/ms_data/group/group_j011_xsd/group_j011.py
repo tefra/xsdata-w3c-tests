@@ -9,8 +9,7 @@ class Elem:
     class Meta:
         name = "elem"
 
-    choice: Elem.B1 | Elem.B2 | Elem.B3 | Elem.B4 | None = field(
-        default=None,
+    choice: Elem.B1 | Elem.B2 | Elem.B3 | Elem.B4 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -35,7 +34,7 @@ class Elem:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

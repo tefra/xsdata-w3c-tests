@@ -48,5 +48,6 @@ class Root:
         metadata={
             "name": "Member1",
             "type": "Element",
+            "min_occurs": 1,
         },
     )

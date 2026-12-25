@@ -84,5 +84,6 @@ class Doc:
                     "type": Wrapper,
                 },
             ),
+            "min_occurs": 1,
         },
     )

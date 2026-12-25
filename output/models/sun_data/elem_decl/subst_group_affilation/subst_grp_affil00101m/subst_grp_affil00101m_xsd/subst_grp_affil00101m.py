@@ -84,5 +84,6 @@ class BookStore:
                     "type": Book,
                 },
             ),
+            "min_occurs": 1,
         },
     )

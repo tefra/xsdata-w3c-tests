@@ -51,6 +51,7 @@ class Doc:
                     "type": ForwardRef("Doc.Appx"),
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

@@ -52,8 +52,7 @@ class S1:
 
 @dataclass(kw_only=True)
 class T:
-    s1_or_s: S1 | S | None = field(
-        default=None,
+    s1_or_s: S1 | S = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -68,7 +67,7 @@ class T:
                     "namespace": "http://www.w3.org/XML/2008/xsdl-exx/ns1",
                 },
             ),
-        },
+        }
     )
     n: N = field(
         metadata={

@@ -13,8 +13,7 @@ class A:
         name = "a"
         namespace = "particles"
 
-    date_or_marked: XmlDate | bool | None = field(
-        default=None,
+    date_or_marked: XmlDate | bool = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -29,5 +28,5 @@ class A:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )

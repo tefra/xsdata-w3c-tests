@@ -62,8 +62,7 @@ class Foo:
     class Meta:
         name = "foo"
 
-    a_or_abc: str | Abc | None = field(
-        default=None,
+    a_or_abc: str | Abc = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -78,7 +77,7 @@ class Foo:
                     "namespace": "ns-a",
                 },
             ),
-        },
+        }
     )
 
 

@@ -35,6 +35,7 @@ class B:
                     "namespace": "",
                 },
             ),
+            "min_occurs": 2,
             "max_occurs": 101,
         },
     )

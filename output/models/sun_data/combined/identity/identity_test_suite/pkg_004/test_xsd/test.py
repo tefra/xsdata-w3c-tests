@@ -26,6 +26,7 @@ class Scope:
                     "type": ForwardRef("Scope.Ref"),
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

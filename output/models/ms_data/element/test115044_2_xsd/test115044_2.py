@@ -35,8 +35,7 @@ class Root:
         name = "root"
         namespace = "foo"
 
-    e1_or_e: E1 | E | None = field(
-        default=None,
+    e1_or_e: E1 | E = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -49,5 +48,5 @@ class Root:
                     "type": E,
                 },
             ),
-        },
+        }
     )

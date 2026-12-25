@@ -7,8 +7,7 @@ __NAMESPACE__ = "http://xsdtesting"
 
 @dataclass(kw_only=True)
 class B:
-    c1_or_c2: str | object | None = field(
-        default=None,
+    c1_or_c2: str | object = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -23,7 +22,7 @@ class B:
                     "namespace": "http://xsdtesting",
                 },
             ),
-        },
+        }
     )
 
 

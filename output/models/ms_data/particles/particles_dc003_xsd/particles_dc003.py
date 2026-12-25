@@ -40,8 +40,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem3_or_elem2: Elem3 | Elem2 | None = field(
-        default=None,
+    elem3_or_elem2: Elem3 | Elem2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -54,5 +53,5 @@ class Doc:
                     "type": Elem2,
                 },
             ),
-        },
+        }
     )

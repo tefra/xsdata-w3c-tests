@@ -22,9 +22,7 @@ class Foo:
         | Foo.C2
         | Foo.C3
         | Foo.C4
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -89,7 +87,7 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

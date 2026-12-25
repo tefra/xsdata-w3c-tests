@@ -9,25 +9,22 @@ class MyType:
     class Meta:
         name = "myType"
 
-    my_element_or_my_element2: MyType.MyElement | MyType.MyElement2 | None = (
-        field(
-            default=None,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "myElement",
-                        "type": ForwardRef("MyType.MyElement"),
-                        "namespace": "",
-                    },
-                    {
-                        "name": "myElement2",
-                        "type": ForwardRef("MyType.MyElement2"),
-                        "namespace": "",
-                    },
-                ),
-            },
-        )
+    my_element_or_my_element2: MyType.MyElement | MyType.MyElement2 = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "myElement",
+                    "type": ForwardRef("MyType.MyElement"),
+                    "namespace": "",
+                },
+                {
+                    "name": "myElement2",
+                    "type": ForwardRef("MyType.MyElement2"),
+                    "namespace": "",
+                },
+            ),
+        }
     )
     my_attr: object | None = field(
         default=None,
@@ -51,6 +48,13 @@ class FooType(MyType):
     class Meta:
         name = "fooType"
 
+    my_element_or_my_element2: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
     my_element2: Any = field(
         init=False,
         default=None,

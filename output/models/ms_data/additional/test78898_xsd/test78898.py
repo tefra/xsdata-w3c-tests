@@ -125,22 +125,25 @@ class M4:
     class Meta:
         name = "m4"
 
-    e41: list[Att2] = field(
+    e41_or_e3: list[Att2 | E3] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-            "namespace": "",
-            "max_occurs": 3,
-            "sequence": 1,
-        },
-    )
-    e3: list[E3] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "e41",
+                    "type": Att2,
+                    "namespace": "",
+                    "max_occurs": 3,
+                },
+                {
+                    "name": "e3",
+                    "type": E3,
+                    "max_occurs": 3,
+                },
+            ),
             "min_occurs": 1,
-            "max_occurs": 3,
-            "sequence": 1,
+            "max_occurs": 6,
         },
     )
     att: int | None = field(

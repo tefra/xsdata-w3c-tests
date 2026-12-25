@@ -10,9 +10,8 @@ class MyType:
         name = "myType"
 
     my_element1_or_my_element2_or_my_element3: (
-        MyType.MyElement1 | MyType.MyElement2 | MyType.MyElement3 | None
+        MyType.MyElement1 | MyType.MyElement2 | MyType.MyElement3
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -32,7 +31,7 @@ class MyType:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
     local_attributes: dict[str, str] = field(
         default_factory=dict,

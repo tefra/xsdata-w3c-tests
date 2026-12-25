@@ -55,5 +55,6 @@ class Root:
                     "type": Head,
                 },
             ),
+            "min_occurs": 1,
         },
     )

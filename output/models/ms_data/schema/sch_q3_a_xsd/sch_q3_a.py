@@ -11,8 +11,7 @@ class BCt:
     class Meta:
         name = "b-ct"
 
-    b1_or_b2: BCt.B1 | BCt.B2 | None = field(
-        default=None,
+    b1_or_b2: BCt.B1 | BCt.B2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -27,7 +26,7 @@ class BCt:
                     "namespace": "ns-a",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

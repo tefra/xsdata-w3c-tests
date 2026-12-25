@@ -25,6 +25,7 @@ class FooType:
                     "namespace": "",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

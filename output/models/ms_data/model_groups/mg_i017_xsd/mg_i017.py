@@ -10,17 +10,8 @@ class Foo:
         name = "foo"
 
     choice: (
-        Foo.C1
-        | Foo.C2
-        | Foo.C3
-        | Foo.C4
-        | Foo.S1
-        | Foo.S2
-        | Foo.S3
-        | Foo.S4
-        | None
+        Foo.C1 | Foo.C2 | Foo.C3 | Foo.C4 | Foo.S1 | Foo.S2 | Foo.S3 | Foo.S4
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -65,7 +56,7 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

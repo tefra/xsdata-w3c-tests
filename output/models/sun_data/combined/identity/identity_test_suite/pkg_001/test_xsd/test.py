@@ -27,6 +27,7 @@ class Root:
                     "type": ForwardRef("Root.Ref"),
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

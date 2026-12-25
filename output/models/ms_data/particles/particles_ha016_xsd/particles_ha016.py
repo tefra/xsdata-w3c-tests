@@ -26,6 +26,7 @@ class Doc:
                     "type": ForwardRef("Doc.Bar"),
                 },
             ),
+            "min_occurs": 2,
             "max_occurs": 2,
         },
     )

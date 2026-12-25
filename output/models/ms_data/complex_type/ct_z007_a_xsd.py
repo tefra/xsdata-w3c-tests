@@ -156,5 +156,6 @@ class Customers:
             "name": "MyCustomer",
             "type": "Element",
             "namespace": "urn:xmlns:25hoursaday-com:address",
+            "min_occurs": 1,
         },
     )

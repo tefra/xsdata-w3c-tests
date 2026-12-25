@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 __NAMESPACE__ = "http://chess/ns/"
 
@@ -10,23 +11,33 @@ class T1:
     class Meta:
         name = "t1"
 
-    white: list[str] = field(
+    white_or_black: list[T1.White | T1.Black] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-            "namespace": "http://chess/ns/",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "white",
+                    "type": ForwardRef("T1.White"),
+                    "namespace": "http://chess/ns/",
+                },
+                {
+                    "name": "black",
+                    "type": ForwardRef("T1.Black"),
+                    "namespace": "http://chess/ns/",
+                },
+            ),
             "min_occurs": 1,
-            "sequence": 1,
         },
     )
-    black: list[str] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://chess/ns/",
-            "sequence": 1,
-        },
-    )
+
+    @dataclass(kw_only=True)
+    class White:
+        value: str = field()
+
+    @dataclass(kw_only=True)
+    class Black:
+        value: str = field()
 
 
 @dataclass(kw_only=True)

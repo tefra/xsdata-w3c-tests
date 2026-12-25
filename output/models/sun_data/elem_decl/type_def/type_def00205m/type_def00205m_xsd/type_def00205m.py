@@ -40,9 +40,8 @@ class Root:
         namespace = "ElemDecl/typeDef"
 
     any_type_element_or_default_type_element: (
-        AnyTypeElement | DefaultTypeElement | None
+        AnyTypeElement | DefaultTypeElement
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -55,5 +54,5 @@ class Root:
                     "type": DefaultTypeElement,
                 },
             ),
-        },
+        }
     )

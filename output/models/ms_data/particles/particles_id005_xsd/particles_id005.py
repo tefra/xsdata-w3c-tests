@@ -28,6 +28,7 @@ class Base:
                     "namespace": "http://xsdtesting",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

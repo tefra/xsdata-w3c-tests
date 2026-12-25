@@ -16,12 +16,11 @@ class E:
 
 @dataclass(kw_only=True)
 class T:
-    e: E | None = field(
-        default=None,
+    e: E = field(
         metadata={
             "type": "Element",
             "namespace": "http://www.w3.org/XML/2008/xsdl-exx/ns1",
-        },
+        }
     )
     e1: int = field(
         metadata={

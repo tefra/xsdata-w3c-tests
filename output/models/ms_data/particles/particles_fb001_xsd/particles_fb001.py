@@ -11,8 +11,7 @@ class Base:
     class Meta:
         name = "base"
 
-    c1_or_c2: Base.C1 | Base.C2 | None = field(
-        default=None,
+    c1_or_c2: Base.C1 | Base.C2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -27,7 +26,7 @@ class Base:
                     "namespace": "http://xsdtesting",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)
@@ -57,8 +56,7 @@ class Doc(Base):
         name = "doc"
         namespace = "http://xsdtesting"
 
-    g1_or_g2: Doc.G1 | Doc.G2 | None = field(
-        default=None,
+    g1_or_g2: Doc.G1 | Doc.G2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -71,7 +69,7 @@ class Doc(Base):
                     "type": ForwardRef("Doc.G2"),
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

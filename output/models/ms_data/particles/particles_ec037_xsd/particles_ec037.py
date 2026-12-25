@@ -28,6 +28,7 @@ class Doc:
                     "max_occurs": 4,
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 4,
         },
     )

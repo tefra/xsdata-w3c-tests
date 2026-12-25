@@ -63,6 +63,7 @@ class Nametest:
                     "namespace": "a",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

@@ -10,12 +10,11 @@ class Foo:
     class Meta:
         name = "foo"
 
-    a: str | None = field(
-        default=None,
+    a: str = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )
 
 

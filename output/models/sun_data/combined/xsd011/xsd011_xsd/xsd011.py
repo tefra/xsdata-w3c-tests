@@ -79,5 +79,6 @@ class Root:
                     "nillable": True,
                 },
             ),
+            "min_occurs": 1,
         },
     )

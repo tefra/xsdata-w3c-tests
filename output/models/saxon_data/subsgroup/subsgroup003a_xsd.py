@@ -96,5 +96,6 @@ class Command:
                     "namespace": "http://www.myexample.com/actions/data",
                 },
             ),
+            "min_occurs": 1,
         },
     )

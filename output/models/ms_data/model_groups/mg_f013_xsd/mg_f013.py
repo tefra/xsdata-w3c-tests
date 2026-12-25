@@ -16,8 +16,7 @@ class Foo:
             "namespace": "",
         },
     )
-    b_or_b2: Foo.B | Foo.B2 | None = field(
-        default=None,
+    b_or_b2: Foo.B | Foo.B2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -32,7 +31,7 @@ class Foo:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )
     c: bool = field(
         metadata={

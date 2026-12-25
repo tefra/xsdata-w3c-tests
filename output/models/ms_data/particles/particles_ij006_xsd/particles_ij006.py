@@ -28,6 +28,7 @@ class Foo:
                     "namespace": "http://xsdtesting",
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 5,
         },
     )
@@ -61,8 +62,7 @@ class Bar(Foo):
 
 @dataclass(kw_only=True)
 class B:
-    c1_or_c2: Bar | object | None = field(
-        default=None,
+    c1_or_c2: Bar | object = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -77,7 +77,7 @@ class B:
                     "namespace": "http://xsdtesting",
                 },
             ),
-        },
+        }
     )
 
 

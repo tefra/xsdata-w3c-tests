@@ -38,8 +38,7 @@ class T:
     class Meta:
         name = "t"
 
-    r2_or_r: R2 | R | None = field(
-        default=None,
+    r2_or_r: R2 | R = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -52,7 +51,7 @@ class T:
                     "type": R,
                 },
             ),
-        },
+        }
     )
 
 

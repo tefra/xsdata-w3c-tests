@@ -22,6 +22,7 @@ class NewDataSet:
                     "namespace": "",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

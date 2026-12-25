@@ -27,6 +27,7 @@ class Doc:
                     "pattern": r"\c[\c\d]*",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

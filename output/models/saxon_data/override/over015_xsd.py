@@ -61,5 +61,6 @@ class Doc:
                     "type": NotaFooBar,
                 },
             ),
+            "min_occurs": 1,
         },
     )

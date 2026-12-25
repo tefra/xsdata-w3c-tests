@@ -39,8 +39,7 @@ class Doc(Base):
     class Meta:
         name = "doc"
 
-    c1_or_c2: Doc.C1 | Doc.C2 | None = field(
-        default=None,
+    c1_or_c2: Doc.C1 | Doc.C2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -53,7 +52,7 @@ class Doc(Base):
                     "type": ForwardRef("Doc.C2"),
                 },
             ),
-        },
+        }
     )
 
     @dataclass(kw_only=True)

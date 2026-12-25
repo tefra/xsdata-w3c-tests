@@ -13,8 +13,7 @@ class A:
         name = "a"
         namespace = "compositor"
 
-    date_or_time: XmlDate | XmlTime | None = field(
-        default=None,
+    date_or_time: XmlDate | XmlTime = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -29,5 +28,5 @@ class A:
                     "namespace": "",
                 },
             ),
-        },
+        }
     )

@@ -36,8 +36,7 @@ class Base:
     class Meta:
         name = "base"
 
-    e1_or_e2: A | object | None = field(
-        default=None,
+    e1_or_e2: A | object = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -52,7 +51,7 @@ class Base:
                     "namespace": "http://xsdtesting",
                 },
             ),
-        },
+        }
     )
 
 

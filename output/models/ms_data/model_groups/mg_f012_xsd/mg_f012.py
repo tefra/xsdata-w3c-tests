@@ -9,12 +9,11 @@ class Foo:
     class Meta:
         name = "foo"
 
-    c: bool | None = field(
-        default=None,
+    c: bool = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )
     w3_org_1999_xhtml_element: list[object] = field(
         default_factory=list,

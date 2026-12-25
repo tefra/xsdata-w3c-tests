@@ -37,12 +37,11 @@ class D:
             "namespace": "##any",
         },
     )
-    z: int | None = field(
-        default=None,
+    z: int = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )
 
 

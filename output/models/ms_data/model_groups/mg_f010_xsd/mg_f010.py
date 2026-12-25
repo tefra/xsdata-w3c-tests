@@ -30,12 +30,11 @@ class Foo:
             "namespace": "",
         },
     )
-    c: bool | None = field(
-        default=None,
+    c: bool = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )
     b_or_b2: Foo.B | Foo.B2 | None = field(
         default=None,

@@ -13,6 +13,7 @@ class Doc:
         metadata={
             "type": "Element",
             "namespace": "",
+            "min_occurs": 1,
             "pattern": r"a*b{2,4}c{0}",
         },
     )

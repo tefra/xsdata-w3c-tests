@@ -48,12 +48,11 @@ class Foo:
             "namespace": "",
         }
     )
-    c: bool | None = field(
-        default=None,
+    c: bool = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )
 
     @dataclass(kw_only=True)

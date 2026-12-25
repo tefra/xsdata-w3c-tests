@@ -102,6 +102,7 @@ class Doc:
         metadata={
             "name": "RootContainer",
             "type": "Element",
+            "min_occurs": 1,
             "max_occurs": 100,
         },
     )

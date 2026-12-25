@@ -72,10 +72,9 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: Derived | None = field(
-        default=None,
+    elem: Derived = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )

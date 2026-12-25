@@ -90,6 +90,15 @@ class R(B):
             "type": "Ignore",
         },
     )
+    c1: list[object] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "",
+            "min_occurs": 2,
+            "max_occurs": 2,
+        },
+    )
 
 
 @dataclass(kw_only=True)
@@ -98,10 +107,9 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: R | None = field(
-        default=None,
+    elem: R = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )

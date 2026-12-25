@@ -32,6 +32,7 @@ class R(B):
         metadata={
             "type": "Element",
             "namespace": "",
+            "min_occurs": 4,
             "max_occurs": 4,
         },
     )
@@ -43,10 +44,9 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: R | None = field(
-        default=None,
+    elem: R = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )

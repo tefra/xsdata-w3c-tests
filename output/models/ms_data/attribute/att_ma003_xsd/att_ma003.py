@@ -11,11 +11,10 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: Doc.Elem | None = field(
-        default=None,
+    elem: Doc.Elem = field(
         metadata={
             "type": "Element",
-        },
+        }
     )
     ga1: int | None = field(
         default=None,

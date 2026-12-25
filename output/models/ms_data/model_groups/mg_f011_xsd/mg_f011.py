@@ -35,12 +35,11 @@ class Foo:
             "process_contents": "skip",
         },
     )
-    c: bool | None = field(
-        default=None,
+    c: bool = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )
     a: int = field(
         metadata={

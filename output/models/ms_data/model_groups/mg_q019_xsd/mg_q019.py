@@ -8,12 +8,11 @@ class Bar:
     class Meta:
         name = "bar"
 
-    e1: str | None = field(
-        default=None,
+    e1: str = field(
         metadata={
             "type": "Element",
             "namespace": "",
-        },
+        }
     )
 
 

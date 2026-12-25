@@ -38,3 +38,5 @@ class Root:
 class E(Answer):
     class Meta:
         namespace = "ElemDecl/valueConstraint"
+
+    value: bool = field(init=False, default=True)

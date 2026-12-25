@@ -40,6 +40,7 @@ class R:
             "namespace": "",
             "min_occurs": 2,
             "max_occurs": 4,
+            "sequence": 1,
         },
     )
     e2: list[object] = field(
@@ -49,6 +50,7 @@ class R:
             "namespace": "",
             "min_occurs": 2,
             "max_occurs": 4,
+            "sequence": 1,
         },
     )
 

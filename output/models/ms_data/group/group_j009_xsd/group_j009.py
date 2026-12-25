@@ -14,6 +14,7 @@ class Elem:
             "type": "Element",
             "namespace": "",
             "max_occurs": 99999999999,
+            "sequence": 1,
         },
     )
     b2: list[object] = field(
@@ -22,6 +23,7 @@ class Elem:
             "type": "Element",
             "namespace": "",
             "max_occurs": 99999999999,
+            "sequence": 1,
         },
     )
 

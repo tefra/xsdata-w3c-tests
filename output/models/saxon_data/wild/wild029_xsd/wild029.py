@@ -15,7 +15,6 @@ class Eden:
             "namespace": "",
             "min_occurs": 3,
             "max_occurs": 3,
-            "sequence": 1,
         },
     )
     any_element: object | None = field(

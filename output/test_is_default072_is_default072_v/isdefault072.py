@@ -7,9 +7,11 @@ obj = Array(
     item=[
         AnyElement(
             qname='Item',
+            text='',
             children=[
                 AnyElement(
                     qname='{http://tempuri.org/Suites/Serialization}color',
+                    text='',
                     children=[
                         AnyElement(
                             qname='{http://tempuri.org/Suites/Serialization}colorId',

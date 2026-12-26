@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any, ForwardRef
+from typing import ForwardRef
 
 __NAMESPACE__ = "http://xsdtesting"
 
@@ -69,13 +69,6 @@ class B:
 
 @dataclass(kw_only=True)
 class R(B):
-    e1_or_e3: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     e2: list[object] = field(
         default_factory=list,
         metadata={

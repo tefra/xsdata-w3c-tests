@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any, ForwardRef
+from typing import ForwardRef
 
 __NAMESPACE__ = "http://xsdtesting"
 
@@ -57,13 +57,6 @@ class Doc(Base):
         name = "doc"
         namespace = "http://xsdtesting"
 
-    e2: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     e3: object | None = field(
         default=None,
         metadata={

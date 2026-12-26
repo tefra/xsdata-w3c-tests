@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any, ForwardRef
+from typing import ForwardRef
 
 
 @dataclass(kw_only=True)
@@ -50,14 +50,6 @@ class MyType:
 class FooType(MyType):
     class Meta:
         name = "fooType"
-
-    my_element: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
 
 
 @dataclass(kw_only=True)

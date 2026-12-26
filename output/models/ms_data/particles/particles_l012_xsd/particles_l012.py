@@ -109,20 +109,6 @@ class R(B):
             "type": "Ignore",
         },
     )
-    c2: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-    d2: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     d1: object | None = field(
         default=None,
         metadata={

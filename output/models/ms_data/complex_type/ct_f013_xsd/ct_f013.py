@@ -55,13 +55,6 @@ class FooType(MyType):
             "type": "Ignore",
         },
     )
-    my_element2: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     my_element: str = field(
         metadata={
             "name": "myElement",

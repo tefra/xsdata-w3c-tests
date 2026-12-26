@@ -12,11 +12,11 @@ obj = Root(
         ),
         Item(
             any_element=AnyElement(
-                text='abc',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}anySimpleType',
-                }
-            )
+                text='abc'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}anySimpleType',
+            }
         ),
     ]
 )

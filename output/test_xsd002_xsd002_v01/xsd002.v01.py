@@ -43,12 +43,12 @@ obj = Root(
                             ),
                         ]
                     ),
-                ],
-                attributes={
-                    'attributes': 'are',
-                    'also': 'ignored',
-                }
-            )
+                ]
+            ),
+            any_attributes={
+                'attributes': 'are',
+                'also': 'ignored',
+            }
         ),
     ]
 )

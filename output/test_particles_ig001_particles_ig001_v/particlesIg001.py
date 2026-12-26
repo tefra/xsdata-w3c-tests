@@ -6,10 +6,10 @@ from xsdata.formats.dataclass.models.generics import AnyElement
 obj = Doc(
     e1_or_e2=Base.E2(
         content=AnyElement(
-            text='a',
-            attributes={
-                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}Name',
-            }
-        )
+            text='a'
+        ),
+        any_attributes={
+            '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}Name',
+        }
     )
 )

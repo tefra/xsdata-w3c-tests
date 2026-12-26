@@ -5,5 +5,8 @@ from output.models.sun_data.agroup_def.ag_target_ns.ag_target_ns00101m.ag_target
 obj = Root(
     any_element=ElementWithAttr(
         number=157
-    )
+    ),
+    any_attributes={
+        '{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'AttrGroup/targetNS AG_targetNS00101m1_p.xsd',
+    }
 )

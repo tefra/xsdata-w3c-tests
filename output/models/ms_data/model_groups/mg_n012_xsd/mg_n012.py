@@ -78,7 +78,14 @@ class Foo:
             default=None,
             metadata={
                 "type": "Wildcard",
-                "namespace": "",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: dict[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 
@@ -88,7 +95,14 @@ class Foo:
             default=None,
             metadata={
                 "type": "Wildcard",
-                "namespace": "",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: dict[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 
@@ -98,7 +112,14 @@ class Foo:
             default=None,
             metadata={
                 "type": "Wildcard",
-                "namespace": "",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: dict[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 
@@ -108,7 +129,14 @@ class Foo:
             default=None,
             metadata={
                 "type": "Wildcard",
-                "namespace": "",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: dict[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 

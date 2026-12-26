@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<td:root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:td="AttrDecl/scope">
+<td:root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:td="AttrDecl/scope" xsi:schemaLocation="AttrDecl/scope AD_scope00101m1.xsd">
   <td:elementWithAttr td:number="123"/>
 </td:root>

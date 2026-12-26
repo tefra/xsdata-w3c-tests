@@ -15,6 +15,13 @@ class A:
             "namespace": "##any",
         },
     )
+    any_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##any",
+        },
+    )
 
 
 @dataclass(kw_only=True)
@@ -40,6 +47,13 @@ class B:
         default=None,
         metadata={
             "type": "Wildcard",
+            "namespace": "##any",
+        },
+    )
+    any_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
             "namespace": "##any",
         },
     )

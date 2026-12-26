@@ -12,123 +12,123 @@ obj = Root(
         ),
         Item(
             any_element=AnyElement(
-                text='123',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}int',
-                }
-            )
+                text='123'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}int',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='4.56',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}float',
-                }
-            )
+                text='4.56'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}float',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='this is a string',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}string',
-                }
-            )
+                text='this is a string'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}string',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='false',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}boolean',
-                }
-            )
+                text='false'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}boolean',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='45',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}decimal',
-                }
-            )
+                text='45'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}decimal',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='P1347Y',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}duration',
-                }
-            )
+                text='P1347Y'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}duration',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='1999-05-31T13:20:00-05:00',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}dateTime',
-                }
-            )
+                text='1999-05-31T13:20:00-05:00'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}dateTime',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='13:20:00-05:00',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}time',
-                }
-            )
+                text='13:20:00-05:00'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}time',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='1999-05-31',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}date',
-                }
-            )
+                text='1999-05-31'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}date',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='1999',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}gYear',
-                }
-            )
+                text='1999'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}gYear',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='--02-13',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}gMonthDay',
-                }
-            )
+                text='--02-13'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}gMonthDay',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='abcd',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}hexBinary',
-                }
-            )
+                text='abcd'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}hexBinary',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='http://tempuri',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}anyURI',
-                }
-            )
+                text='http://tempuri'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}anyURI',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='123',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}anySimpleType',
-                }
-            )
+                text='123'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}anySimpleType',
+            }
         ),
         Item(
             any_element=AnyElement(
-                text='123',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}anyType',
-                }
-            )
+                text='123'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}anyType',
+            }
         ),
     ]
 )

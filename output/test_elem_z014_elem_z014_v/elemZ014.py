@@ -10,5 +10,8 @@ obj = RootElem(
             a='hello'
         ),
         type='{urn-klondike-test}ctype_foo'
-    )
+    ),
+    any_attributes={
+        '{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'urn-klondike-test elemZ014.xsd',
+    }
 )

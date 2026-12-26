@@ -10,9 +10,9 @@ obj = A(
             B(
 
             ),
-        ],
-        attributes={
-            '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}anyType',
-        }
-    )
+        ]
+    ),
+    any_attributes={
+        '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}anyType',
+    }
 )

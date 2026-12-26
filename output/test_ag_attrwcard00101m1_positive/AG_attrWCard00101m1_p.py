@@ -15,5 +15,8 @@ obj = Root(
                 }
             ),
         ]
-    )
+    ),
+    any_attributes={
+        '{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'AttrGroup/attrWCard AG_attrWCard00101m1.xsd',
+    }
 )

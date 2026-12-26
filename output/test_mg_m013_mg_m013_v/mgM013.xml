@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<doc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<doc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="mgM013.xsd">
   <foo>
     <e1/>
     <e2/>

@@ -109,6 +109,18 @@ class R(B):
             "type": "Ignore",
         },
     )
+    c1_or_c2: Mixed = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "c1",
+                    "type": Mixed,
+                    "namespace": "",
+                },
+            ),
+        }
+    )
     d1: object | None = field(
         default=None,
         metadata={

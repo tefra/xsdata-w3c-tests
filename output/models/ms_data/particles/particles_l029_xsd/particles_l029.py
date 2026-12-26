@@ -88,6 +88,18 @@ class R(B):
             "type": "Ignore",
         },
     )
+    foo_or_c2: Foo = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "foo",
+                    "type": Foo,
+                    "namespace": "http://xsdtesting",
+                },
+            ),
+        }
+    )
     d1: object | None = field(
         default=None,
         metadata={

@@ -76,6 +76,14 @@ class Ct3:
             default=None,
             metadata={
                 "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: dict[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 
@@ -112,6 +120,14 @@ class Ct4:
             default=None,
             metadata={
                 "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: dict[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 
@@ -170,6 +186,13 @@ class Element1:
             "namespace": "##any",
         },
     )
+    any_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##any",
+        },
+    )
 
 
 @dataclass(kw_only=True)
@@ -184,6 +207,13 @@ class Element2:
             "namespace": "##any",
         },
     )
+    any_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##any",
+        },
+    )
 
 
 @dataclass(kw_only=True)
@@ -195,6 +225,13 @@ class Element3:
         default=None,
         metadata={
             "type": "Wildcard",
+            "namespace": "##any",
+        },
+    )
+    any_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
             "namespace": "##any",
         },
     )

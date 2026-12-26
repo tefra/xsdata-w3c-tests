@@ -8,11 +8,11 @@ obj = Doc(
     elem=R(
         c1_or_c2=B.C1(
             content=AnyElement(
-                text='1',
-                attributes={
-                    '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}int',
-                }
-            )
+                text='1'
+            ),
+            any_attributes={
+                '{http://www.w3.org/2001/XMLSchema-instance}type': '{http://www.w3.org/2001/XMLSchema}int',
+            }
         ),
         d1='testing'
     )

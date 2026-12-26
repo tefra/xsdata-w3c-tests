@@ -10,5 +10,8 @@ obj = RootElem(
             a='hello'
         ),
         type='{http://xsdtesting}ctype_foo'
-    )
+    ),
+    any_attributes={
+        '{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://xsdtesting wildZ004.xsd',
+    }
 )

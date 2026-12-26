@@ -52,7 +52,14 @@ class BCt:
             default=None,
             metadata={
                 "type": "Wildcard",
-                "namespace": "ns-a",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: dict[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 
@@ -62,7 +69,14 @@ class BCt:
             default=None,
             metadata={
                 "type": "Wildcard",
-                "namespace": "ns-a",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: dict[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 
@@ -72,7 +86,14 @@ class BCt:
             default=None,
             metadata={
                 "type": "Wildcard",
-                "namespace": "ns-a",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: dict[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 
@@ -82,7 +103,14 @@ class BCt:
             default=None,
             metadata={
                 "type": "Wildcard",
-                "namespace": "ns-a",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: dict[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 

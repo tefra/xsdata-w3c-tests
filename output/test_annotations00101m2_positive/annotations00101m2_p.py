@@ -2,5 +2,7 @@ from output.models.sun_data.schema.annotations.annotations00101m.annotations0010
 
 
 obj = Root(
-
+    any_attributes={
+        '{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'Schema/annotations annotations00101m2.xsd',
+    }
 )

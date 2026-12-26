@@ -6,5 +6,8 @@ obj = Root(
     any_element=AnyElement(
         qname='{ns-b}abc',
         text=''
-    )
+    ),
+    any_attributes={
+        '{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'ns-a addB076.xsd',
+    }
 )

@@ -7,6 +7,14 @@ on:
   pull_request:
     branches: [main]
 
+# A new push to a PR cancels its running checks; every push to main runs in full
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
 jobs:
   build:
     name: Models
@@ -16,13 +24,14 @@ jobs:
         with:
           submodules: "recursive"
       - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: "3.13"
+          activate-environment: true
+          # Restoring the cache takes longer than the downloads it saves
+          enable-cache: false
       - name: Install dependencies
-        run: |
-          pip install --upgrade pip
-          pip install -r requirements.txt
+        run: uv pip install -r requirements.txt
       - name: Build
         run: |
           pytest -n auto --mode build
@@ -43,13 +52,14 @@ jobs:
         with:
           submodules: "recursive"
       - name: Set up Python ${{ matrix.python }}
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: ${{ matrix.python }}
+          activate-environment: true
+          # Restoring the cache takes longer than the downloads it saves
+          enable-cache: false
       - name: Install dependencies
-        run: |
-          pip install --upgrade pip
-          pip install -r requirements.txt
+        run: uv pip install -r requirements.txt
       - name: Test
         run: |
           pytest -n auto --mode xsd

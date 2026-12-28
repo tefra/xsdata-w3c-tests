@@ -21,6 +21,8 @@ class Uid:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
+            "min_inclusive": 8,
+            "max_inclusive": 72,
         },
     )
     val: str | None = field(

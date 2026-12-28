@@ -17,6 +17,7 @@ class Root:
 
     value: str | TPredefinedLnclassEnum = field(
         metadata={
+            "min_length": 1,
             "pattern": r"\p{Lu}+",
         }
     )

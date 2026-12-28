@@ -16,6 +16,7 @@ class Root:
     value: list[str | List2] = field(
         default_factory=list,
         metadata={
+            "max_length": 4,
             "tokens": True,
         },
     )

@@ -26,7 +26,6 @@ class Root:
             "name": "eldTimeUnionA",
             "type": "Element",
             "namespace": "",
-            "explicit_timezone": "required",
         },
     )
     eld_time_union_b: list[XmlDateTime | int] = field(
@@ -35,7 +34,6 @@ class Root:
             "name": "eldTimeUnionB",
             "type": "Element",
             "namespace": "",
-            "explicit_timezone": "prohibited",
         },
     )
     eld_time_union_c: list[str | int | XmlDateTime] = field(
@@ -44,6 +42,5 @@ class Root:
             "name": "eldTimeUnionC",
             "type": "Element",
             "namespace": "",
-            "explicit_timezone": "optional",
         },
     )

@@ -42,8 +42,4 @@ class Root:
 
     @dataclass(kw_only=True)
     class Child2:
-        value: bool | str = field(
-            metadata={
-                "min_length": 5,
-            }
-        )
+        value: bool | str = field()

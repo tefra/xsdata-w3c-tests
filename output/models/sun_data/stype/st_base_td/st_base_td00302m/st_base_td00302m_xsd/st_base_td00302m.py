@@ -14,6 +14,6 @@ class Test:
     value: str = field(
         metadata={
             "max_length": 3,
-            "pattern": r"b+",
+            "pattern": r"a+|b+",
         }
     )

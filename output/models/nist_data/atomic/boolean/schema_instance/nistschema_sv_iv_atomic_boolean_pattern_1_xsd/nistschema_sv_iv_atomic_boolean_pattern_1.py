@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicBooleanPattern1:
 
     value: str = field(
         metadata={
-            "pattern": r"[1]{1}",
+            "pattern": r"^(?:[1]{1})$",
         }
     )

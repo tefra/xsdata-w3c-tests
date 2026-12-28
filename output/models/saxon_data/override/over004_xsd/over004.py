@@ -10,6 +10,6 @@ class Para:
 
     value: str = field(
         metadata={
-            "pattern": r"[0-9]+-[0-9]+-[0-9]+",
+            "pattern": r"^(?:[0-9]+-[0-9]+-[0-9]+)$",
         }
     )

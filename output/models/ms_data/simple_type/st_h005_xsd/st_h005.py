@@ -11,7 +11,7 @@ class FooTest:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"[0-8]{5}",
+            "pattern": r"^(?:[0-8]{5})$",
             "tokens": True,
         },
     )

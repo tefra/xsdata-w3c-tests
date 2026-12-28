@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsThaana}+",
+            "pattern": r"^(?:[\u0780-\u07bf]+)$",
         },
     )
 

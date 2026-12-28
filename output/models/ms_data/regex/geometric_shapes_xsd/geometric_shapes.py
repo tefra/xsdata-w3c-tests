@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsGeometricShapes}+",
+            "pattern": r"^(?:[\u25a0-\u25ff]+)$",
         },
     )

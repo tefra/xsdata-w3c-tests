@@ -13,7 +13,7 @@ class Element:
     value: str = field(
         default="1.0e-2",
         metadata={
-            "pattern": r"...[Ee]..",
+            "pattern": r"^(?:...[Ee]..)$",
         },
     )
 

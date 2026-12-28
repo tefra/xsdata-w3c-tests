@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsMyanmar}+",
+            "pattern": r"^(?:[\u1000-\u109f]+)$",
         },
     )

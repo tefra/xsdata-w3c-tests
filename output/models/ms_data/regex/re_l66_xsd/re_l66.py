@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsKanbun}+",
+            "pattern": r"^(?:[\u3190-\u319f]+)$",
         },
     )
 

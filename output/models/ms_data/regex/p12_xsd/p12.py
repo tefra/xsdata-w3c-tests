@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[123]+|[abc]+",
+            "pattern": r"^(?:[123]+|[abc]+)$",
         },
     )
 

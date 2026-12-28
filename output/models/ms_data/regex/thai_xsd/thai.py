@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsThai}+",
+            "pattern": r"^(?:[\u0e00-\u0e7f]+)$",
         },
     )

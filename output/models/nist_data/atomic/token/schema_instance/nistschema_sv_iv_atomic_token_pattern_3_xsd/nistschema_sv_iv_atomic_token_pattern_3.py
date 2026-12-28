@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicTokenPattern3:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{1,5}\s([A-Z][a-z]{1,20}\s){4}Street\s([A-Z][a-z]{1,20}\s){3},\s[A-Z]{2}\s13653",
+            "pattern": r"^(?:\d{1,5}[\t\n\r ]([A-Z][a-z]{1,20}[\t\n\r ]){4}Street[\t\n\r ]([A-Z][a-z]{1,20}[\t\n\r ]){3},[\t\n\r ][A-Z]{2}[\t\n\r ]13653)$",
         }
     )

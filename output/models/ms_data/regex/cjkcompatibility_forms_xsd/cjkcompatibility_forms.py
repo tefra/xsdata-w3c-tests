@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsCJKCompatibilityForms}+",
+            "pattern": r"^(?:[\ufe30-\ufe4f]+)$",
         },
     )

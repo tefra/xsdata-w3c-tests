@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsCherokee}+",
+            "pattern": r"^(?:[\u13a0-\u13ff]+)$",
         },
     )

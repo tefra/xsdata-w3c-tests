@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicDatePattern1:
 
     value: str = field(
         metadata={
-            "pattern": r"\d\d58-0\d-\d8",
+            "pattern": r"^(?:\d\d58-0\d-\d8)$",
         }
     )

@@ -21,7 +21,7 @@ class GlobalPreDefinedType:
 
     value: str = field(
         metadata={
-            "pattern": r"1|true",
+            "pattern": r"^(?:1|true)$",
         }
     )
 
@@ -54,7 +54,7 @@ class ComplexType:
             "name": "LocalPreDefinedType",
             "type": "Element",
             "namespace": "",
-            "pattern": r"1|true",
+            "pattern": r"^(?:1|true)$",
         }
     )
     local_inline: str = field(
@@ -62,7 +62,7 @@ class ComplexType:
             "name": "LocalInline",
             "type": "Element",
             "namespace": "",
-            "pattern": r"0|false",
+            "pattern": r"^(?:0|false)$",
         }
     )
 

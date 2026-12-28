@@ -14,7 +14,7 @@ class NistschemaSvIvListIntegerPattern3:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"\-\d{18} \-\d{9} \-\d{5} \-\d{1} \d{3} \d{7} \d{18}",
+            "pattern": r"^(?:\-\d{18} \-\d{9} \-\d{5} \-\d{1} \d{3} \d{7} \d{18})$",
             "tokens": True,
         },
     )

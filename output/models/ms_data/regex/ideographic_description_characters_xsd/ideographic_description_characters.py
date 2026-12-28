@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsIdeographicDescriptionCharacters}+",
+            "pattern": r"^(?:[\u2ff0-\u2fff]+)$",
         },
     )

@@ -20,7 +20,7 @@ class Root:
             "min_occurs": 1,
             "min_inclusive": "2000-02-01T00:00:00+09:00",
             "max_exclusive": "2002-02-01T00:00:00+09:00",
-            "pattern": r"[1-2][0][0][0-9][-][0-1][1-2][-][0-3][1-8][T]*.*",
+            "pattern": r"^(?:[1-2][0][0][0-9][-][0-1][1-2][-][0-3][1-8][T]*.*)$",
         },
     )
     el_max_exclusive_min_exclusive: list[str] = field(
@@ -32,7 +32,7 @@ class Root:
             "min_occurs": 1,
             "min_exclusive": "2000-02-01T00:00:00+09:00",
             "max_exclusive": "2002-02-01T00:00:00+09:00",
-            "pattern": r"[1-2][0][0][0-9][-][0-1][1-2][-][0-3][1-8][T]*.*",
+            "pattern": r"^(?:[1-2][0][0][0-9][-][0-1][1-2][-][0-3][1-8][T]*.*)$",
         },
     )
     el_max_exclusive_max_inclusive: list[str] = field(
@@ -44,7 +44,7 @@ class Root:
             "min_occurs": 1,
             "max_exclusive": "2002-02-01T00:00:00+09:00",
             "max_inclusive": "2002-01-31T23:59:59+09:00",
-            "pattern": r"[1-2][0][0][0-9][-][0-1][1-2][-][0-3][1-8][T]*.*",
+            "pattern": r"^(?:[1-2][0][0][0-9][-][0-1][1-2][-][0-3][1-8][T]*.*)$",
         },
     )
     el_max_exclusive_max_exclusive: list[str] = field(
@@ -55,6 +55,6 @@ class Root:
             "namespace": "",
             "min_occurs": 1,
             "max_exclusive": "2002-02-01T00:00:00+09:00",
-            "pattern": r"[1-2][0][0][0-9][-][0-1][1-2][-][0-3][1-8][T]*.*",
+            "pattern": r"^(?:[1-2][0][0][0-9][-][0-1][1-2][-][0-3][1-8][T]*.*)$",
         },
     )

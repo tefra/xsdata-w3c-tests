@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsHiragana}+",
+            "pattern": r"^(?:[\u3040-\u309f]+)$",
         },
     )
 

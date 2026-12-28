@@ -14,7 +14,7 @@ class NistschemaSvIvListGYearPattern1:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"\d\d81 \d\d41 18\d\d \d\d64 19\d\d \d\d72 \d\d38 \d\d27",
+            "pattern": r"^(?:\d\d81 \d\d41 18\d\d \d\d64 19\d\d \d\d72 \d\d38 \d\d27)$",
             "tokens": True,
         },
     )

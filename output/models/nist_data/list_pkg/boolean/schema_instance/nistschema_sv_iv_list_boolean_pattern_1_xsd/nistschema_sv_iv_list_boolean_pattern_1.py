@@ -14,7 +14,7 @@ class NistschemaSvIvListBooleanPattern1:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"true [0]{1} [0]{1} false [1]{1} false",
+            "pattern": r"^(?:true [0]{1} [0]{1} false [1]{1} false)$",
             "tokens": True,
         },
     )

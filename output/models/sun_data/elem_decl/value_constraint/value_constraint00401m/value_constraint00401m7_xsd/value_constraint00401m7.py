@@ -13,7 +13,7 @@ class E:
     value: str = field(
         default="true",
         metadata={
-            "pattern": r"true",
+            "pattern": r"^(?:true)$",
         },
     )
 

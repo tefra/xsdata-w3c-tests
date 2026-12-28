@@ -16,6 +16,6 @@ class Root:
             "name": "elfltUnionC",
             "type": "Element",
             "namespace": "",
-            "pattern": r"[0-9][0-9]",
+            "pattern": r"^(?:[0-9][0-9])$",
         }
     )

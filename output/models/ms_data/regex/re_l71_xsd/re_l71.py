@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsCJKUnifiedIdeographs}+",
+            "pattern": r"^(?:[\u4e00-\u9fff]+)$",
         },
     )

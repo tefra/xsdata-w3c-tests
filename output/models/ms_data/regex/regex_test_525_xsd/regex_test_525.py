@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"a+\.?b*\.+c{2}",
+            "pattern": r"^(?:a+\.?b*\.+c{2})$",
         },
     )

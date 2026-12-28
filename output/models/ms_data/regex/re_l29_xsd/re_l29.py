@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsGeorgian}+",
+            "pattern": r"^(?:[\u10a0-\u10ff]+)$",
         },
     )

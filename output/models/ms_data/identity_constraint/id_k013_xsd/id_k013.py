@@ -14,7 +14,7 @@ class Uid:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"[a-z]*",
+            "pattern": r"^(?:[a-z]*)$",
         },
     )
     val: str | None = field(

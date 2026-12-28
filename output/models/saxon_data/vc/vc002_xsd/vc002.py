@@ -10,6 +10,6 @@ class Temp:
 
     value: str = field(
         metadata={
-            "pattern": r"2008.*",
+            "pattern": r"^(?:2008.*)$",
         }
     )

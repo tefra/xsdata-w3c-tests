@@ -50,7 +50,7 @@ class Root:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"[2][0][0][0-9][-][0-1][1-2][-][0-2][1-8][T]*.*",
+            "pattern": r"^(?:[2][0][0][0-9][-][0-1][1-2][-][0-2][1-8][T]*.*)$",
         },
     )
     eld_time_stamp_min_max_inclusive: list[XmlDateTime] = field(

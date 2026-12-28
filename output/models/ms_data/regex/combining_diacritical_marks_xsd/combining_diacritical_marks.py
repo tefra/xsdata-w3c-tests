@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsCombiningDiacriticalMarks}+",
+            "pattern": r"^(?:[\u0300-\u036f]+)$",
         },
     )

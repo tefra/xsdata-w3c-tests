@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsControlPictures}+",
+            "pattern": r"^(?:[\u2400-\u243f]+)$",
         },
     )

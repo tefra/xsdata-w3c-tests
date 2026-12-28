@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"(hello)foo\s+bar(world)",
+            "pattern": r"^(?:(hello)foo[\t\n\r ]+bar(world))$",
         },
     )

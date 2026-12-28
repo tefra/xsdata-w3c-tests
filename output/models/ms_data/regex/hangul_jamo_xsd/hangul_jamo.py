@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsHangulJamo}+",
+            "pattern": r"^(?:[\u1100-\u11ff]+)$",
         },
     )

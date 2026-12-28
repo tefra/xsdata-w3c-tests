@@ -14,6 +14,6 @@ class Test:
     value: str = field(
         metadata={
             "length": 2,
-            "pattern": r"1*",
+            "pattern": r"^(?:1*)$",
         }
     )

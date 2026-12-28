@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsGeorgian}+",
+            "pattern": r"^(?:[\u10a0-\u10ff]+)$",
         },
     )

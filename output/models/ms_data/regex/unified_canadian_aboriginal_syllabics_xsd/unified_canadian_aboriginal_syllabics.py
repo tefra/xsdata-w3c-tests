@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsUnifiedCanadianAboriginalSyllabics}+",
+            "pattern": r"^(?:[\u1400-\u167f]+)$",
         },
     )

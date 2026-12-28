@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsCJKUnifiedIdeographsExtensionA}+",
+            "pattern": r"^(?:[\u3400-\u4dbf]+)$",
         },
     )
 

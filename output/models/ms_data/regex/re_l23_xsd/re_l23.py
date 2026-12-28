@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsMalayalam}+",
+            "pattern": r"^(?:[\u0d00-\u0d7f]+)$",
         },
     )

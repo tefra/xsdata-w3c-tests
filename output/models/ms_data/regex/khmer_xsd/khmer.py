@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsKhmer}+",
+            "pattern": r"^(?:[\u1780-\u17ff]+)$",
         },
     )

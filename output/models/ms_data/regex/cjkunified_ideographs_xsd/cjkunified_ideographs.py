@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsCJKUnifiedIdeographs}+",
+            "pattern": r"^(?:[\u4e00-\u9fff]+)$",
         },
     )

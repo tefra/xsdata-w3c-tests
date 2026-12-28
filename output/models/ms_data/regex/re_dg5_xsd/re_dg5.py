@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"--0[123]\-(12|14)",
+            "pattern": r"^(?:--0[123]\-(12|14))$",
         },
     )
 

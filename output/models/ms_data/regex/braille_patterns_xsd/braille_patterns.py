@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsBraillePatterns}+",
+            "pattern": r"^(?:[\u2800-\u28ff]+)$",
         },
     )

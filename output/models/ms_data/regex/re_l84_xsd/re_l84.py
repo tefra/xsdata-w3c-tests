@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsSmallFormVariants}+",
+            "pattern": r"^(?:[\ufe50-\ufe6f]+)$",
         },
     )
 

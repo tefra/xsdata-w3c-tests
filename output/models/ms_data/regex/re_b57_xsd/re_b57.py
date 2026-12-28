@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"(ab+c)a?\?\??",
+            "pattern": r"^(?:(ab+c)a?\?\??)$",
         },
     )

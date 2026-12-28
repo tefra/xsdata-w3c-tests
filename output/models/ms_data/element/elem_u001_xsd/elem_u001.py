@@ -15,6 +15,6 @@ class Root:
             "namespace": "",
             "min_occurs": 1,
             "max_occurs": 10,
-            "pattern": r"Chapter \d",
+            "pattern": r"^(?:Chapter \d)$",
         },
     )

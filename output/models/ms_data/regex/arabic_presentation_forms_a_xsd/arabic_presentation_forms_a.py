@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsArabicPresentationForms-A}+",
+            "pattern": r"^(?:[\ufb50-\ufdff]+)$",
         },
     )

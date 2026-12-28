@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsThai}+",
+            "pattern": r"^(?:[\u0e00-\u0e7f]+)$",
         },
     )

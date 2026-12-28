@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsGurmukhi}+",
+            "pattern": r"^(?:[\u0a00-\u0a7f]+)$",
         },
     )

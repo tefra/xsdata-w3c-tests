@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"([0-9]+(\.[0-9]+){3})",
+            "pattern": r"^(?:([0-9]+(\.[0-9]+){3}))$",
         },
     )

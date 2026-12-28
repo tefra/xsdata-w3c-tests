@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicGYearPattern1:
 
     value: str = field(
         metadata={
-            "pattern": r"\d\d47",
+            "pattern": r"^(?:\d\d47)$",
         }
     )

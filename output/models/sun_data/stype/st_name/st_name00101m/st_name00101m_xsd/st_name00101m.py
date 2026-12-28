@@ -13,6 +13,6 @@ class Test:
 
     value: str = field(
         metadata={
-            "pattern": r"1|2|3",
+            "pattern": r"^(?:1|2|3)$",
         }
     )

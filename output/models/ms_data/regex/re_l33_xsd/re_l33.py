@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsUnifiedCanadianAboriginalSyllabics}+",
+            "pattern": r"^(?:[\u1400-\u167f]+)$",
         },
     )

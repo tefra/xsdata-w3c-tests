@@ -10,7 +10,7 @@ class Para:
 
     value: str = field(
         metadata={
-            "pattern": r"[0-9]+-[0-9]+-[0-9]+",
+            "pattern": r"^(?:[0-9]+-[0-9]+-[0-9]+)$",
         }
     )
 
@@ -22,6 +22,6 @@ class Para2:
 
     value: str = field(
         metadata={
-            "pattern": r"[0-9]+-[0-9]+-[0-9]+",
+            "pattern": r"^(?:[0-9]+-[0-9]+-[0-9]+)$",
         }
     )

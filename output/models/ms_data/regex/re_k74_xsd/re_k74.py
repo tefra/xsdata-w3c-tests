@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\P{Cc}*",
+            "pattern": r"^(?:[^\x00-\x1f\x7f-\x9f]*)$",
         },
     )
 

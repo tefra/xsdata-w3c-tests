@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsLatinExtended-A}+",
+            "pattern": r"^(?:[\u0100-\u017f]+)$",
         },
     )

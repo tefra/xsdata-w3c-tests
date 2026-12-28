@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsHangulSyllables}+",
+            "pattern": r"^(?:[\uac00-\ud7af]+)$",
         },
     )
 

@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicNonNegativeIntegerPattern4:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{13}",
+            "pattern": r"^(?:\d{13})$",
         }
     )

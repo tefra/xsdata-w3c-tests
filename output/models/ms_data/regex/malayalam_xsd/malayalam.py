@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsMalayalam}+",
+            "pattern": r"^(?:[\u0d00-\u0d7f]+)$",
         },
     )

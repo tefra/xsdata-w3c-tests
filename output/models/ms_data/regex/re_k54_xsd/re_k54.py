@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\P{Z}*",
+            "pattern": r"^(?:[^ \xa0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]*)$",
         },
     )
 

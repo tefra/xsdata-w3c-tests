@@ -9,6 +9,6 @@ __NAMESPACE__ = "ST_name"
 class Test:
     value: str = field(
         metadata={
-            "pattern": r"1|2|3",
+            "pattern": r"^(?:1|2|3)$",
         }
     )

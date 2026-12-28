@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsBopomofoExtended}+",
+            "pattern": r"^(?:[\u31a0-\u31bf]+)$",
         },
     )

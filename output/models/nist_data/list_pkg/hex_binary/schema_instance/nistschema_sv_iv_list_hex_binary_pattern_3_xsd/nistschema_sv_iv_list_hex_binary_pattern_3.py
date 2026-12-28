@@ -14,7 +14,7 @@ class NistschemaSvIvListHexBinaryPattern3:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"[0-9A-F]{42} [0-9A-F]{32} [0-9A-F]{2} [0-9A-F]{34} [0-9A-F]{68}",
+            "pattern": r"^(?:[0-9A-F]{42} [0-9A-F]{32} [0-9A-F]{2} [0-9A-F]{34} [0-9A-F]{68})$",
             "tokens": True,
         },
     )

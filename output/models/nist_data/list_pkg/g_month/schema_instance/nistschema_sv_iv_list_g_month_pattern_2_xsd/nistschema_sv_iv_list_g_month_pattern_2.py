@@ -14,7 +14,7 @@ class NistschemaSvIvListGMonthPattern2:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"--1\d --1\d --1\d --1\d --0\d --\d3",
+            "pattern": r"^(?:--1\d --1\d --1\d --1\d --0\d --\d3)$",
             "tokens": True,
         },
     )

@@ -12,7 +12,7 @@ class Element:
 
     value: str = field(
         metadata={
-            "pattern": r"1|0",
+            "pattern": r"^(?:1|0)$",
         }
     )
 

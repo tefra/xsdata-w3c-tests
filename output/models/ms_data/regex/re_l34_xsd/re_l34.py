@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsOgham}+",
+            "pattern": r"^(?:[\u1680-\u169f]+)$",
         },
     )
 

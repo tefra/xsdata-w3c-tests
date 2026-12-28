@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"(\t|\s)a(\r\n|\r|\n|\s)+(\s|\t)b(\s|\r\n|\r|\n)*",
+            "pattern": r"^(?:(\t|[\t\n\r ])a(\r\n|\r|\n|[\t\n\r ])+([\t\n\r ]|\t)b([\t\n\r ]|\r\n|\r|\n)*)$",
         },
     )

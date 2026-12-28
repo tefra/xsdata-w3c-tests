@@ -14,7 +14,7 @@ class NistschemaSvIvListBytePattern2:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"\-\d{3} \-\d{2} \-\d{1} \d{1} \d{2} \d{3} \-\d{3} \-\d{2}",
+            "pattern": r"^(?:\-\d{3} \-\d{2} \-\d{1} \d{1} \d{2} \d{3} \-\d{3} \-\d{2})$",
             "tokens": True,
         },
     )

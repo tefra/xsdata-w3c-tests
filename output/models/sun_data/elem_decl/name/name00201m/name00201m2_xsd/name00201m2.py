@@ -13,6 +13,6 @@ class Root:
 
     value: str = field(
         metadata={
-            "pattern": r"false",
+            "pattern": r"^(?:false)$",
         }
     )

@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsCyrillic}+",
+            "pattern": r"^(?:[\u0400-\u04ff]+)$",
         },
     )

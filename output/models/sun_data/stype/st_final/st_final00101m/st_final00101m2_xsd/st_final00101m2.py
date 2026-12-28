@@ -14,7 +14,7 @@ class Test:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"1|2",
+            "pattern": r"^(?:1|2)$",
             "tokens": True,
         },
     )

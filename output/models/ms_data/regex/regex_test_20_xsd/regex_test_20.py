@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"(Foo) (Bar)",
+            "pattern": r"^(?:(Foo) (Bar))$",
         },
     )

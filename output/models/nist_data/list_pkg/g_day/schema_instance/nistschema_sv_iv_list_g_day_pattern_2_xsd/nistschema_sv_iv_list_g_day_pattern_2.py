@@ -14,7 +14,7 @@ class NistschemaSvIvListGDayPattern2:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"---1\d ---\d4 ---1\d ---\d2 ---\d8 ---\d9 ---1\d ---\d1 ---\d4",
+            "pattern": r"^(?:---1\d ---\d4 ---1\d ---\d2 ---\d8 ---\d9 ---1\d ---\d1 ---\d4)$",
             "tokens": True,
         },
     )

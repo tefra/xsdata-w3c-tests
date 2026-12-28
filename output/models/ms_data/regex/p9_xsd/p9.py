@@ -16,7 +16,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[13]",
+            "pattern": r"^(?:[13])$",
         },
     )
 

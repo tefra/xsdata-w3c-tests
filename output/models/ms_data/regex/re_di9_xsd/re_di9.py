@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{Nd}\d+",
+            "pattern": r"^(?:\d\d+)$",
         },
     )
 

@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsAlphabeticPresentationForms}+",
+            "pattern": r"^(?:[\ufb00-\ufb4f]+)$",
         },
     )

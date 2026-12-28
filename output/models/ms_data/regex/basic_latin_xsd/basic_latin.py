@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsBasicLatin}+",
+            "pattern": r"^(?:[\x00-\x7f]+)$",
         },
     )

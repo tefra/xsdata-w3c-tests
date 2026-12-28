@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsGreekExtended}+",
+            "pattern": r"^(?:[\u1f00-\u1fff]+)$",
         },
     )

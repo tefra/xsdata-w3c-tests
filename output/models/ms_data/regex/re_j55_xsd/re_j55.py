@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{Zs}*",
+            "pattern": r"^(?:[ \xa0\u1680\u2000-\u200a\u202f\u205f\u3000]*)$",
         },
     )

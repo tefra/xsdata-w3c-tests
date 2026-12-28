@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsEthiopic}+",
+            "pattern": r"^(?:[\u1200-\u137f]+)$",
         },
     )

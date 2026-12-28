@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[^\P{IsBasicLatin}]",
+            "pattern": r"^(?:[\x00-\x7f])$",
         },
     )
 

@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"(111|aaa)",
+            "pattern": r"^(?:(111|aaa))$",
         },
     )

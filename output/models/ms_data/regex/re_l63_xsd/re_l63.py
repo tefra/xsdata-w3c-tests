@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsKatakana}+",
+            "pattern": r"^(?:[\u30a0-\u30ff]+)$",
         },
     )

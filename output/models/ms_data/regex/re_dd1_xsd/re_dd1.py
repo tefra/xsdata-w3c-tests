@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"P\p{Nd}{4}Y\p{Nd}{2}M",
+            "pattern": r"^(?:P\d{4}Y\d{2}M)$",
         },
     )
 

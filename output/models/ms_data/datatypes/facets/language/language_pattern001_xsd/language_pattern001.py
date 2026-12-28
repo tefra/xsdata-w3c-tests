@@ -12,7 +12,7 @@ class FooType:
         metadata={
             "type": "Element",
             "namespace": "",
-            "pattern": r"en-[a-z]{2}",
+            "pattern": r"^(?:en-[a-z]{2})$",
         }
     )
 

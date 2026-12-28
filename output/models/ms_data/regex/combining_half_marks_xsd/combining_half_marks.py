@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsCombiningHalfMarks}+",
+            "pattern": r"^(?:[\ufe20-\ufe2f]+)$",
         },
     )

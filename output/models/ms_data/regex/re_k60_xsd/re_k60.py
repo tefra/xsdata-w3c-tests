@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\P{Zp}*",
+            "pattern": r"^(?:[^\u2029]*)$",
         },
     )
 

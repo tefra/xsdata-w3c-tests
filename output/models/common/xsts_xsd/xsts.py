@@ -428,7 +428,7 @@ class StatusEntry:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"https?://.*",
+            "pattern": r"^(?:https?://.*)$",
         },
     )
     other_attributes: dict[str, str] = field(

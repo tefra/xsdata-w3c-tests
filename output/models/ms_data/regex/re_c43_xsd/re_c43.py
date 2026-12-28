@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"((ab)(ac){0,2})?",
+            "pattern": r"^(?:((ab)(ac){0,2})?)$",
         },
     )
 

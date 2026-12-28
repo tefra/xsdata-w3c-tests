@@ -9,6 +9,6 @@ __NAMESPACE__ = "ST_targetNS"
 class Test:
     value: str = field(
         metadata={
-            "pattern": r"1|2",
+            "pattern": r"^(?:1|2)$",
         }
     )

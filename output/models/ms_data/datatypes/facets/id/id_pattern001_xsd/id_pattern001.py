@@ -23,7 +23,7 @@ class FooType:
             metadata={
                 "name": "attrTest",
                 "type": "Attribute",
-                "pattern": r"[a-z]{3}",
+                "pattern": r"^(?:[a-z]{3})$",
                 "id": True,
             },
         )

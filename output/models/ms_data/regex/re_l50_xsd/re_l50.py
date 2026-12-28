@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsOpticalCharacterRecognition}+",
+            "pattern": r"^(?:[\u2440-\u245f]+)$",
         },
     )
 

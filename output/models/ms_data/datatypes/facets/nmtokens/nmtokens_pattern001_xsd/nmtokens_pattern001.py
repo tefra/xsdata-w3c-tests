@@ -11,7 +11,7 @@ class Foo:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"[A-C]{0,2}",
+            "pattern": r"^(?:[A-C]{0,2})$",
             "tokens": True,
         },
     )

@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"((\-|\+)?[1-127])|(\-?128)",
+            "pattern": r"^(?:((\-|\+)?[1-127])|(\-?128))$",
         },
     )

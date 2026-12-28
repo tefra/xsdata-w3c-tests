@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsBopomofoExtended}+",
+            "pattern": r"^(?:[\u31a0-\u31bf]+)$",
         },
     )

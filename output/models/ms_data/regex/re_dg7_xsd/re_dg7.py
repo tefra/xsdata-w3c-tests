@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"--((0[1-9])|(1(1|2)))",
+            "pattern": r"^(?:--((0[1-9])|(1(1|2))))$",
         },
     )
 

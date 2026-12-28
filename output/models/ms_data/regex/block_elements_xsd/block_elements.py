@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsBlockElements}+",
+            "pattern": r"^(?:[\u2580-\u259f]+)$",
         },
     )

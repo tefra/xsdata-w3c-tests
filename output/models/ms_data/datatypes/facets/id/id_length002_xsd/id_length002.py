@@ -24,6 +24,7 @@ class FooType:
                 "name": "attrTest",
                 "type": "Attribute",
                 "length": 5,
+                "id": True,
             },
         )
 

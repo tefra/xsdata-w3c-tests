@@ -13,6 +13,7 @@ class Ids:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 

@@ -11,7 +11,11 @@ class Id:
         name = "ID"
         namespace = "ElemDecl/valueConstraint"
 
-    value: str = field()
+    value: str = field(
+        metadata={
+            "id": True,
+        }
+    )
 
 
 @dataclass(kw_only=True)

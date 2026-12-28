@@ -16,6 +16,7 @@ class NistschemaSvIvListIdMinLength1:
         metadata={
             "min_length": 5,
             "tokens": True,
+            "id": True,
         },
     )
 

@@ -12,12 +12,14 @@ class Ids:
         metadata={
             "type": "Element",
             "namespace": "",
+            "idref": True,
         }
     )
     id_attr: str = field(
         default="zxc",
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 

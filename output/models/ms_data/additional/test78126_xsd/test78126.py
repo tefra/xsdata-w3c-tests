@@ -8,7 +8,11 @@ class A:
     class Meta:
         name = "a"
 
-    value: str = field()
+    value: str = field(
+        metadata={
+            "id": True,
+        }
+    )
     att1: int | None = field(
         default=None,
         metadata={

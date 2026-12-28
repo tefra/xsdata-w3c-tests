@@ -12,12 +12,14 @@ class Ids:
         default="zxc",
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     idref_attr: str = field(
         default="abc",
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )
 

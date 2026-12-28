@@ -23,6 +23,7 @@ class Section:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "id": True,
         }
     )
     other_attributes: dict[str, str] = field(

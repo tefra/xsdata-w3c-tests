@@ -26,11 +26,13 @@ class Root:
         ssn: str = field(
             metadata={
                 "type": "Attribute",
+                "id": True,
             }
         )
         parent: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
+                "idref": True,
             },
         )

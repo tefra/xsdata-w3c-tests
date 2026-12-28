@@ -9,7 +9,11 @@ class PseudoId:
     class Meta:
         name = "pseudoID"
 
-    value: str = field()
+    value: str = field(
+        metadata={
+            "id": True,
+        }
+    )
     a: object | None = field(
         default=None,
         metadata={
@@ -23,7 +27,11 @@ class PseudoIdref:
     class Meta:
         name = "pseudoIDREF"
 
-    value: str = field()
+    value: str = field(
+        metadata={
+            "idref": True,
+        }
+    )
     a: object | None = field(
         default=None,
         metadata={

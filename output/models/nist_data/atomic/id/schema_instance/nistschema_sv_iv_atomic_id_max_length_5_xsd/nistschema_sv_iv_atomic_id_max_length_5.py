@@ -14,6 +14,7 @@ class NistschemaSvIvAtomicIdMaxLength5:
     value: str = field(
         metadata={
             "max_length": 64,
+            "id": True,
         }
     )
 

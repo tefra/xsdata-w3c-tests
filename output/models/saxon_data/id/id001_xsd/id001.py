@@ -14,6 +14,7 @@ class Para:
         metadata={
             "name": "id-one",
             "type": "Attribute",
+            "id": True,
         },
     )
     id_two: str | None = field(
@@ -21,6 +22,7 @@ class Para:
         metadata={
             "name": "id-two",
             "type": "Attribute",
+            "id": True,
         },
     )
 

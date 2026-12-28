@@ -24,12 +24,14 @@ class FooType:
                 "name": "attrTest",
                 "type": "Attribute",
                 "pattern": r"[a-z]{3}",
+                "idref": True,
             },
         )
         id_attr: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
 

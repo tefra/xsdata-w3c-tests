@@ -24,6 +24,7 @@ class FooType:
                 "name": "attrTest",
                 "type": "Attribute",
                 "pattern": r"[a-z]{3}",
+                "id": True,
             },
         )
 

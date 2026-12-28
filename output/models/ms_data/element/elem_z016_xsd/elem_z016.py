@@ -8,7 +8,11 @@ class Id:
     class Meta:
         name = "ID"
 
-    value: str = field()
+    value: str = field(
+        metadata={
+            "id": True,
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -16,7 +20,11 @@ class Idref:
     class Meta:
         name = "IDREF"
 
-    value: str = field()
+    value: str = field(
+        metadata={
+            "idref": True,
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -28,6 +36,7 @@ class Idrefs:
         default_factory=list,
         metadata={
             "tokens": True,
+            "idref": True,
         },
     )
 

@@ -34,6 +34,7 @@ class FooType:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
 

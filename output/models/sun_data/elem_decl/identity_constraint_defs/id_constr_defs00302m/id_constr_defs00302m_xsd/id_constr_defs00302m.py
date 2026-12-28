@@ -27,6 +27,7 @@ class Root:
             metadata={
                 "name": "ID",
                 "type": "Attribute",
+                "id": True,
             },
         )
         idref: str | None = field(
@@ -34,6 +35,7 @@ class Root:
             metadata={
                 "name": "IDREF",
                 "type": "Attribute",
+                "idref": True,
             },
         )
         idrefs: list[str] = field(
@@ -42,5 +44,6 @@ class Root:
                 "name": "IDREFS",
                 "type": "Attribute",
                 "tokens": True,
+                "idref": True,
             },
         )

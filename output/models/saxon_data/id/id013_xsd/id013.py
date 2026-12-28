@@ -14,6 +14,7 @@ class Para:
         default="para001",
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 

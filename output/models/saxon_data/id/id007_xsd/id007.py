@@ -35,6 +35,8 @@ class Node:
             "name": "mixedA",
             "type": "Attribute",
             "tokens": True,
+            "id": True,
+            "idref": True,
         },
     )
     mixed_b_attribute: list[str] = field(
@@ -43,6 +45,8 @@ class Node:
             "name": "mixedB",
             "type": "Attribute",
             "tokens": True,
+            "id": True,
+            "idref": True,
         },
     )
 
@@ -52,6 +56,8 @@ class Node:
             default_factory=list,
             metadata={
                 "tokens": True,
+                "id": True,
+                "idref": True,
             },
         )
 
@@ -61,6 +67,8 @@ class Node:
             default_factory=list,
             metadata={
                 "tokens": True,
+                "id": True,
+                "idref": True,
             },
         )
 

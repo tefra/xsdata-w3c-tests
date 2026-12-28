@@ -14,23 +14,27 @@ class Root:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
+            "idref": True,
         },
     )
     union_of_ids_attr1: int | bool | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     union_of_ids_attr2: int | bool | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     union_of_ids_attr3: int | bool | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )

@@ -10,6 +10,7 @@ class Regex:
         metadata={
             "type": "Attribute",
             "pattern": r"\c[\c\d]*",
+            "id": True,
         },
     )
 

@@ -25,6 +25,7 @@ class FooType:
                 "type": "Attribute",
                 "min_length": 4,
                 "max_length": 6,
+                "id": True,
             },
         )
 

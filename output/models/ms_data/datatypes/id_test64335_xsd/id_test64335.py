@@ -26,6 +26,7 @@ class Product:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 

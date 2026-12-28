@@ -26,5 +26,6 @@ class Root:
         ssn: str = field(
             metadata={
                 "type": "Attribute",
+                "id": True,
             }
         )

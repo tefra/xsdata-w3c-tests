@@ -15,11 +15,13 @@ class Root:
             "namespace": "",
             "empty_value": "asd",
             "min_occurs": 1,
+            "id": True,
         },
     )
     idref: str = field(
         metadata={
             "type": "Element",
             "namespace": "",
+            "idref": True,
         }
     )

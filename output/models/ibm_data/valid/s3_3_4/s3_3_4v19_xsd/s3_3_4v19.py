@@ -14,11 +14,13 @@ class Root:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
+            "id": True,
         },
     )
     idref_attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )

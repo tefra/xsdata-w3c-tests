@@ -8,11 +8,16 @@ class Root:
     class Meta:
         name = "root"
 
-    value: int | bool | str = field()
+    value: int | bool | str = field(
+        metadata={
+            "id": True,
+        }
+    )
     idref_attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )
 

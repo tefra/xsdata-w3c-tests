@@ -14,18 +14,21 @@ class Ids:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
+            "idref": True,
         },
     )
     id1: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     id2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 

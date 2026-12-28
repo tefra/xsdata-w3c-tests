@@ -23,6 +23,7 @@ class Node:
                     "type": list[str],
                     "default_factory": list,
                     "tokens": True,
+                    "id": True,
                 },
             ),
         },
@@ -33,6 +34,7 @@ class Node:
             "name": "id-one",
             "type": "Attribute",
             "tokens": True,
+            "id": True,
         },
     )
     any_attributes: dict[str, str] = field(

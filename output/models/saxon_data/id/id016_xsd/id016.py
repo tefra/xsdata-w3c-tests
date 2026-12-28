@@ -13,12 +13,14 @@ class Para:
         default="para001",
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     idref: str = field(
         default="para001",
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )
 

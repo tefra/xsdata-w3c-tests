@@ -26,6 +26,7 @@ class Root:
         ssn: str = field(
             metadata={
                 "type": "Attribute",
+                "id": True,
             }
         )
         parents: list[str] = field(
@@ -33,5 +34,6 @@ class Root:
             metadata={
                 "type": "Attribute",
                 "tokens": True,
+                "idref": True,
             },
         )

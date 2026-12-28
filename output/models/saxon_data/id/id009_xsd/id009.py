@@ -39,6 +39,7 @@ class Node:
         value: str | None = field(
             metadata={
                 "nillable": True,
+                "id": True,
             }
         )
 
@@ -51,6 +52,7 @@ class Node:
         value: str | None = field(
             metadata={
                 "nillable": True,
+                "idref": True,
             }
         )
 

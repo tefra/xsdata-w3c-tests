@@ -12,6 +12,7 @@ class AnyAttr:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     any_attributes: dict[str, str] = field(

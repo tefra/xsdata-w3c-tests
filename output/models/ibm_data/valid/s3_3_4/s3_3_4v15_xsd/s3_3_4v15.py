@@ -12,12 +12,14 @@ class Root:
         default_factory=list,
         metadata={
             "tokens": True,
+            "id": True,
         },
     )
     idref_attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )
 

@@ -25,6 +25,7 @@ class Foo:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 

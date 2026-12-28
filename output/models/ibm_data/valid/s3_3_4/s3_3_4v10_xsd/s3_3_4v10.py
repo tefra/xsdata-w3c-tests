@@ -14,6 +14,7 @@ class Root:
             "type": "Element",
             "namespace": "",
             "tokens": True,
+            "id": True,
             "required": True,
         },
     )
@@ -21,5 +22,6 @@ class Root:
         metadata={
             "type": "Element",
             "namespace": "",
+            "idref": True,
         }
     )

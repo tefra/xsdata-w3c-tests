@@ -40,11 +40,19 @@ class Root:
 
     @dataclass(kw_only=True)
     class Element:
-        value: str = field()
+        value: str = field(
+            metadata={
+                "id": True,
+            }
+        )
 
     @dataclass(kw_only=True)
     class ElementRef:
-        value: str = field()
+        value: str = field(
+            metadata={
+                "idref": True,
+            }
+        )
 
     @dataclass(kw_only=True)
     class ElementRefs:
@@ -52,5 +60,6 @@ class Root:
             default_factory=list,
             metadata={
                 "tokens": True,
+                "idref": True,
             },
         )

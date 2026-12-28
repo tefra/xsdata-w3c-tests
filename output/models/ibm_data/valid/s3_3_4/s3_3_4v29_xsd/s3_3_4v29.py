@@ -12,24 +12,28 @@ class Ids:
         metadata={
             "type": "Element",
             "namespace": "",
+            "idref": True,
         }
     )
     idref_element2: str = field(
         metadata={
             "type": "Element",
             "namespace": "",
+            "idref": True,
         }
     )
     id1: str = field(
         default="abc",
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     id2: str = field(
         default="xyz",
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 

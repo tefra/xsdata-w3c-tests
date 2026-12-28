@@ -12,6 +12,7 @@ class Root:
         metadata={
             "type": "Element",
             "namespace": "",
+            "idref": True,
         }
     )
     list_of_ids_attr: list[str] = field(
@@ -19,5 +20,6 @@ class Root:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "id": True,
         },
     )

@@ -25,5 +25,6 @@ class Root:
         metadata={
             "type": "Element",
             "namespace": "",
+            "idref": True,
         }
     )

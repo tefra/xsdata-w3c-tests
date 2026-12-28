@@ -13,6 +13,7 @@ class Ids:
         default="zxc",
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 

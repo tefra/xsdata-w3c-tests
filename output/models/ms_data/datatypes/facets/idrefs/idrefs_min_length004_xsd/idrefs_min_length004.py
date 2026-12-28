@@ -15,12 +15,14 @@ class Foo:
             "min_length": 2,
             "max_length": 3,
             "tokens": True,
+            "idref": True,
         },
     )
     id1_attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -39,6 +41,7 @@ class FooType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 

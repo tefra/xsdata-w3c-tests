@@ -15,17 +15,20 @@ class Root:
             "namespace": "",
             "min_occurs": 1,
             "tokens": True,
+            "id": True,
         },
     )
     idref_element: str = field(
         metadata={
             "type": "Element",
             "namespace": "",
+            "idref": True,
         }
     )
     idref_attr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )

@@ -24,6 +24,7 @@ class BookStore:
         id: str = field(
             metadata={
                 "type": "Attribute",
+                "id": True,
             }
         )
         title: str = field(

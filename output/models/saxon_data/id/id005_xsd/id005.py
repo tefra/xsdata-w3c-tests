@@ -35,6 +35,7 @@ class Node:
             "name": "id",
             "type": "Attribute",
             "tokens": True,
+            "id": True,
         },
     )
     idrefs_attribute: list[str] = field(
@@ -43,6 +44,7 @@ class Node:
             "name": "idrefs",
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
 
@@ -52,6 +54,7 @@ class Node:
             default_factory=list,
             metadata={
                 "tokens": True,
+                "id": True,
             },
         )
 
@@ -61,6 +64,7 @@ class Node:
             default_factory=list,
             metadata={
                 "tokens": True,
+                "idref": True,
             },
         )
 

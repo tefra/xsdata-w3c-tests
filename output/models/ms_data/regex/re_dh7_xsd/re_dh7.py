@@ -25,6 +25,7 @@ class Doc:
                     "type": str,
                     "namespace": "",
                     "pattern": r"\c[\c\d]*",
+                    "idref": True,
                 },
             ),
             "min_occurs": 1,
@@ -37,5 +38,6 @@ class Doc:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )

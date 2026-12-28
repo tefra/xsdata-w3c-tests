@@ -21,6 +21,7 @@ class Node:
                 {
                     "name": "id",
                     "type": str,
+                    "id": True,
                 },
             ),
         },
@@ -30,6 +31,7 @@ class Node:
         metadata={
             "name": "id-one",
             "type": "Attribute",
+            "id": True,
         },
     )
     any_attributes: dict[str, str] = field(

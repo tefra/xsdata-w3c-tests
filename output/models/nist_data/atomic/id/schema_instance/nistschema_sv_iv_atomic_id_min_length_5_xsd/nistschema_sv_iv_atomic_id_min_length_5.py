@@ -14,6 +14,7 @@ class NistschemaSvIvAtomicIdMinLength5:
     value: str = field(
         metadata={
             "min_length": 64,
+            "id": True,
         }
     )
 

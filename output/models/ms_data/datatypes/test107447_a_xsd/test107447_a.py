@@ -41,6 +41,7 @@ class Root:
         default=" John    ",
         metadata={
             "type": "Element",
+            "id": True,
         },
     )
     idref: str = field(
@@ -48,6 +49,7 @@ class Root:
         default=" John    ",
         metadata={
             "type": "Element",
+            "idref": True,
         },
     )
     idrefs: list[str] = field(
@@ -58,6 +60,7 @@ class Root:
         metadata={
             "type": "Element",
             "tokens": True,
+            "idref": True,
             "required": True,
         },
     )

@@ -14,6 +14,7 @@ class NistschemaSvIvAtomicIdWhiteSpace1:
     value: str = field(
         metadata={
             "white_space": "collapse",
+            "id": True,
         }
     )
 

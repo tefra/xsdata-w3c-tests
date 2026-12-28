@@ -12,12 +12,14 @@ class Ids:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     id2: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -40,11 +42,13 @@ class Root:
             default=None,
             metadata={
                 "type": "Attribute",
+                "idref": True,
             },
         )
         idref2: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
+                "idref": True,
             },
         )

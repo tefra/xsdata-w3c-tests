@@ -25,6 +25,7 @@ class Mytype1:
             "name": "attrTest2",
             "type": "Attribute",
             "namespace": "a",
+            "id": True,
         },
     )
 

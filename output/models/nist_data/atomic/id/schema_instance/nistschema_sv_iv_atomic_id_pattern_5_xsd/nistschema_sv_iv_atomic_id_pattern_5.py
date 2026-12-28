@@ -14,6 +14,7 @@ class NistschemaSvIvAtomicIdPattern5:
     value: str = field(
         metadata={
             "pattern": r"[\i-[:]][\c-[:]]{36}",
+            "id": True,
         }
     )
 

@@ -22,6 +22,7 @@ class Node:
                     "name": "id",
                     "type": str,
                     "empty_value": "p1",
+                    "id": True,
                 },
             ),
         },

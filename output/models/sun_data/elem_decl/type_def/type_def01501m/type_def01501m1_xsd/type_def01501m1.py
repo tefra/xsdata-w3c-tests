@@ -15,6 +15,7 @@ class Text:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     content: list[object] = field(

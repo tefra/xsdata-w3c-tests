@@ -16,6 +16,7 @@ class NistschemaSvIvListIdLength5:
         metadata={
             "length": 10,
             "tokens": True,
+            "id": True,
         },
     )
 

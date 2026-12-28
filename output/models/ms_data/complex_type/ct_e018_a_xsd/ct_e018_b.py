@@ -23,5 +23,6 @@ class FooType:
         metadata={
             "name": "attrTest2",
             "type": "Attribute",
+            "id": True,
         },
     )

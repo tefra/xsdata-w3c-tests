@@ -14,6 +14,7 @@ class Root:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
+            "id": True,
         },
     )
     idref: list[str] = field(
@@ -22,5 +23,6 @@ class Root:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
+            "idref": True,
         },
     )

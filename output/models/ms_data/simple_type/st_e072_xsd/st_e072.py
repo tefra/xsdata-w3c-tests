@@ -10,7 +10,13 @@ class Root:
     class Meta:
         name = "root"
 
-    value: XmlPeriod | str | int = field(init=False, default="a")
+    value: XmlPeriod | str | int = field(
+        init=False,
+        default="a",
+        metadata={
+            "id": True,
+        },
+    )
 
 
 @dataclass(kw_only=True)

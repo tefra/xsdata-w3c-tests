@@ -4,18 +4,6 @@ from dataclasses import dataclass, field
 
 
 @dataclass(kw_only=True)
-class Para:
-    class Meta:
-        name = "para"
-
-    value: str = field(
-        metadata={
-            "pattern": r"^(?:[0-9]+-[0-9]+-[0-9]+)$",
-        }
-    )
-
-
-@dataclass(kw_only=True)
 class Para2:
     class Meta:
         name = "para2"

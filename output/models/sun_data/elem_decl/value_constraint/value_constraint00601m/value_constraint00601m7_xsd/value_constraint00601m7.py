@@ -14,6 +14,6 @@ class Root:
     value: str = field(
         default="1.0E-2",
         metadata={
-            "pattern": r"...E..",
+            "pattern": r"^(?:...E..)$",
         },
     )

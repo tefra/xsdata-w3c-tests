@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"(a\sb){0,2}",
+            "pattern": r"^(?:(a[\t\n\r ]b){0,2})$",
         },
     )
 

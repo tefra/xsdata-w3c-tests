@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsDevanagari}+",
+            "pattern": r"^(?:[\u0900-\u097f]+)$",
         },
     )

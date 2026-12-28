@@ -14,7 +14,7 @@ class E:
         init=False,
         default="true",
         metadata={
-            "pattern": r"true",
+            "pattern": r"^(?:true)$",
         },
     )
 

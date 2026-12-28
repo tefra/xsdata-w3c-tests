@@ -13,6 +13,6 @@ class A:
 
     value: str = field(
         metadata={
-            "pattern": r"[b|c]+",
+            "pattern": r"^(?:[b|c]+)$",
         }
     )

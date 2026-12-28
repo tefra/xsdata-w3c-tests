@@ -25,7 +25,7 @@ class Ukaddress(AddressType):
         metadata={
             "type": "Element",
             "namespace": "",
-            "pattern": r"[A-Z]{2}\d\s\d[A-Z]{2}",
+            "pattern": r"^(?:[A-Z]{2}\d[\t\n\r ]\d[A-Z]{2})$",
         }
     )
     export_code: int = field(

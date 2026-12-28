@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsTamil}+",
+            "pattern": r"^(?:[\u0b80-\u0bff]+)$",
         },
     )

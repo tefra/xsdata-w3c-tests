@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicNormalizedStringPattern5:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{1,5}\s([A-Z][a-z]{1,20}\s){1}Street\s([A-Z][a-z]{1,20}\s){3},\s[A-Z]{2}\s19099-1858",
+            "pattern": r"^(?:\d{1,5}[\t\n\r ]([A-Z][a-z]{1,20}[\t\n\r ]){1}Street[\t\n\r ]([A-Z][a-z]{1,20}[\t\n\r ]){3},[\t\n\r ][A-Z]{2}[\t\n\r ]19099-1858)$",
         }
     )

@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[^\s]{3}",
+            "pattern": r"^(?:[^\t\n\r ]{3})$",
         },
     )
 

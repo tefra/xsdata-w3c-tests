@@ -10,7 +10,7 @@ class Regex:
         metadata={
             "type": "Attribute",
             "max_exclusive": 10,
-            "pattern": r"\-[0-9]*",
+            "pattern": r"^(?:\-[0-9]*)$",
         },
     )
 

@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsCJKRadicalsSupplement}+",
+            "pattern": r"^(?:[\u2e80-\u2eff]+)$",
         },
     )

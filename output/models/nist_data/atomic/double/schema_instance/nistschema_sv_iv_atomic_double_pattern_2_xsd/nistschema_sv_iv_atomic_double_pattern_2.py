@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicDoublePattern2:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{1}\.\d{4}E\-\d{2}",
+            "pattern": r"^(?:\d{1}\.\d{4}E\-\d{2})$",
         }
     )

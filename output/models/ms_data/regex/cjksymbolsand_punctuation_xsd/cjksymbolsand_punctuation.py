@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsCJKSymbolsandPunctuation}+",
+            "pattern": r"^(?:[\u3000-\u303f]+)$",
         },
     )

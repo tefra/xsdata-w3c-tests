@@ -24,7 +24,7 @@ class MyDateTime:
         metadata={
             "type": "Element",
             "namespace": "",
-            "pattern": r"[0-2][0-9]:[0-5][0-9]:[0-5][0-9].[0-9][0-9][0-9]",
+            "pattern": r"^(?:[0-2][0-9]:[0-5][0-9]:[0-5][0-9].[0-9][0-9][0-9])$",
         }
     )
     localized_dt: str = field(
@@ -50,7 +50,7 @@ class MySmallDateTime:
         metadata={
             "type": "Element",
             "namespace": "",
-            "pattern": r"[0-2][0-9]:[0-5][0-9]:[0-5][0-9]",
+            "pattern": r"^(?:[0-2][0-9]:[0-5][0-9]:[0-5][0-9])$",
         }
     )
     localized_sdt: str = field(

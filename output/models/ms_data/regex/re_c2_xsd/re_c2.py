@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"a{0}",
+            "pattern": r"^(?:a{0})$",
         },
     )

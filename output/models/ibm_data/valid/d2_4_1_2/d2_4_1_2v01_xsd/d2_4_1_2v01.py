@@ -20,7 +20,7 @@ class Root:
             "min_occurs": 1,
             "min_length": 2,
             "max_length": 6,
-            "pattern": r"123 (\d+\s)*456",
+            "pattern": r"^(?:123 (\d+[\t\n\r ])*456)$",
             "tokens": True,
         },
     )

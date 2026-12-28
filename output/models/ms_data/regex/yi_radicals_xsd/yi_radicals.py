@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsYiRadicals}+",
+            "pattern": r"^(?:[\ua490-\ua4cf]+)$",
         },
     )

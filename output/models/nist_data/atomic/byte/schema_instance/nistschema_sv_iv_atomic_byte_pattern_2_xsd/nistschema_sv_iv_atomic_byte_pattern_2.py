@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicBytePattern2:
 
     value: str = field(
         metadata={
-            "pattern": r"\-\d{2}",
+            "pattern": r"^(?:\-\d{2})$",
         }
     )

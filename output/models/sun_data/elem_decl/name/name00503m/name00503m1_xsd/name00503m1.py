@@ -12,7 +12,7 @@ class Global1:
 
     value: str = field(
         metadata={
-            "pattern": r"false",
+            "pattern": r"^(?:false)$",
         }
     )
 
@@ -24,7 +24,7 @@ class Global2:
 
     value: str = field(
         metadata={
-            "pattern": r"false",
+            "pattern": r"^(?:false)$",
         }
     )
 

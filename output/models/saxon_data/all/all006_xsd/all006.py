@@ -12,7 +12,7 @@ class C1:
 
     value: str = field(
         metadata={
-            "pattern": r".*:00",
+            "pattern": r"^(?:.*:00)$",
         }
     )
 

@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsLao}+",
+            "pattern": r"^(?:[\u0e80-\u0eff]+)$",
         },
     )
 

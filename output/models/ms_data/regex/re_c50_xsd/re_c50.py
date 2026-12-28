@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"(a\sb){0,2}",
+            "pattern": r"^(?:(a[\t\n\r ]b){0,2})$",
         },
     )

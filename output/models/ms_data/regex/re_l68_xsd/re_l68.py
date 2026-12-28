@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsEnclosedCJKLettersandMonths}+",
+            "pattern": r"^(?:[\u3200-\u32ff]+)$",
         },
     )
 

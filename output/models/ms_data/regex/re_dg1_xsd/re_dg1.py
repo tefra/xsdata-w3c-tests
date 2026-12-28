@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{Nd}{4}-\p{Nd}{2}-\p{Nd}{2}",
+            "pattern": r"^(?:\d{4}-\d{2}-\d{2})$",
         },
     )
 

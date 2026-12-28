@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsSuperscriptsandSubscripts}+",
+            "pattern": r"^(?:[\u2070-\u209f]+)$",
         },
     )

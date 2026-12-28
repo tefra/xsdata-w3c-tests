@@ -13,7 +13,7 @@ class XType:
         metadata={
             "type": "Attribute",
             "max_length": 20,
-            "pattern": r"val[1-9][0-9]*",
+            "pattern": r"^(?:val[1-9][0-9]*)$",
         }
     )
 

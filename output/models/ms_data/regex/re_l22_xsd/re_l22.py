@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsKannada}+",
+            "pattern": r"^(?:[\u0c80-\u0cff]+)$",
         },
     )
 

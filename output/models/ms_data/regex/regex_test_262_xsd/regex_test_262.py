@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"(([a-d]*)|(.*))",
+            "pattern": r"^(?:(([a-d]*)|(.*)))$",
         },
     )

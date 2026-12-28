@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsArrows}+",
+            "pattern": r"^(?:[\u2190-\u21ff]+)$",
         },
     )
 

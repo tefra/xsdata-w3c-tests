@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicHexBinaryPattern4:
 
     value: str = field(
         metadata={
-            "pattern": r"[0-9A-F]{46}",
+            "pattern": r"^(?:[0-9A-F]{46})$",
         }
     )

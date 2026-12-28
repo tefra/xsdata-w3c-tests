@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsKangxiRadicals}+",
+            "pattern": r"^(?:[\u2f00-\u2fdf]+)$",
         },
     )

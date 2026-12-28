@@ -16,6 +16,6 @@ class Root:
         metadata={
             "type": "Element",
             "min_occurs": 1,
-            "pattern": r"[a-c]",
+            "pattern": r"^(?:[a-c])$",
         },
     )

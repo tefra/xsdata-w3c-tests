@@ -14,7 +14,7 @@ class NistschemaSvIvListBase64BinaryPattern1:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"[a-zA-Z0-9+/]{40} [a-zA-Z0-9+/]{36} [a-zA-Z0-9+/]{12} [a-zA-Z0-9+/]{48} [a-zA-Z0-9+/]{56} [a-zA-Z0-9+/]{60}",
+            "pattern": r"^(?:[a-zA-Z0-9+/]{40} [a-zA-Z0-9+/]{36} [a-zA-Z0-9+/]{12} [a-zA-Z0-9+/]{48} [a-zA-Z0-9+/]{56} [a-zA-Z0-9+/]{60})$",
             "tokens": True,
         },
     )

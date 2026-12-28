@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsCurrencySymbols}+",
+            "pattern": r"^(?:[\u20a0-\u20cf]+)$",
         },
     )

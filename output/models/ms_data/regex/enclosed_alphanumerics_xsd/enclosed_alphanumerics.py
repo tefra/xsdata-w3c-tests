@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsEnclosedAlphanumerics}+",
+            "pattern": r"^(?:[\u2460-\u24ff]+)$",
         },
     )

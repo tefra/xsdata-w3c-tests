@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsLatinExtended-B}+",
+            "pattern": r"^(?:[\u0180-\u024f]+)$",
         },
     )

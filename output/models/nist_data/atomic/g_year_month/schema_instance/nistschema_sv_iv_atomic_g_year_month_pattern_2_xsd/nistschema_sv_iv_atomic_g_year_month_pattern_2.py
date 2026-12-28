@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicGYearMonthPattern2:
 
     value: str = field(
         metadata={
-            "pattern": r"\d\d31-\d3",
+            "pattern": r"^(?:\d\d31-\d3)$",
         }
     )

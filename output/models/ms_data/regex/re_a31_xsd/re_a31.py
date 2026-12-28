@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"a|b|a|c|b|d|a",
+            "pattern": r"^(?:a|b|a|c|b|d|a)$",
         },
     )
 

@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsMongolian}+",
+            "pattern": r"^(?:[\u1800-\u18af]+)$",
         },
     )

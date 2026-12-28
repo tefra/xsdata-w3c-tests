@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsIPAExtensions}+",
+            "pattern": r"^(?:[\u0250-\u02af]+)$",
         },
     )

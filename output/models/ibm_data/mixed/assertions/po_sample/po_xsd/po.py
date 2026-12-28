@@ -158,7 +158,7 @@ class Order1(PoBusinessRules):
         metadata={
             "type": "Element",
             "namespace": "",
-            "pattern": r".*@.*\..*",
+            "pattern": r"^(?:.*@.*\..*)$",
         }
     )
     items: list[Item | ShortItemDefn | LongItemDefn] = field(

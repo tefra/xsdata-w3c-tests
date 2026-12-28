@@ -13,6 +13,6 @@ class NistschemaSvIvUnionAnyUriFloatPattern1:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{1}\.\d{3}E\d{2}",
+            "pattern": r"^(?:\d{1}\.\d{3}E\d{2})$",
         }
     )

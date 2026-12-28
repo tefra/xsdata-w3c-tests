@@ -10,6 +10,6 @@ class E:
 
     value: str = field(
         metadata={
-            "pattern": r"[a-z-+]*",
+            "pattern": r"^(?:[a-z-+]*)$",
         }
     )

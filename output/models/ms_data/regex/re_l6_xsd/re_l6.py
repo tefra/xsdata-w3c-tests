@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsSpacingModifierLetters}+",
+            "pattern": r"^(?:[\u02b0-\u02ff]+)$",
         },
     )
 

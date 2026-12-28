@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\-?[0-3]{3}",
+            "pattern": r"^(?:\-?[0-3]{3})$",
         },
     )
 

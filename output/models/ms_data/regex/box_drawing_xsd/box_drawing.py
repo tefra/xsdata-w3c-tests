@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsBoxDrawing}+",
+            "pattern": r"^(?:[\u2500-\u257f]+)$",
         },
     )

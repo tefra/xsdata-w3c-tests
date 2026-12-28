@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsHebrew}+",
+            "pattern": r"^(?:[\u0590-\u05ff]+)$",
         },
     )

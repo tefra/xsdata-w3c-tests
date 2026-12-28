@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\S*",
+            "pattern": r"^(?:[^\t\n\r ]*)$",
         },
     )
 

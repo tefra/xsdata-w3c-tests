@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsControlPictures}+",
+            "pattern": r"^(?:[\u2400-\u243f]+)$",
         },
     )

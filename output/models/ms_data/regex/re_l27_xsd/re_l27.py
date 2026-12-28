@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsTibetan}+",
+            "pattern": r"^(?:[\u0f00-\u0fff]+)$",
         },
     )

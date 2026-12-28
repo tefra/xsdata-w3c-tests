@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsDevanagari}+",
+            "pattern": r"^(?:[\u0900-\u097f]+)$",
         },
     )

@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicGMonthPattern2:
 
     value: str = field(
         metadata={
-            "pattern": r"--\d2",
+            "pattern": r"^(?:--\d2)$",
         }
     )

@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsGreekExtended}+",
+            "pattern": r"^(?:[\u1f00-\u1fff]+)$",
         },
     )

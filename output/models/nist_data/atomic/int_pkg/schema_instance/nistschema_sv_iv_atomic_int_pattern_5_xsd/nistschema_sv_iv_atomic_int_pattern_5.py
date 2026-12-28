@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicIntPattern5:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{10}",
+            "pattern": r"^(?:\d{10})$",
         }
     )

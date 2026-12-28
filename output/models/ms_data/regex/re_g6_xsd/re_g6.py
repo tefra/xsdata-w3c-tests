@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[a-a]",
+            "pattern": r"^(?:[a-a])$",
         },
     )
 

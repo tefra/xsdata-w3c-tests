@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsMiscellaneousTechnical}+",
+            "pattern": r"^(?:[\u2300-\u23ff]+)$",
         },
     )
 

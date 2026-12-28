@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsHebrew}+",
+            "pattern": r"^(?:[\u0590-\u05ff]+)$",
         },
     )

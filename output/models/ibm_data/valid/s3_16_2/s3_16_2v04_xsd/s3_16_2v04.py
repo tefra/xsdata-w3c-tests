@@ -17,6 +17,6 @@ class Root:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"[2-9][2-9]",
+            "pattern": r"^(?:[2-9][2-9])$",
         },
     )

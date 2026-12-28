@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsMathematicalOperators}+",
+            "pattern": r"^(?:[\u2200-\u22ff]+)$",
         },
     )

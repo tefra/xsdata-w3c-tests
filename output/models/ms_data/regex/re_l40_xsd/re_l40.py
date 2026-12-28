@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsGeneralPunctuation}+",
+            "pattern": r"^(?:[\u2000-\u206f]+)$",
         },
     )
 

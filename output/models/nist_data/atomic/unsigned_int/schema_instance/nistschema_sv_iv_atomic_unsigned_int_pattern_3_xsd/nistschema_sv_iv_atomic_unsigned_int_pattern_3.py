@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicUnsignedIntPattern3:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{5}",
+            "pattern": r"^(?:\d{5})$",
         }
     )

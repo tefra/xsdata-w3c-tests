@@ -127,7 +127,7 @@ class ItemsType:
             metadata={
                 "name": "partNum",
                 "type": "Attribute",
-                "pattern": r"\d{3}-[A-Z]{2}",
+                "pattern": r"^(?:\d{3}-[A-Z]{2})$",
             }
         )
         weight_kg: Decimal | None = field(

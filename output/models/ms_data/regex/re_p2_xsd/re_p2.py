@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\s",
+            "pattern": r"^(?:[\t\n\r ])$",
         },
     )

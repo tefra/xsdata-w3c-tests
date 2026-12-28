@@ -10,7 +10,7 @@ class FooTest:
 
     value: str = field(
         metadata={
-            "pattern": r"[A-E]{1,2}",
+            "pattern": r"^(?:[A-E]{1,2})$",
         }
     )
 

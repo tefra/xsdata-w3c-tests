@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsArabic}+",
+            "pattern": r"^(?:[\u0600-\u06ff]+)$",
         },
     )
 

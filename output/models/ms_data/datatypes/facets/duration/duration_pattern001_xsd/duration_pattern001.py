@@ -12,7 +12,7 @@ class FooType:
         metadata={
             "type": "Element",
             "namespace": "",
-            "pattern": r"P\p{Nd}{1,4}Y\p{Nd}{1,2}MT\p{Nd}{1,2}H",
+            "pattern": r"^(?:P\d{1,4}Y\d{1,2}MT\d{1,2}H)$",
         }
     )
 

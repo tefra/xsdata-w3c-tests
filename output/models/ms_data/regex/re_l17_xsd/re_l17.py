@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsGurmukhi}+",
+            "pattern": r"^(?:[\u0a00-\u0a7f]+)$",
         },
     )

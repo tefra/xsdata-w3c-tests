@@ -16,7 +16,7 @@ class EldTimeStampListC:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"[2][0][0][0-9][-][0-1][1-2][-][0-2][1-8][T]*.*",
+            "pattern": r"^(?:[2][0][0][0-9][-][0-1][1-2][-][0-2][1-8][T]*.*)$",
             "tokens": True,
         },
     )
@@ -32,7 +32,7 @@ class DTimeStampRoot:
             "name": "eldTimeStampPattern",
             "type": "Element",
             "namespace": "",
-            "pattern": r"[2][0][0][0-9][-][0-1][1-2][-][0-2][1-8][T]*.*",
+            "pattern": r"^(?:[2][0][0][0-9][-][0-1][1-2][-][0-2][1-8][T]*.*)$",
         }
     )
     eld_time_stamp_list_a: list[list[XmlDateTime]] = field(

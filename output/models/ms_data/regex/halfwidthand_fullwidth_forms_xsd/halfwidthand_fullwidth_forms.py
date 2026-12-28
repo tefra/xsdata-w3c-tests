@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsHalfwidthandFullwidthForms}+",
+            "pattern": r"^(?:[\uff00-\uffef]+)$",
         },
     )

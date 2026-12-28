@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsMiscellaneousSymbols}+",
+            "pattern": r"^(?:[\u2600-\u26ff]+)$",
         },
     )

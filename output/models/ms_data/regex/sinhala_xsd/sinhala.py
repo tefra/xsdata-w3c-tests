@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsSinhala}+",
+            "pattern": r"^(?:[\u0d80-\u0dff]+)$",
         },
     )

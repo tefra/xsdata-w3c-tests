@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsOriya}+",
+            "pattern": r"^(?:[\u0b00-\u0b7f]+)$",
         },
     )

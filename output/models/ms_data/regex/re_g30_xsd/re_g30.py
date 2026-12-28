@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[a-c-1-4x-z-7-9]*",
+            "pattern": r"^(?:[a-c-1-4x-z-7-9]*)$",
         },
     )
 

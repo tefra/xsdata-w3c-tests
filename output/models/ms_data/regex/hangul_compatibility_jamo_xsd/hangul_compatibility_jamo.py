@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsHangulCompatibilityJamo}+",
+            "pattern": r"^(?:[\u3130-\u318f]+)$",
         },
     )

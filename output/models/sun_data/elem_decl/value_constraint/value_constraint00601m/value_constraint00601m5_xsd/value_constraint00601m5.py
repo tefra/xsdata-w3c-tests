@@ -15,6 +15,6 @@ class Root:
         init=False,
         default="1.0E-2",
         metadata={
-            "pattern": r"...E..",
+            "pattern": r"^(?:...E..)$",
         },
     )

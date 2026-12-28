@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"(ab+c)a?\?\??",
+            "pattern": r"^(?:(ab+c)a?\?\??)$",
         },
     )
 

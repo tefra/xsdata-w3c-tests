@@ -31,7 +31,7 @@ class FooType:
             metadata={
                 "name": "attrTest",
                 "type": "Attribute",
-                "pattern": r"[a-z]{1}peg",
+                "pattern": r"^(?:[a-z]{1}peg)$",
             },
         )
 

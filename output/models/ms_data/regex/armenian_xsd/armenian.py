@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsArmenian}+",
+            "pattern": r"^(?:[\u0530-\u058f]+)$",
         },
     )

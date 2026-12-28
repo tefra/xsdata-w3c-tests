@@ -45,7 +45,7 @@ class Ukaddress(Address):
             "type": "Element",
             "namespace": "",
             "length": 7,
-            "pattern": r"[A-Z]{2}\d\s\d[A-Z]{2}",
+            "pattern": r"^(?:[A-Z]{2}\d[\t\n\r ]\d[A-Z]{2})$",
         }
     )
     export_code: int = field(

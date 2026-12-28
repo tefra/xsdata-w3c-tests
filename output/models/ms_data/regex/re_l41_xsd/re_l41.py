@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsSuperscriptsandSubscripts}+",
+            "pattern": r"^(?:[\u2070-\u209f]+)$",
         },
     )

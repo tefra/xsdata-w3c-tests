@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"a\s{0,3}a",
+            "pattern": r"^(?:a[\t\n\r ]{0,3}a)$",
         },
     )

@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsSpecials}+",
+            "pattern": r"^(?:[\ufff0-\uffff]+)$",
         },
     )

@@ -135,7 +135,7 @@ class ItemsType:
                 "name": "partNum",
                 "type": "Attribute",
                 "namespace": "http://www.example.com/att",
-                "pattern": r"\d{3}-[A-Z]{2}",
+                "pattern": r"^(?:\d{3}-[A-Z]{2})$",
             }
         )
         weight_kg: Decimal | None = field(

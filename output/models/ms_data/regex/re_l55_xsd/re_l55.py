@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsMiscellaneousSymbols}+",
+            "pattern": r"^(?:[\u2600-\u26ff]+)$",
         },
     )

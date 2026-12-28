@@ -124,7 +124,7 @@ class ItemsType:
             metadata={
                 "name": "partNum",
                 "type": "Attribute",
-                "pattern": r"\d{3}-[A-Z]{2}",
+                "pattern": r"^(?:\d{3}-[A-Z]{2})$",
             }
         )
         weight_kg: Decimal | None = field(
@@ -152,7 +152,7 @@ class Ukaddress(AddressType):
         metadata={
             "type": "Element",
             "namespace": "http://www.example.com/IPO",
-            "pattern": r"[A-Z]{2}\d\s\d[A-Z]{2}",
+            "pattern": r"^(?:[A-Z]{2}\d[\t\n\r ]\d[A-Z]{2})$",
         }
     )
     export_code: int = field(

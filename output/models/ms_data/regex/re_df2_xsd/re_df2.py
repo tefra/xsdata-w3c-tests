@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{Nd}{2}:\d\d:\d\d(\-\d\d:\d\d)?",
+            "pattern": r"^(?:\d{2}:\d\d:\d\d(\-\d\d:\d\d)?)$",
         },
     )

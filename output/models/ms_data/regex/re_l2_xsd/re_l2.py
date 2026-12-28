@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsLatin-1Supplement}+",
+            "pattern": r"^(?:[\x80-\xff]+)$",
         },
     )
 

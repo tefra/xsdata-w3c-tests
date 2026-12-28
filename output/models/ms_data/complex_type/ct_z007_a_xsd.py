@@ -34,7 +34,7 @@ class Zip:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{5}(-\d{4})?",
+            "pattern": r"^(?:\d{5}(-\d{4})?)$",
         }
     )
 

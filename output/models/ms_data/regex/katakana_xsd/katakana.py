@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsKatakana}+",
+            "pattern": r"^(?:[\u30a0-\u30ff]+)$",
         },
     )

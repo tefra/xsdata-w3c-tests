@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsCombiningMarksforSymbols}+",
+            "pattern": r"^(?:[\u20d0-\u20ff]+)$",
         },
     )

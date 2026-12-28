@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"(\n|\s)+b",
+            "pattern": r"^(?:(\n|[\t\n\r ])+b)$",
         },
     )
 

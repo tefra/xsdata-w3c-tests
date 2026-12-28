@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsRunic}+",
+            "pattern": r"^(?:[\u16a0-\u16ff]+)$",
         },
     )

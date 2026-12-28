@@ -11,6 +11,6 @@ class Elem:
     value: str = field(
         metadata={
             "white_space": "collapse",
-            "pattern": r"Hello world",
+            "pattern": r"^(?:Hello world)$",
         }
     )

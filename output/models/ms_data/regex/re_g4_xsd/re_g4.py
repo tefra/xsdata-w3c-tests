@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[1-3]{1,4}",
+            "pattern": r"^(?:[1-3]{1,4})$",
         },
     )
 

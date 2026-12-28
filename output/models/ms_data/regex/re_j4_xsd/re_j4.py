@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[\p{L}*]{0,2}",
+            "pattern": r"^(?:(?:[^\W\d_]|[*]){0,2})$",
         },
     )
 

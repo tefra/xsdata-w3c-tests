@@ -14,7 +14,7 @@ class NistschemaSvIvListDatePattern3:
     value: list[str] = field(
         default_factory=list,
         metadata={
-            "pattern": r"\d\d47-0\d-\d2 18\d\d-0\d-\d5 20\d\d-1\d-2\d \d\d79-0\d-1\d \d\d70-\d0-0\d 18\d\d-\d6-0\d \d\d22-0\d-\d1",
+            "pattern": r"^(?:\d\d47-0\d-\d2 18\d\d-0\d-\d5 20\d\d-1\d-2\d \d\d79-0\d-1\d \d\d70-\d0-0\d 18\d\d-\d6-0\d \d\d22-0\d-\d1)$",
             "tokens": True,
         },
     )

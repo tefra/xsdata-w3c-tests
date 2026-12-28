@@ -15,6 +15,6 @@ class Root:
             "namespace": "",
             "min_occurs": 1,
             "max_occurs": 10,
-            "pattern": r"\P{IsGreek}",
+            "pattern": r"^(?:[^\u0370-\u03ff])$",
         },
     )

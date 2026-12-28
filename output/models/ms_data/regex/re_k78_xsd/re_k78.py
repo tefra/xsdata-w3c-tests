@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\P{Co}*",
+            "pattern": r"^(?:[^\ue000-\uf8ff\U000f0000-\U000ffffd\U00100000-\U0010fffd]*)$",
         },
     )
 

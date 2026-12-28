@@ -12,7 +12,7 @@ class Element1:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"(あ|ｱ)*",
+            "pattern": r"^(?:(あ|ｱ)*)$",
         },
     )
 

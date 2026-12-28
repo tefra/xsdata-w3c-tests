@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsDingbats}+",
+            "pattern": r"^(?:[\u2700-\u27bf]+)$",
         },
     )
 

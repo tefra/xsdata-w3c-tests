@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsGujarati}+",
+            "pattern": r"^(?:[\u0a80-\u0aff]+)$",
         },
     )
 

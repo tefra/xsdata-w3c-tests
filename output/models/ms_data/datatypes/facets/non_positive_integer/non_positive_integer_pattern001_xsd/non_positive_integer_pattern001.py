@@ -12,7 +12,7 @@ class FooType:
         metadata={
             "type": "Element",
             "namespace": "",
-            "pattern": r"-\p{Nd}{1,3}",
+            "pattern": r"^(?:-\d{1,3})$",
         }
     )
 

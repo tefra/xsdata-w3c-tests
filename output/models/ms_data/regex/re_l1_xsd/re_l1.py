@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsBasicLatin}+",
+            "pattern": r"^(?:[\x00-\x7f]+)$",
         },
     )

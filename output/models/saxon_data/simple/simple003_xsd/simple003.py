@@ -64,7 +64,7 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"2012.*",
+            "pattern": r"^(?:2012.*)$",
         },
     )
 

@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsYiSyllables}+",
+            "pattern": r"^(?:[\ua000-\ua48f]+)$",
         },
     )
 

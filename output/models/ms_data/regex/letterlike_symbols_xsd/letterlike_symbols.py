@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsLetterlikeSymbols}+",
+            "pattern": r"^(?:[\u2100-\u214f]+)$",
         },
     )

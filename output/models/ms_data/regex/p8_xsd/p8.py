@@ -11,7 +11,7 @@ class Regex:
             "type": "Attribute",
             "min_inclusive": -9,
             "max_exclusive": 10,
-            "pattern": r"\-[0-9]*",
+            "pattern": r"^(?:\-[0-9]*)$",
         },
     )
 

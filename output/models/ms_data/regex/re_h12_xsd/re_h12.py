@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"[\\\[\]]{0,3}",
+            "pattern": r"^(?:[\\\[\]]{0,3})$",
         },
     )

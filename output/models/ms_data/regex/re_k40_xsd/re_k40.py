@@ -9,7 +9,7 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\P{Pc}*",
+            "pattern": r"^(?:[^_\u203f\u2040\u2054\ufe33\ufe34\ufe4d-\ufe4f\uff3f]*)$",
         },
     )
 

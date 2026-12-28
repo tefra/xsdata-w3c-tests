@@ -88,7 +88,7 @@ class CanaddressType(AddressType):
     class Postal:
         value: str = field(
             metadata={
-                "pattern": r"([A-Z]\d){3}",
+                "pattern": r"^(?:([A-Z]\d){3})$",
             }
         )
 

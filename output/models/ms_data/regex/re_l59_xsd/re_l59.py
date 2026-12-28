@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsKangxiRadicals}+",
+            "pattern": r"^(?:[\u2f00-\u2fdf]+)$",
         },
     )

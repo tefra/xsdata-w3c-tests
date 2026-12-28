@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicDecimalPattern3:
 
     value: str = field(
         metadata={
-            "pattern": r"\-\d{1}\.\d{8}",
+            "pattern": r"^(?:\-\d{1}\.\d{8})$",
         }
     )

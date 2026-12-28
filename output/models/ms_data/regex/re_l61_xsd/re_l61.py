@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{IsCJKSymbolsandPunctuation}+",
+            "pattern": r"^(?:[\u3000-\u303f]+)$",
         },
     )

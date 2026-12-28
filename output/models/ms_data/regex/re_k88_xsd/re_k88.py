@@ -9,7 +9,6 @@ class Regex:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsaA0-a9}",
         },
     )
 

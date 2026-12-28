@@ -14,6 +14,6 @@ class Doc:
             "type": "Element",
             "namespace": "",
             "min_occurs": 1,
-            "pattern": r"\p{Cc}*",
+            "pattern": r"^(?:[\x00-\x1f\x7f-\x9f]*)$",
         },
     )

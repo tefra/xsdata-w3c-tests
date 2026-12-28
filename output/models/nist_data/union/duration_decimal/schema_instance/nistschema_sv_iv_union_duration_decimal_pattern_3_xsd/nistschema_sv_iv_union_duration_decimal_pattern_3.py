@@ -13,6 +13,6 @@ class NistschemaSvIvUnionDurationDecimalPattern3:
 
     value: str = field(
         metadata={
-            "pattern": r"\-\d{10}\.\d{3}",
+            "pattern": r"^(?:\-\d{10}\.\d{3})$",
         }
     )

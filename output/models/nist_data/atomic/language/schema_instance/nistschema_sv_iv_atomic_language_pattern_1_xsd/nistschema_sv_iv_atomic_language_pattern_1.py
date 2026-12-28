@@ -13,6 +13,6 @@ class NistschemaSvIvAtomicLanguagePattern1:
 
     value: str = field(
         metadata={
-            "pattern": r"([a-zA-Z]{2}|[iI]-[a-zA-Z]+|[xX]-[a-zA-Z]{1,8})(-[a-zA-Z]{3})*",
+            "pattern": r"^(?:([a-zA-Z]{2}|[iI]-[a-zA-Z]+|[xX]-[a-zA-Z]{1,8})(-[a-zA-Z]{3})*)$",
         }
     )

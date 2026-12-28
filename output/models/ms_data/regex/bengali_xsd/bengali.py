@@ -12,6 +12,6 @@ class Doc:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\p{IsBengali}+",
+            "pattern": r"^(?:[\u0980-\u09ff]+)$",
         },
     )

@@ -46,21 +46,21 @@ class RootType:
     class Meta:
         name = "rootType"
 
-    elem3_or_elem0: list[Elem3 | Elem0] = field(
+    elem0_or_elem3: list[Elem0 | Elem3] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
             "choices": (
                 {
+                    "name": "elem0",
+                    "type": Elem0,
+                    "namespace": "http://xstest-tns/ibms3_3_6_v04",
+                },
+                {
                     "name": "elem3",
                     "type": Elem3,
                     "namespace": "http://xstest-tns/ibms3_3_6_v04",
                     "max_occurs": 2,
-                },
-                {
-                    "name": "elem0",
-                    "type": Elem0,
-                    "namespace": "http://xstest-tns/ibms3_3_6_v04",
                 },
             ),
             "min_occurs": 1,

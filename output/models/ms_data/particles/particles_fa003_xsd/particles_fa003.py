@@ -30,7 +30,11 @@ class B:
 @dataclass(kw_only=True)
 class Base:
     """
-    documentation documentation bar.
+    documentation
+
+    documentation
+
+    bar.
     """
 
     class Meta:

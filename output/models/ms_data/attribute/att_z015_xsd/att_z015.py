@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any
 
 
 @dataclass(kw_only=True)
@@ -21,14 +20,6 @@ class Base:
 class Derived(Base):
     class Meta:
         name = "derived"
-
-    a: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
 
 
 @dataclass(kw_only=True)

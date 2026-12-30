@@ -2,7 +2,7 @@
 <root xmlns="ElemDecl/substGroupAffilation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <SuperElement/>
   <SuperSuperElement/>
-  <Separator/>
   <Element/>
+  <Separator/>
   <Element/>
 </root>

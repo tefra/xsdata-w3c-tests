@@ -5,19 +5,17 @@ from output.models.sun_data.elem_decl.subst_group_affilation.subst_grp_affil0020
 
 
 obj = Root(
-    super_element_or_super_super_element=[
+    choice=[
         SuperElement(
 
         ),
         SuperSuperElement(
 
         ),
-    ],
-    separator='',
-    element=[
         Element(
 
         ),
+        '',
         Element(
 
         ),

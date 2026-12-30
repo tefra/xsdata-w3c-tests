@@ -44,9 +44,7 @@ class Root:
         name = "root"
         namespace = "ElemDecl/substGroupAffilation"
 
-    super_element_or_super_super_element: list[
-        SuperElement | SuperSuperElement
-    ] = field(
+    choice: list[SuperElement | SuperSuperElement | object | Element] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
@@ -59,21 +57,15 @@ class Root:
                     "name": "SuperSuperElement",
                     "type": SuperSuperElement,
                 },
+                {
+                    "name": "Separator",
+                    "type": object,
+                },
+                {
+                    "name": "Element",
+                    "type": Element,
+                },
             ),
-        },
-    )
-    separator: object | None = field(
-        default=None,
-        metadata={
-            "name": "Separator",
-            "type": "Element",
-        },
-    )
-    element: list[Element] = field(
-        default_factory=list,
-        metadata={
-            "name": "Element",
-            "type": "Element",
-            "min_occurs": 1,
+            "min_occurs": 3,
         },
     )

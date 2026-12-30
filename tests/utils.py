@@ -16,6 +16,7 @@ from xsdata.cli import cli
 from xsdata.formats.dataclass.context import XmlContext
 from xsdata.formats.dataclass.filters import Filters
 from xsdata.formats.dataclass.parsers import XmlParser
+from xsdata.formats.dataclass.parsers.config import ParserConfig
 from xsdata.formats.dataclass.serializers import PycodeSerializer, XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
 from xsdata.models.config import GeneratorConfig
@@ -29,6 +30,7 @@ w3c = root.joinpath("w3c")
 output = root.joinpath("output")
 os.chdir(w3c.parent)
 config = SerializerConfig(indent="  ")
+parser_config = ParserConfig(fail_on_unknown_attributes=True)
 filters = Filters(GeneratorConfig())
 
 
@@ -71,7 +73,7 @@ def assert_bindings(
     ns_map: dict[str | None, str] = {}
     instance_path = w3c.joinpath(instance)
     context = XmlContext(class_type=output_format, models_package=models_package)
-    parser = XmlParser(context=context)
+    parser = XmlParser(context=context, config=parser_config)
     try:
         obj = parser.from_path(instance_path, clazz, ns_map)
     except Exception:

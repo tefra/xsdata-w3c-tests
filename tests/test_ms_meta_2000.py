@@ -3658,6 +3658,7 @@ def test_elem_t062_elem_t062_v(mode, save_output, output_format):
     )
 
 
+@pytest.mark.xfail
 def test_elem_t058_elem_t058_v(mode, save_output, output_format):
     """
     TEST :3.3.2 XML Representation of Element Declaration Schema

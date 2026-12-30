@@ -42,7 +42,7 @@ class Base4:
         default_factory=dict,
         metadata={
             "type": "Attributes",
-            "namespace": "##other",
+            "namespace": "!##local",
         },
     )
 
@@ -78,6 +78,13 @@ class Intersection2:
         metadata={
             "type": "Attributes",
             "namespace": "##other",
+        },
+    )
+    local_other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "!##local",
         },
     )
 

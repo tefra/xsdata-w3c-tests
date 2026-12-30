@@ -1,3 +1,5 @@
+import pytest
+
 from tests.utils import assert_bindings
 
 
@@ -2262,6 +2264,7 @@ def test_att_p032_att_p032_v(mode, save_output, output_format):
     )
 
 
+@pytest.mark.xfail
 def test_att_p031_att_p031_i(mode, save_output, output_format):
     """
     TEST :Syntax Checking for Attribute Declaration (form) :

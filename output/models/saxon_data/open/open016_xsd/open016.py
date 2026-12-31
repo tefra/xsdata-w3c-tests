@@ -17,10 +17,3 @@ class Doc:
             "type": "Attribute",
         },
     )
-    open_com_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "http://open.com/",
-        },
-    )

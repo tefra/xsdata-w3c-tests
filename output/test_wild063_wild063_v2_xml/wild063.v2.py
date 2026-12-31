@@ -7,6 +7,7 @@ obj = Doc(
     f=42,
     local_element=DerivedElement(
         qname='f',
-        value=3
+        value=3,
+        type='{http://www.w3.org/2001/XMLSchema}byte'
     )
 )

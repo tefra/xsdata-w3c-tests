@@ -1,10 +1,10 @@
-from decimal import Decimal
+from decimal import Decimal as Decimal_2
 from output.models.ms_data.simple_type.test107331_a_xsd.test107331_a import Anyuri
 from output.models.ms_data.simple_type.test107331_a_xsd.test107331_a import Bool
 from output.models.ms_data.simple_type.test107331_a_xsd.test107331_a import Date
 from output.models.ms_data.simple_type.test107331_a_xsd.test107331_a import Datetime
 from output.models.ms_data.simple_type.test107331_a_xsd.test107331_a import Day
-from output.models.ms_data.simple_type.test107331_a_xsd.test107331_a import DecimalType
+from output.models.ms_data.simple_type.test107331_a_xsd.test107331_a import Decimal
 from output.models.ms_data.simple_type.test107331_a_xsd.test107331_a import Duration
 from output.models.ms_data.simple_type.test107331_a_xsd.test107331_a import Float
 from output.models.ms_data.simple_type.test107331_a_xsd.test107331_a import Hexbinary
@@ -52,14 +52,14 @@ obj = Root(
         Float(
             value=5.24276
         ),
-        DecimalType(
-            value=Decimal(56)
+        Decimal(
+            value=Decimal_2(56)
         ),
-        DecimalType(
-            value=Decimal(-56)
+        Decimal(
+            value=Decimal_2(-56)
         ),
-        DecimalType(
-            value=Decimal(-562135)
+        Decimal(
+            value=Decimal_2(-562135)
         ),
         Duration(
             value=XmlDuration("P1347Y")

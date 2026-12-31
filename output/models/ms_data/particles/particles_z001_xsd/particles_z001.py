@@ -15,7 +15,7 @@ class Base:
             "namespace": "",
         },
     )
-    element_or_any: list[Base.Element | Base.AnyType] = field(
+    element_or_any: list[Base.Element | Base.Any] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
@@ -27,7 +27,7 @@ class Base:
                 },
                 {
                     "name": "any",
-                    "type": ForwardRef("Base.AnyType"),
+                    "type": ForwardRef("Base.Any"),
                     "namespace": "",
                 },
             ),
@@ -52,7 +52,7 @@ class Base:
         )
 
     @dataclass(kw_only=True)
-    class AnyType:
+    class Any:
         content: object | None = field(
             default=None,
             metadata={

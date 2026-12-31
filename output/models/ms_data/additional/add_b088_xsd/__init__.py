@@ -1,5 +1,5 @@
 from output.models.ms_data.additional.add_b088_xsd.add_b088 import (
-    AnyType,
+    Any,
     Doc,
     Foo,
 )
@@ -10,8 +10,8 @@ from output.models.ms_data.additional.add_b088_xsd.add_b088_imp import (
 )
 
 __all__ = [
+    "Any",
     "Any1",
-    "AnyType",
     "Doc",
     "Doc1",
     "Foo",

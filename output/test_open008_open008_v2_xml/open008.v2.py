@@ -3,25 +3,27 @@ from xsdata.formats.dataclass.models.generics import AnyElement
 
 
 obj = Doc(
-    open_com_element=AnyElement(
-        children=[
-            AnyElement(
-                qname='{http://open.com/}extra',
-                text='42'
-            ),
-            AnyElement(
-                qname='{http://open.com/}extra',
-                text='42'
-            ),
-            AnyElement(
-                qname='{http://open.com/}extra',
-                text='42'
-            ),
-        ]
-    ),
-    a=[
-        '',
-    ],
-    b='',
-    c=''
+    choice=[
+        AnyElement(
+            qname='{http://open.com/}extra',
+            text='42'
+        ),
+        Doc.A(
+
+        ),
+        Doc.B(
+
+        ),
+        AnyElement(
+            qname='{http://open.com/}extra',
+            text='42'
+        ),
+        Doc.C(
+
+        ),
+        AnyElement(
+            qname='{http://open.com/}extra',
+            text='42'
+        ),
+    ]
 )

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <doc>
-  <j>banana</j>
-  <a>17</a>
   <i>12</i>
-  <i>42</i>
+  <j>banana</j>
   <d>2008-08-08</d>
+  <i>42</i>
+  <a>17</a>
 </doc>

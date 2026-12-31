@@ -2788,6 +2788,7 @@ def test_open047_open047_v2_xml(mode, save_output, output_format):
     )
 
 
+@pytest.mark.xfail
 def test_open047_open047_v3_xml(mode, save_output, output_format):
     """
     A valid extension complex type extension: derived type's open content

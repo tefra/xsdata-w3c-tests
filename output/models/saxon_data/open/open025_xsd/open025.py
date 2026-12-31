@@ -7,27 +7,28 @@ from xsdata.models.datatype import XmlDate
 
 @dataclass(kw_only=True)
 class T:
-    local_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##local",
-            "process_contents": "skip",
-        },
-    )
-    i: list[int] = field(
+    local_element_or_i_or_d: list[int | XmlDate | object] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-            "namespace": "",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "i",
+                    "type": int,
+                    "namespace": "",
+                },
+                {
+                    "name": "d",
+                    "type": XmlDate,
+                    "namespace": "",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##local",
+                },
+            ),
             "min_occurs": 1,
-        },
-    )
-    d: list[XmlDate] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "",
         },
     )
 

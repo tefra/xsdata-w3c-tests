@@ -10,7 +10,7 @@ class A:
     class Meta:
         name = "a"
 
-    value: int = field()
+    value: int | None = field(default=None)
 
 
 @dataclass(kw_only=True)

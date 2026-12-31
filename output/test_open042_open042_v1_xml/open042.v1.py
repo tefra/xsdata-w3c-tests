@@ -10,10 +10,12 @@ obj = Doc(
 
         ),
         Beta(
-            other_element=AnyElement(
-                qname='{http://open.com/}extra',
-                text=''
-            )
+            other_element=[
+                AnyElement(
+                    qname='{http://open.com/}extra',
+                    text=''
+                ),
+            ]
         ),
     ]
 )

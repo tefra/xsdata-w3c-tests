@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 
 @dataclass(kw_only=True)
@@ -22,16 +23,8 @@ class Zing:
     class Meta:
         name = "zing"
 
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
-            "process_contents": "skip",
-        },
-    )
-    a_or_a: A1 | A2 | None = field(
-        default=None,
+    choice: list[A1 | A2 | Zing.B | Zing.C | object] = field(
+        default_factory=list,
         metadata={
             "type": "Elements",
             "choices": (
@@ -43,23 +36,32 @@ class Zing:
                     "name": "a",
                     "type": A2,
                 },
+                {
+                    "name": "b",
+                    "type": ForwardRef("Zing.B"),
+                    "namespace": "",
+                },
+                {
+                    "name": "c",
+                    "type": ForwardRef("Zing.C"),
+                    "namespace": "",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##any",
+                },
             ),
         },
     )
-    b: str | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        },
-    )
-    c: str | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        },
-    )
+
+    @dataclass(kw_only=True)
+    class B:
+        value: str = field()
+
+    @dataclass(kw_only=True)
+    class C:
+        value: str = field()
 
 
 @dataclass(kw_only=True)

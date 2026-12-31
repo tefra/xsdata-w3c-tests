@@ -8,8 +8,10 @@ obj = Doc(
     ],
     b='',
     c='',
-    open_com_element=AnyElement(
-        qname='{http://open.com/}extra',
-        text='42'
-    )
+    open_com_element=[
+        AnyElement(
+            qname='{http://open.com/}extra',
+            text='42'
+        ),
+    ]
 )

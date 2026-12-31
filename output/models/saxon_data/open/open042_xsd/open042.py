@@ -10,8 +10,8 @@ class Beta:
     class Meta:
         name = "beta"
 
-    other_element: object | None = field(
-        default=None,
+    other_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "##other",

@@ -10,8 +10,8 @@ class C:
     class Meta:
         name = "c"
 
-    any_element: object | None = field(
-        default=None,
+    any_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",

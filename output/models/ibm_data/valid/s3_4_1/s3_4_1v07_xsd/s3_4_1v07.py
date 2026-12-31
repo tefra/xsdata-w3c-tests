@@ -22,8 +22,8 @@ class C:
             "namespace": "",
         }
     )
-    any_element: object | None = field(
-        default=None,
+    any_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",
@@ -54,8 +54,8 @@ class D:
             "namespace": "",
         }
     )
-    any_element: object | None = field(
-        default=None,
+    any_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",

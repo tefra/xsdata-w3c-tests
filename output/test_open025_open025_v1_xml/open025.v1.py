@@ -4,23 +4,17 @@ from xsdata.models.datatype import XmlDate
 
 
 obj = Doc(
-    local_element=AnyElement(
-        children=[
-            AnyElement(
-                qname='j',
-                text='banana'
-            ),
-            AnyElement(
-                qname='a',
-                text='17'
-            ),
-        ]
-    ),
-    i=[
+    local_element_or_i_or_d=[
         12,
-        42,
-    ],
-    d=[
+        AnyElement(
+            qname='j',
+            text='banana'
+        ),
         XmlDate(2008, 8, 8),
+        42,
+        AnyElement(
+            qname='a',
+            text='17'
+        ),
     ]
 )

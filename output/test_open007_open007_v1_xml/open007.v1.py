@@ -3,36 +3,52 @@ from xsdata.formats.dataclass.models.generics import AnyElement
 
 
 obj = Doc(
-    open_com_element=AnyElement(
-        children=[
-            AnyElement(
-                qname='{http://open.com/}extra',
-                text=''
-            ),
-            AnyElement(
-                qname='{http://open.com/}extra',
-                text=''
-            ),
-            AnyElement(
-                qname='{http://open.com/}extra',
-                text=''
-            ),
-            AnyElement(
-                qname='{http://open.com/}extra',
-                text=''
-            ),
-        ]
-    ),
-    a=[
-        '',
-        '',
-        '',
-        '',
-        '',
-        '',
-        '',
-        '',
-        '',
-        '',
+    open_com_element_or_a_or_b=[
+        AnyElement(
+            qname='{http://open.com/}extra',
+            text=''
+        ),
+        Doc.A(
+
+        ),
+        Doc.A(
+
+        ),
+        Doc.A(
+
+        ),
+        AnyElement(
+            qname='{http://open.com/}extra',
+            text=''
+        ),
+        Doc.A(
+
+        ),
+        Doc.A(
+
+        ),
+        Doc.A(
+
+        ),
+        Doc.A(
+
+        ),
+        AnyElement(
+            qname='{http://open.com/}extra',
+            text=''
+        ),
+        Doc.A(
+
+        ),
+        Doc.A(
+
+        ),
+        Doc.A(
+
+        ),
+        AnyElement(
+            qname='{http://open.com/}extra',
+            text=''
+        ),
     ]
 )

@@ -4,8 +4,30 @@ from dataclasses import dataclass, field
 
 
 @dataclass(kw_only=True)
+class List1A:
+    class Meta:
+        global_type = False
+
+    a1: list[str] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "",
+            "min_occurs": 1,
+        },
+    )
+    a_count: int | None = field(
+        default=None,
+        metadata={
+            "name": "aCount",
+            "type": "Attribute",
+        },
+    )
+
+
+@dataclass(kw_only=True)
 class X:
-    a: X.A | None = field(
+    a: List1A | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -33,29 +55,11 @@ class X:
             "namespace": "",
         },
     )
-
-    @dataclass(kw_only=True)
-    class A:
-        a1: list[str] = field(
-            default_factory=list,
-            metadata={
-                "type": "Element",
-                "namespace": "",
-                "min_occurs": 1,
-            },
-        )
-        a_count: int | None = field(
-            default=None,
-            metadata={
-                "name": "aCount",
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
 class Y:
-    a: Y.A | None = field(
+    a: List1A | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -83,24 +87,6 @@ class Y:
             "namespace": "",
         },
     )
-
-    @dataclass(kw_only=True)
-    class A:
-        a1: list[str] = field(
-            default_factory=list,
-            metadata={
-                "type": "Element",
-                "namespace": "",
-                "min_occurs": 1,
-            },
-        )
-        a_count: int | None = field(
-            default=None,
-            metadata={
-                "name": "aCount",
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)

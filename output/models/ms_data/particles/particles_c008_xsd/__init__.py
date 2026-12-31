@@ -1,11 +1,11 @@
 from output.models.ms_data.particles.particles_c008_xsd.particles_c008 import (
-    AnyType,
+    Any,
     Doc,
     Foo,
 )
 
 __all__ = [
-    "AnyType",
+    "Any",
     "Doc",
     "Foo",
 ]

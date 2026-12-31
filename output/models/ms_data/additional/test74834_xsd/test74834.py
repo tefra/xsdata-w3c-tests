@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from decimal import Decimal
+from decimal import Decimal as Decimal_
 from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDate
@@ -93,7 +93,7 @@ class Datafile:
             | Datafile.Nonstringsection.Int
             | Datafile.Nonstringsection.Smallint
             | Datafile.Nonstringsection.Tinyint
-            | Datafile.Nonstringsection.DecimalType
+            | Datafile.Nonstringsection.Decimal
             | Datafile.Nonstringsection.Numeric
             | Datafile.Nonstringsection.Money
             | Datafile.Nonstringsection.Smallmoney
@@ -133,7 +133,7 @@ class Datafile:
                     {
                         "name": "decimal",
                         "type": ForwardRef(
-                            "Datafile.Nonstringsection.DecimalType"
+                            "Datafile.Nonstringsection.Decimal"
                         ),
                         "namespace": "",
                     },
@@ -198,8 +198,8 @@ class Datafile:
             value: int = field()
 
         @dataclass(kw_only=True)
-        class DecimalType:
-            value: Decimal = field(
+        class Decimal:
+            value: Decimal_ = field(
                 metadata={
                     "total_digits": 38,
                     "fraction_digits": 10,
@@ -208,7 +208,7 @@ class Datafile:
 
         @dataclass(kw_only=True)
         class Numeric:
-            value: Decimal = field(
+            value: Decimal_ = field(
                 metadata={
                     "total_digits": 38,
                     "fraction_digits": 10,
@@ -217,10 +217,10 @@ class Datafile:
 
         @dataclass(kw_only=True)
         class Money:
-            value: Decimal = field(
+            value: Decimal_ = field(
                 metadata={
-                    "min_inclusive": Decimal("-922337203685477.5808"),
-                    "max_inclusive": Decimal("922337203685477.5807"),
+                    "min_inclusive": Decimal_("-922337203685477.5808"),
+                    "max_inclusive": Decimal_("922337203685477.5807"),
                     "total_digits": 19,
                     "fraction_digits": 4,
                 }
@@ -228,10 +228,10 @@ class Datafile:
 
         @dataclass(kw_only=True)
         class Smallmoney:
-            value: Decimal = field(
+            value: Decimal_ = field(
                 metadata={
-                    "min_inclusive": Decimal("-214748.3648"),
-                    "max_inclusive": Decimal("214748.3647"),
+                    "min_inclusive": Decimal_("-214748.3648"),
+                    "max_inclusive": Decimal_("214748.3647"),
                     "total_digits": 10,
                     "fraction_digits": 4,
                 }

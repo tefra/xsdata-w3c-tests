@@ -6,7 +6,7 @@ __NAMESPACE__ = "http://xsdtesting"
 
 
 @dataclass(kw_only=True)
-class AnyType:
+class Any:
     class Meta:
         name = "any"
 
@@ -26,7 +26,7 @@ class Doc:
         name = "doc"
         namespace = "http://xsdtesting"
 
-    elem: list[AnyType] = field(
+    elem: list[Any] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -36,7 +36,7 @@ class Doc:
 
 
 @dataclass(kw_only=True)
-class Foo(AnyType):
+class Foo(Any):
     class Meta:
         name = "foo"
         namespace = "http://xsdtesting"

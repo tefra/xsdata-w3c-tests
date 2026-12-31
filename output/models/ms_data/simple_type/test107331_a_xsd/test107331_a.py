@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from decimal import Decimal
+from decimal import Decimal as Decimal_
 
 from xsdata.models.datatype import (
     XmlDate,
@@ -53,11 +53,11 @@ class Day:
 
 
 @dataclass(kw_only=True)
-class DecimalType:
+class Decimal:
     class Meta:
         name = "decimal"
 
-    value: Decimal = field()
+    value: Decimal_ = field()
 
 
 @dataclass(kw_only=True)
@@ -177,7 +177,7 @@ class Root:
         | Time
         | Datetime
         | Duration
-        | DecimalType
+        | Decimal
         | Double
         | Float
         | Bool
@@ -235,7 +235,7 @@ class Root:
                 },
                 {
                     "name": "decimal",
-                    "type": DecimalType,
+                    "type": Decimal,
                 },
                 {
                     "name": "double",

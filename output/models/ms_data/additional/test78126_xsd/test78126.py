@@ -28,7 +28,7 @@ class A:
 
 
 @dataclass(kw_only=True)
-class AnyType:
+class Any:
     class Meta:
         name = "any"
 
@@ -47,14 +47,14 @@ class Root:
     class Meta:
         name = "root"
 
-    any_or_a: list[AnyType | A] = field(
+    any_or_a: list[Any | A] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
             "choices": (
                 {
                     "name": "any",
-                    "type": AnyType,
+                    "type": Any,
                 },
                 {
                     "name": "a",

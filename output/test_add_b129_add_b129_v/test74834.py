@@ -68,34 +68,34 @@ obj = Datafile(
             Datafile.Nonstringsection.Tinyint(
                 value=255
             ),
-            Datafile.Nonstringsection.DecimalType(
+            Datafile.Nonstringsection.Decimal(
                 value=Decimal('-9954645.9999')
             ),
-            Datafile.Nonstringsection.DecimalType(
+            Datafile.Nonstringsection.Decimal(
                 value=Decimal('-99232423454645.999900')
             ),
-            Datafile.Nonstringsection.DecimalType(
+            Datafile.Nonstringsection.Decimal(
                 value=Decimal('0.9999')
             ),
-            Datafile.Nonstringsection.DecimalType(
+            Datafile.Nonstringsection.Decimal(
                 value=Decimal('995464234235.999900')
             ),
-            Datafile.Nonstringsection.DecimalType(
+            Datafile.Nonstringsection.Decimal(
                 value=Decimal('9954645.9999')
             ),
-            Datafile.Nonstringsection.DecimalType(
+            Datafile.Nonstringsection.Decimal(
                 value=Decimal('-9954645.9999')
             ),
-            Datafile.Nonstringsection.DecimalType(
+            Datafile.Nonstringsection.Decimal(
                 value=Decimal('-99232423454645.999900')
             ),
-            Datafile.Nonstringsection.DecimalType(
+            Datafile.Nonstringsection.Decimal(
                 value=Decimal('0.9999')
             ),
-            Datafile.Nonstringsection.DecimalType(
+            Datafile.Nonstringsection.Decimal(
                 value=Decimal('995464234235.999900')
             ),
-            Datafile.Nonstringsection.DecimalType(
+            Datafile.Nonstringsection.Decimal(
                 value=Decimal('9954645.9999')
             ),
             Datafile.Nonstringsection.Money(

@@ -7,7 +7,6 @@ obj = Root(
     e1='abc',
     any_element=AnyElement(
         qname='e2',
-        text='',
         attributes={
             '{http://www.w3.org/2001/XMLSchema-instance}nil': 'true',
         }

@@ -7,6 +7,7 @@ obj = Doc(
     f=42,
     local_element=DerivedElement(
         qname='e',
-        value=93
+        value=93,
+        type='{http://www.w3.org/2001/XMLSchema}int'
     )
 )

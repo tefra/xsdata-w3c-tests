@@ -7,11 +7,13 @@ obj = Foo(
     any_element=[
         DerivedElement(
             qname='b',
-            value='abc'
+            value='abc',
+            type='{http://www.w3.org/2001/XMLSchema}string'
         ),
         DerivedElement(
             qname='c',
-            value=123
+            value=123,
+            type='{http://www.w3.org/2001/XMLSchema}int'
         ),
     ]
 )

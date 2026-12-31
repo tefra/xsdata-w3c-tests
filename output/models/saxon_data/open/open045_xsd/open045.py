@@ -10,14 +10,6 @@ class Beta:
     class Meta:
         name = "beta"
 
-    w3_org_xml_1998_namespace_attributes: dict[str, str] = field(
-        default_factory=dict,
-        metadata={
-            "type": "Attributes",
-            "namespace": "http://www.w3.org/XML/1998/namespace",
-        },
-    )
-
 
 @dataclass(kw_only=True)
 class Doc:

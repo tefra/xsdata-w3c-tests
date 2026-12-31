@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 __NAMESPACE__ = "a"
 
@@ -22,8 +23,8 @@ class C:
             "namespace": "",
         }
     )
-    any_element: object | None = field(
-        default=None,
+    any_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",
@@ -36,31 +37,47 @@ class D:
     class Meta:
         name = "d"
 
-    x: int = field(
+    choice: list[D.X | D.Y | D.Z | object] = field(
+        default_factory=list,
         metadata={
-            "type": "Element",
-            "namespace": "",
-        }
-    )
-    y: int = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
-    )
-    any_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "x",
+                    "type": ForwardRef("D.X"),
+                    "namespace": "",
+                },
+                {
+                    "name": "y",
+                    "type": ForwardRef("D.Y"),
+                    "namespace": "",
+                },
+                {
+                    "name": "z",
+                    "type": ForwardRef("D.Z"),
+                    "namespace": "",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##any",
+                },
+            ),
+            "min_occurs": 3,
         },
     )
-    z: int = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
-    )
+
+    @dataclass(kw_only=True)
+    class X:
+        value: int = field()
+
+    @dataclass(kw_only=True)
+    class Y:
+        value: int = field()
+
+    @dataclass(kw_only=True)
+    class Z:
+        value: int = field()
 
 
 @dataclass(kw_only=True)

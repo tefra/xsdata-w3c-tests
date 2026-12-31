@@ -10,18 +10,24 @@ class C:
     class Meta:
         name = "c"
 
-    any_element: object | None = field(
-        default=None,
+    any_element_or_x: list[int | object] = field(
+        default_factory=list,
         metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "x",
+                    "type": int,
+                    "namespace": "",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##any",
+                },
+            ),
+            "min_occurs": 1,
         },
-    )
-    x: int = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
     )
 
 
@@ -30,18 +36,24 @@ class D:
     class Meta:
         name = "d"
 
-    any_element: object | None = field(
-        default=None,
+    any_element_or_z: list[int | object] = field(
+        default_factory=list,
         metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "z",
+                    "type": int,
+                    "namespace": "",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##any",
+                },
+            ),
+            "min_occurs": 1,
         },
-    )
-    z: int = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
     )
 
 
@@ -50,18 +62,24 @@ class E:
     class Meta:
         name = "e"
 
-    any_element: object | None = field(
-        default=None,
+    any_element_or_y: list[int | object] = field(
+        default_factory=list,
         metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "y",
+                    "type": int,
+                    "namespace": "",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##any",
+                },
+            ),
+            "min_occurs": 1,
         },
-    )
-    y: int = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
     )
 
 
@@ -71,28 +89,32 @@ class Root:
         name = "root"
         namespace = "a"
 
-    any_element: object | None = field(
-        default=None,
+    choice: list[C | D | E | object] = field(
+        default_factory=list,
         metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "p",
+                    "type": C,
+                    "namespace": "",
+                },
+                {
+                    "name": "q",
+                    "type": D,
+                    "namespace": "",
+                },
+                {
+                    "name": "r",
+                    "type": E,
+                    "namespace": "",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##any",
+                },
+            ),
+            "min_occurs": 3,
         },
-    )
-    p: C = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
-    )
-    q: D = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
-    )
-    r: E = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
     )

@@ -6,31 +6,39 @@ from xsdata.formats.dataclass.models.generics import AnyElement
 
 
 obj = Root(
-    p=C(
-        any_element=AnyElement(
-            qname='qwe',
-            text='s'
-        ),
-        x=1
-    ),
-    q=D(
-        any_element=AnyElement(
-            qname='wer',
-            text='',
-            children=[
+    choice=[
+        C(
+            any_element_or_x=[
+                1,
                 AnyElement(
-                    qname='g',
-                    text='123'
+                    qname='qwe',
+                    text='s'
                 ),
             ]
         ),
-        z=2
-    ),
-    r=E(
-        any_element=AnyElement(
-            qname='lj',
-            text='we'
+        D(
+            any_element_or_z=[
+                AnyElement(
+                    qname='wer',
+                    text='',
+                    children=[
+                        AnyElement(
+                            qname='g',
+                            text='123'
+                        ),
+                    ]
+                ),
+                2,
+            ]
         ),
-        y=1
-    )
+        E(
+            any_element_or_y=[
+                AnyElement(
+                    qname='lj',
+                    text='we'
+                ),
+                1,
+            ]
+        ),
+    ]
 )

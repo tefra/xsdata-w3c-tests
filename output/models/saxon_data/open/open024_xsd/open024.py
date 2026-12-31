@@ -27,8 +27,8 @@ class B:
             "namespace": "",
         },
     )
-    open_com_element: object | None = field(
-        default=None,
+    open_com_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "http://open.com/",
@@ -60,8 +60,8 @@ class R:
             "namespace": "",
         },
     )
-    open_com_element: object | None = field(
-        default=None,
+    open_com_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "http://open.com/",

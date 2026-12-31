@@ -5,9 +5,11 @@ from xsdata.formats.dataclass.models.generics import AnyElement
 
 obj = Root(
     p=C(
-        any_element=AnyElement(
-            qname='a',
-            text='1'
-        )
+        any_element=[
+            AnyElement(
+                qname='a',
+                text='1'
+            ),
+        ]
     )
 )

@@ -8,9 +8,11 @@ obj = Root(
         x=1,
         y=2,
         z=0,
-        any_element=AnyElement(
-            qname='asd',
-            text='asd'
-        )
+        any_element=[
+            AnyElement(
+                qname='asd',
+                text='asd'
+            ),
+        ]
     )
 )

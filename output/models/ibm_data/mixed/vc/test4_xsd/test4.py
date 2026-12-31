@@ -18,6 +18,14 @@ class TestV2:
 
 
 @dataclass(kw_only=True)
-class Test(TestV2):
+class Test:
     class Meta:
         name = "test"
+
+    value: int = field()
+    v2: bool | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )

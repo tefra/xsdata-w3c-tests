@@ -8,7 +8,6 @@ class Chap:
     class Meta:
         name = "chap"
 
-    value: str = field()
     de: object | None = field(
         default=None,
         metadata={

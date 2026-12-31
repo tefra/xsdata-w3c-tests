@@ -7,9 +7,11 @@ obj = Root(
     p=C(
         x=1,
         y=2,
-        any_element=AnyElement(
-            qname='z',
-            text='sdf9873'
-        )
+        any_element=[
+            AnyElement(
+                qname='z',
+                text='sdf9873'
+            ),
+        ]
     )
 )

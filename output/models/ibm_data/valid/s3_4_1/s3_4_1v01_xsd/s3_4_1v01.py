@@ -10,8 +10,8 @@ class C:
     class Meta:
         name = "c"
 
-    any_element: object | None = field(
-        default=None,
+    any_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",
@@ -25,16 +25,22 @@ class Root:
         name = "root"
         namespace = "a"
 
-    any_element: object | None = field(
-        default=None,
+    any_element_or_p: list[C | object] = field(
+        default_factory=list,
         metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "p",
+                    "type": C,
+                    "namespace": "",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##any",
+                },
+            ),
+            "min_occurs": 1,
         },
-    )
-    p: C = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
     )

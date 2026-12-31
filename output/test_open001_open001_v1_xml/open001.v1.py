@@ -6,16 +6,14 @@ obj = Doc(
     a='',
     b='',
     c='',
-    open_com_element=AnyElement(
-        children=[
-            AnyElement(
-                qname='{http://open.com/}extra',
-                text='42'
-            ),
-            AnyElement(
-                qname='{http://open.com/}extra',
-                text='97'
-            ),
-        ]
-    )
+    open_com_element=[
+        AnyElement(
+            qname='{http://open.com/}extra',
+            text='42'
+        ),
+        AnyElement(
+            qname='{http://open.com/}extra',
+            text='97'
+        ),
+    ]
 )

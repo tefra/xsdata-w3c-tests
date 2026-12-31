@@ -5,12 +5,20 @@ from xsdata.formats.dataclass.models.generics import AnyElement
 
 obj = Root(
     p=D(
-        x=1,
-        y=2,
-        any_element=AnyElement(
-            qname='asd',
-            text='asd'
-        ),
-        z=0
+        choice=[
+            D.X(
+                value=1
+            ),
+            AnyElement(
+                qname='asd',
+                text='asd'
+            ),
+            D.Y(
+                value=2
+            ),
+            D.Z(
+                value=0
+            ),
+        ]
     )
 )

@@ -29,8 +29,8 @@ class Doc:
             "namespace": "",
         },
     )
-    local_com_element: object | None = field(
-        default=None,
+    local_com_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "http://local.com/",

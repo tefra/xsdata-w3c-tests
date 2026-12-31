@@ -7,10 +7,12 @@ from xsdata.formats.dataclass.models.generics import AnyElement
 obj = Doc(
     content=[
         Alpha(
-            open_com_element=AnyElement(
-                qname='{http://open.com/}extra',
-                text=''
-            )
+            open_com_element=[
+                AnyElement(
+                    qname='{http://open.com/}extra',
+                    text=''
+                ),
+            ]
         ),
         Beta(
 

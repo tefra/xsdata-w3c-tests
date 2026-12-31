@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 __NAMESPACE__ = "a"
 
@@ -10,25 +11,38 @@ class C:
     class Meta:
         name = "c"
 
-    any_element: object | None = field(
-        default=None,
+    any_element_or_x_or_y: list[C.X | C.Y | object] = field(
+        default_factory=list,
         metadata={
-            "type": "Wildcard",
-            "namespace": "##any",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "x",
+                    "type": ForwardRef("C.X"),
+                    "namespace": "",
+                },
+                {
+                    "name": "y",
+                    "type": ForwardRef("C.Y"),
+                    "namespace": "",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##any",
+                },
+            ),
+            "min_occurs": 2,
         },
     )
-    x: int = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
-    )
-    y: int = field(
-        metadata={
-            "type": "Element",
-            "namespace": "",
-        }
-    )
+
+    @dataclass(kw_only=True)
+    class X:
+        value: int = field()
+
+    @dataclass(kw_only=True)
+    class Y:
+        value: int = field()
 
 
 @dataclass(kw_only=True)
@@ -48,8 +62,8 @@ class D:
             "namespace": "",
         }
     )
-    any_element: object | None = field(
-        default=None,
+    any_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",
@@ -69,8 +83,8 @@ class Root:
             "namespace": "",
         }
     )
-    any_element: object | None = field(
-        default=None,
+    any_element: list[object] = field(
+        default_factory=list,
         metadata={
             "type": "Wildcard",
             "namespace": "##any",

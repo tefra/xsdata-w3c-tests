@@ -10,11 +10,17 @@ class Beta:
     class Meta:
         name = "beta"
 
-    other_element: list[object] = field(
+    other_element_or_open_com_element: list[object] = field(
         default_factory=list,
         metadata={
-            "type": "Wildcard",
-            "namespace": "##other",
+            "type": "Elements",
+            "choices": (
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##other http://open.com/",
+                },
+            ),
         },
     )
 

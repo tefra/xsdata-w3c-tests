@@ -6649,7 +6649,6 @@ def test_xv002_xv002_v01_xml(mode, save_output, output_format):
     )
 
 
-@pytest.mark.xfail
 def test_xv001_xv001_v01_xml(mode, save_output, output_format):
     """
     Use newly-allowed name characters in element and attribute name Dutch

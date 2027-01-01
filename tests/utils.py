@@ -119,7 +119,7 @@ def assert_xml_bindings(
             code = PycodeSerializer(context=context).render(obj)
             save_path.with_suffix(".py").write_text(code)
 
-        return assert_valid(schema_validator, xsdata_xml)
+        return assert_valid(schema_validator, etree.fromstring(xsdata_xml.encode()))
     except Exception:
         skip_invalid(schema_validator, instance_path)
         raise

@@ -11,4 +11,4 @@ class Root:
         name = "root"
         namespace = "ElemDecl/valueConstraint"
 
-    value: str = field(init=False, default="1.0e-2")
+    value: float = field(init=False, default=0.01)

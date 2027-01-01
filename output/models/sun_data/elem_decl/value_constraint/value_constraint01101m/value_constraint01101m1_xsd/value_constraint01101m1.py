@@ -11,13 +11,13 @@ class Root:
         name = "root"
         namespace = "ElemDecl/valueConstraint"
 
-    element: str = field(
+    element: float = field(
         init=False,
-        default="0",
+        default=0.0,
         metadata={
             "name": "Element",
             "type": "Element",
             "namespace": "",
-            "max_inclusive": "0",
+            "max_inclusive": 0.0,
         },
     )

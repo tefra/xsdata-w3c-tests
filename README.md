@@ -1,9 +1,10 @@
-# xsdata-w3c-tests
+# xsData W3C tests
 
 [![Build Status](https://github.com/tefra/xsdata-w3c-tests/workflows/tests/badge.svg)](https://github.com/tefra/xsdata-w3c-tests/actions)
 
 Runs the [xsdata](https://github.com/tefra/xsdata) code generator and XML bindings
-against the [W3C XML Schema 1.1 test suite](https://github.com/w3c/xsdtests).
+against the [W3C XML Schema 1.1 test suite](https://github.com/w3c/xsdtests). xsdata
+runs these tests on every commit.
 
 xsdata isn't a validator, so the suite only includes the tests with a valid schema and a
 valid instance. About 12k instance tests are left out.
@@ -41,7 +42,7 @@ the result with [xmlschema](https://github.com/sissaschool/xmlschema).
 $ pytest -n auto --mode xsd
 ```
 
-Results: **14650** passed, **37** skipped, **5** xfailed
+About 14,650 tests pass. 37 are skipped and a few are expected to fail.
 
 It doesn't compare the values with the original document, only that the output is valid.
 
